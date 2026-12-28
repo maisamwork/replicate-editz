@@ -1,0 +1,16 @@
+{
+  "id": "dark-archive",
+  "name": "Dark archive",
+  "summary": "Thin light type and lines on black, cold blue accent. Documentary data and proof.",
+  "colours": {
+    "background": "#101014",
+    "accent": "#d9f21c",
+    "text": "#ffffff"
+  },
+  "fonts": [],
+  "captions": "",
+  "sound": [],
+  "rules": [],
+  "effects": [],
+  "created": "2026-11-28"
+}

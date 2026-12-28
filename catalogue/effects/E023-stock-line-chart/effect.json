@@ -1,0 +1,103 @@
+{
+  "id": "E023",
+  "slug": "stock-line-chart",
+  "name": "Stock line chart",
+  "aliases": [
+    "stock chart",
+    "price line",
+    "jchart"
+  ],
+  "category": "data",
+  "summary": "The share price drawing itself day by day, the prices landing on their points, the last one in red.",
+  "useFor": "A price move over days.",
+  "themes": [
+    "news-split",
+    "reel-story"
+  ],
+  "tags": [
+    "9:16",
+    "proven"
+  ],
+  "status": "final",
+  "statusNote": "approved by Vivek in the published reels",
+  "created": "2026-11-28",
+  "updated": "2026-12-12",
+  "timing": {
+    "length": 3.8,
+    "fps": 30,
+    "beats": []
+  },
+  "look": {
+    "colours": {},
+    "fonts": [],
+    "placement": ""
+  },
+  "sound": [],
+  "params": [
+    {
+      "id": "pts",
+      "type": "string",
+      "label": "Points: label:value|label:value",
+      "default": "11 Nov:173.73|12 Nov:166.19|20 Nov:125.53",
+      "maxLength": 200
+    },
+    {
+      "id": "lab",
+      "type": "string",
+      "label": "Label",
+      "default": "Nvidia stock · Nov 2026",
+      "maxLength": 40
+    }
+  ],
+  "template": {
+    "kind": "external",
+    "path": "kits/talk-scenes/beats/j0.js",
+    "variables": {},
+    "overlay": false,
+    "notes": "Scene `TK.beats.jchart` in kits/talk-scenes/beats/j0.js."
+  },
+  "references": [],
+  "mine": [
+    {
+      "range": true,
+      "video": "reel-73k",
+      "from": 11.52,
+      "to": 12.76,
+      "at": "11.52-12.76",
+      "length": 1.24,
+      "poster": "mine/p01.jpg",
+      "label": "The difference",
+      "credit": "Vivek Mishra",
+      "muted": true
+    },
+    {
+      "range": true,
+      "video": "jensen-reel",
+      "from": 22.26,
+      "to": 26.06,
+      "at": "22.26-26.06",
+      "length": 3.8,
+      "poster": "mine/p02.jpg",
+      "label": "Stock falls",
+      "credit": "Vivek Mishra",
+      "muted": true
+    },
+    {
+      "range": true,
+      "video": "jensen-reel",
+      "from": 74.58,
+      "to": 77.1,
+      "at": "74.58-77.10",
+      "length": 2.52,
+      "poster": "mine/p03.jpg",
+      "label": "Still falling",
+      "credit": "Vivek Mishra",
+      "muted": true
+    }
+  ],
+  "steps": [
+    "Times come from his words: transcribe the cut voice (word times), then key each scene's moments (seconds into the section) to the word that names them."
+  ],
+  "textIsOurs": true,
+  "owner": "Vivek Mishra"
+}

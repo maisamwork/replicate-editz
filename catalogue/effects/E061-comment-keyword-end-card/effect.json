@@ -1,0 +1,107 @@
+{
+  "id": "E061",
+  "slug": "comment-keyword-end-card",
+  "created": "2026-12-12",
+  "references": [],
+  "mine": [
+    {
+      "range": true,
+      "video": "reel-73k",
+      "from": 58.4,
+      "to": 62.6,
+      "at": "58.40-62.60",
+      "length": 4.2,
+      "poster": "mine/p01.jpg",
+      "label": "Comment hustle",
+      "credit": "Vivek Mishra",
+      "muted": true
+    },
+    {
+      "range": true,
+      "video": "reel-ebook",
+      "from": 68.81,
+      "to": 73.01,
+      "at": "68.81-73.01",
+      "length": 4.2,
+      "poster": "mine/p02.jpg",
+      "label": "Comment hustle",
+      "credit": "Vivek Mishra",
+      "muted": true
+    },
+    {
+      "range": true,
+      "video": "reel-auto-dm",
+      "from": 39.02,
+      "to": 43.22,
+      "at": "39.02-43.22",
+      "length": 4.2,
+      "poster": "mine/p03.jpg",
+      "label": "Comment hustle",
+      "credit": "Vivek Mishra",
+      "muted": true
+    }
+  ],
+  "name": "Comment keyword end card",
+  "aliases": [
+    "comment cta",
+    "keyword pill",
+    "dm cta"
+  ],
+  "category": "end",
+  "summary": "Comment <KEYWORD> in a big readable pill that hugs the word, what they get in the DM, and the full video's 16:9 thumbnail.",
+  "useFor": "The last 4 s of every reel that drives to the full video.",
+  "themes": [
+    "reel-story"
+  ],
+  "tags": [
+    "9:16",
+    "proven"
+  ],
+  "status": "final",
+  "statusNote": "approved by Vivek in the published video",
+  "updated": "2026-12-12",
+  "owner": "Vivek Mishra",
+  "timing": {
+    "length": 4.2,
+    "fps": 30,
+    "beats": []
+  },
+  "look": {
+    "colours": {},
+    "fonts": [],
+    "placement": ""
+  },
+  "sound": [],
+  "params": [
+    {
+      "id": "label",
+      "type": "string",
+      "label": "label",
+      "default": "Comment"
+    },
+    {
+      "id": "keyword",
+      "type": "string",
+      "label": "keyword",
+      "default": "hustle"
+    },
+    {
+      "id": "indm",
+      "type": "string",
+      "label": "indm",
+      "default": "in your DMs"
+    }
+  ],
+  "template": {
+    "kind": "external",
+    "path": "kits/talk-scenes/beats/r0.js",
+    "variables": {},
+    "overlay": false,
+    "notes": "Scene `TK.beats.rcta` in kits/talk-scenes/beats/r0.js."
+  },
+  "steps": [
+    "Keyword big and plain (no serif italics) so people can type it.",
+    "Line: 'Full video explaining this'; no discount line."
+  ],
+  "textIsOurs": true
+}

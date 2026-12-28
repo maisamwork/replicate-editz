@@ -1,0 +1,169 @@
+{
+  "id": "E017",
+  "slug": "press-page-then-very-close-with-a-marker",
+  "name": "Press page, then very close with a marker",
+  "aliases": [
+    "press close",
+    "press page close-up"
+  ],
+  "category": "proof",
+  "summary": "A white press release seen whole: a small seal and office line, a serif headline, the date and grey paragraphs, with a slow push. Hard cut very close: the end of the headline at the top, a rule, and the first paragraph so large it runs off both sides, where a green-yellow marker runs along the key phrase.",
+  "useFor": "Official words that must be shown exactly: a court result, a government statement, a filing.",
+  "themes": [
+    "paper-desk"
+  ],
+  "tags": [
+    "documentary",
+    "proof",
+    "paper",
+    "paper desk",
+    "16:9"
+  ],
+  "status": "draft",
+  "statusNote": "matched by eye in apps/doc-edit/review; not yet measured with vr.py check",
+  "created": "2026-11-28",
+  "updated": "2026-11-28",
+  "timing": {
+    "length": 5.0,
+    "fps": 30,
+    "fixedLength": true,
+    "beats": [
+      {
+        "at": null,
+        "what": "0 to 1.2 s: the whole page, slow push"
+      },
+      {
+        "at": 1.2,
+        "what": "hard cut very close; the paragraph is placed so the marked phrase sits just left of centre"
+      },
+      {
+        "at": null,
+        "what": "1.75 to 3.25 s: the marker runs along the phrase"
+      },
+      {
+        "at": null,
+        "what": "to 5.0 s: slow drift"
+      }
+    ]
+  },
+  "look": {
+    "colours": {
+      "glow": "#c8f51e",
+      "edge": "#1c1c1f",
+      "pale": "#ffffff"
+    },
+    "fonts": [],
+    "placement": "full screen"
+  },
+  "sound": [
+    {
+      "at": 0.05,
+      "kind": "paper",
+      "gain": -10.5
+    },
+    {
+      "at": 1.28,
+      "kind": "click",
+      "gain": -11.1
+    },
+    {
+      "at": 1.73,
+      "kind": "stroke",
+      "gain": -9.4
+    },
+    {
+      "at": 3.13,
+      "kind": "tick",
+      "gain": -13.2
+    }
+  ],
+  "params": [
+    {
+      "id": "glow",
+      "type": "color",
+      "label": "Glow colour",
+      "default": "#c8f51e"
+    },
+    {
+      "id": "edge",
+      "type": "color",
+      "label": "Edge colour",
+      "default": "#1c1c1f"
+    },
+    {
+      "id": "pale",
+      "type": "color",
+      "label": "Pale colour",
+      "default": "#ffffff"
+    },
+    {
+      "id": "pressOrg",
+      "type": "string",
+      "label": "Office line",
+      "default": "Office of Public Affairs",
+      "maxLength": 40
+    },
+    {
+      "id": "pressHead",
+      "type": "string",
+      "label": "Headline",
+      "default": "Former Engineer Found Guilty of Economic Espionage and Theft of Confidential Technology",
+      "maxLength": 120
+    },
+    {
+      "id": "pressDate",
+      "type": "string",
+      "label": "Date",
+      "default": "January 30",
+      "maxLength": 24
+    },
+    {
+      "id": "pressBody",
+      "type": "string",
+      "label": "First paragraph (mark the key phrase with [ ])",
+      "default": "Yesterday, a former [software engineer was convicted] on seven counts of economic espionage and seven counts of theft of trade secrets for stealing thousands of pages of confidential information containing trade secrets related to the company's technology for the benefit of a rival. The jury's verdict follows an 11-day trial before a district judge.",
+      "maxLength": 520
+    },
+    {
+      "id": "pressMore",
+      "type": "string",
+      "label": "Second paragraph",
+      "default": "This conviction exposes a calculated breach of trust involving some of the most advanced technology in the world at a critical moment in its development, the office said in a statement after the verdict was read.",
+      "maxLength": 400
+    }
+  ],
+  "template": {
+    "kind": "hyperframes",
+    "path": "doc-press-close",
+    "variables": {},
+    "overlay": false,
+    "notes": "Arizal editor template doc-press-close (made by apps/doc-edit/make_templates.py). Its knowledge.md has every setting."
+  },
+  "references": [
+    {
+      "file": "references/r01.mp4",
+      "poster": "references/r01.jpg",
+      "from": "IDK Show film 5:35",
+      "at": "0:00.00-0:04.92",
+      "length": 4.92,
+      "note": "",
+      "video": "idk-show-film",
+      "notIncluded": "left out when shared: someone else's video"
+    }
+  ],
+  "mine": [
+    {
+      "file": "mine/m01.mp4",
+      "poster": "mine/m01.jpg",
+      "from": "template doc-press-close preview",
+      "at": "0:00.00-0:05.00",
+      "length": 5.0,
+      "note": "",
+      "label": "template defaults",
+      "credit": "Vivek Mishra",
+      "muted": true
+    }
+  ],
+  "steps": [],
+  "textIsOurs": true
+}

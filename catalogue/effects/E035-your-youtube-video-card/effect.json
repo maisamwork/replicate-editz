@@ -1,0 +1,83 @@
+{
+  "id": "E035",
+  "slug": "your-youtube-video-card",
+  "created": "2026-12-12",
+  "references": [],
+  "mine": [
+    {
+      "range": true,
+      "video": "side-hustles",
+      "from": 17.55,
+      "to": 21.55,
+      "at": "17.55-21.55",
+      "length": 4.0,
+      "poster": "mine/p01.jpg",
+      "label": "Heard it everywhere",
+      "credit": "Vivek Mishra",
+      "muted": true
+    }
+  ],
+  "name": "Your YouTube video card",
+  "aliases": [
+    "video card",
+    "my video card",
+    "link to my video"
+  ],
+  "category": "proof",
+  "summary": "Instagram and YouTube tiles, then his own YouTube video as a real card (thumbnail, title, views) sliding in large.",
+  "useFor": "When he mentions another of his videos or where people have heard of something.",
+  "themes": [
+    "talk-screen"
+  ],
+  "tags": [
+    "16:9",
+    "proven"
+  ],
+  "status": "final",
+  "statusNote": "approved by Vivek in the published video",
+  "updated": "2026-12-12",
+  "owner": "Vivek Mishra",
+  "timing": {
+    "length": 10.2,
+    "fps": 30,
+    "beats": []
+  },
+  "look": {
+    "colours": {},
+    "fonts": [],
+    "placement": ""
+  },
+  "sound": [],
+  "params": [
+    {
+      "id": "head",
+      "type": "string",
+      "label": "head",
+      "default": "You've heard it before"
+    },
+    {
+      "id": "videoAt",
+      "type": "number",
+      "label": "videoAt",
+      "default": 5.48
+    },
+    {
+      "id": "mine",
+      "type": "string",
+      "label": "mine",
+      "default": "My own video"
+    }
+  ],
+  "template": {
+    "kind": "external",
+    "path": "kits/talk-scenes/beats/h1.js",
+    "variables": {},
+    "overlay": false,
+    "notes": "Scene `TK.beats.hheard` in kits/talk-scenes/beats/h1.js."
+  },
+  "steps": [
+    "Use the real thumbnail and title (download the thumbnail of his own video).",
+    "The card slides in at `videoAt` s; say 'link in the description' if the video is linked."
+  ],
+  "textIsOurs": true
+}

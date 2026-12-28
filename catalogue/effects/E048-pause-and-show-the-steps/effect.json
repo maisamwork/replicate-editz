@@ -1,0 +1,63 @@
+{
+  "id": "E048",
+  "slug": "pause-and-show-the-steps",
+  "created": "2026-12-12",
+  "references": [],
+  "mine": [
+    {
+      "range": true,
+      "video": "side-hustles",
+      "from": 52.33,
+      "to": 56.33,
+      "at": "52.33-56.33",
+      "length": 4.0,
+      "poster": "mine/p01.jpg",
+      "label": "Cover (pause)",
+      "credit": "Vivek Mishra",
+      "muted": true
+    }
+  ],
+  "name": "Pause and show the steps",
+  "aliases": [
+    "pause his video",
+    "freeze and show"
+  ],
+  "category": "screen",
+  "summary": "His video pauses (freeze, silence) while the screen shows steps he did not say, with step chips in one row.",
+  "useFor": "When a needed step was skipped in his talk.",
+  "themes": [
+    "talk-screen"
+  ],
+  "tags": [
+    "16:9",
+    "proven"
+  ],
+  "status": "final",
+  "statusNote": "approved by Vivek in the published video",
+  "updated": "2026-12-12",
+  "owner": "Vivek Mishra",
+  "timing": {
+    "length": 12.0,
+    "fps": 30,
+    "beats": []
+  },
+  "look": {
+    "colours": {},
+    "fonts": [],
+    "placement": ""
+  },
+  "sound": [],
+  "params": [],
+  "template": {
+    "kind": "external",
+    "path": "kits/talk-scenes/beats/h0.js",
+    "variables": {},
+    "overlay": false,
+    "notes": "Scene `TK.beats.hscreen` in kits/talk-scenes/beats/h0.js."
+  },
+  "steps": [
+    "Add the pause to pauses.json (freeze + silence), rebuild the cut-out for that span.",
+    "Keep pauses short (5-15 s) and only when the step is needed."
+  ],
+  "textIsOurs": true
+}

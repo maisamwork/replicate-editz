@@ -1,0 +1,83 @@
+{
+  "id": "E037",
+  "slug": "numbered-glass-cards",
+  "created": "2026-12-12",
+  "references": [],
+  "mine": [
+    {
+      "range": true,
+      "video": "side-hustles",
+      "from": 28.33,
+      "to": 32.33,
+      "at": "28.33-32.33",
+      "length": 4.0,
+      "poster": "mine/p01.jpg",
+      "label": "2 things",
+      "credit": "Vivek Mishra",
+      "muted": true
+    }
+  ],
+  "name": "Numbered glass cards",
+  "aliases": [
+    "glass cards",
+    "card row",
+    "you need 2 things"
+  ],
+  "category": "card",
+  "summary": "A row of numbered glass cards landing one by one (icon + label) under a heading.",
+  "useFor": "Lists of 2-4 things he names in order.",
+  "themes": [
+    "talk-screen"
+  ],
+  "tags": [
+    "16:9",
+    "proven"
+  ],
+  "status": "final",
+  "statusNote": "approved by Vivek in the published video",
+  "updated": "2026-12-12",
+  "owner": "Vivek Mishra",
+  "timing": {
+    "length": 15.66,
+    "fps": 30,
+    "beats": []
+  },
+  "look": {
+    "colours": {},
+    "fonts": [],
+    "placement": ""
+  },
+  "sound": [],
+  "params": [
+    {
+      "id": "head",
+      "type": "string",
+      "label": "head",
+      "default": "You need 2 things"
+    },
+    {
+      "id": "gap",
+      "type": "number",
+      "label": "gap",
+      "default": 420
+    },
+    {
+      "id": "gs",
+      "type": "number",
+      "label": "gs",
+      "default": 1
+    }
+  ],
+  "template": {
+    "kind": "external",
+    "path": "kits/talk-scenes/beats/h0.js",
+    "variables": {},
+    "overlay": false,
+    "notes": "Scene `TK.beats.hcards` in kits/talk-scenes/beats/h0.js."
+  },
+  "steps": [
+    "4 cards need gap 375, scale 0.8, anchor x 650 to keep clear of his card.",
+    "Times come from his words: transcribe the cut voice (word times), then key each scene's moments (seconds into the section) to the word that names them."
+  ],
+  "textIsOurs": true
+}

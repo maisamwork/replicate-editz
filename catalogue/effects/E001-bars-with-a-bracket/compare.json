@@ -1,0 +1,117 @@
+{
+  "effect": "E001",
+  "ref": "references/r01.mp4",
+  "mine": "mine/m01.mp4",
+  "offset": -0.567,
+  "offsetCorrelation": 0.152,
+  "fps": 30,
+  "checked": "2026-11-28",
+  "checks": [
+    {
+      "id": "length",
+      "label": "Length",
+      "pass": true,
+      "value": "+0 frames (6.00s vs 6.00s)",
+      "limit": "±1 frame"
+    },
+    {
+      "id": "timing",
+      "label": "Timing",
+      "pass": false,
+      "value": "1/2 hits within 1 frame (worst 19)",
+      "limit": "each hit within ±1 frame",
+      "misses": [
+        {
+          "refFrame": 144,
+          "refTime": 4.8,
+          "oursFrame": 108,
+          "gapFrames": -19
+        }
+      ],
+      "refHits": [
+        66,
+        144
+      ],
+      "oursHits": [
+        37,
+        43,
+        48,
+        55,
+        108
+      ]
+    },
+    {
+      "id": "position",
+      "label": "Position and size",
+      "pass": false,
+      "value": "220 px off at 1080p (largest edge)",
+      "limit": "≤ 6 px at 1080p",
+      "ref": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "ours": [
+        0.08782201405152225,
+        0.09166666666666666,
+        0.7962529274004684,
+        0.8041666666666667
+      ],
+      "note": "measured on the area that moves; a judgement call for still frames"
+    },
+    {
+      "id": "colour",
+      "label": "Colour",
+      "pass": false,
+      "value": "worst ΔE 16.2",
+      "limit": "ΔE ≤ 5.0 (under 2 is invisible)",
+      "pairs": [
+        {
+          "ref": "#291406",
+          "ours": "#272728",
+          "deltaE": 16.19,
+          "share": 0.061
+        },
+        {
+          "ref": "#1b120d",
+          "ours": "#000000",
+          "deltaE": 8.15,
+          "share": 0.036
+        }
+      ],
+      "at": 5.967
+    },
+    {
+      "id": "text",
+      "label": "Text",
+      "pass": null,
+      "value": "our words by design (layout checked by position)",
+      "limit": "-",
+      "ref": "[reference text left out of the shared copy]",
+      "ours": [
+        "Money spent on data",
+        "centres, s billion",
+        "310",
+        "95",
+        "28",
+        "12",
+        "2019",
+        "2021",
+        "2023",
+        "2025",
+        "26 times more"
+      ]
+    },
+    {
+      "id": "sound",
+      "label": "Sound hits",
+      "pass": null,
+      "value": "one of the clips has no sound",
+      "limit": "-"
+    }
+  ],
+  "sideBySide": "compare.mp4",
+  "watched": null,
+  "measuredOnly": "Claude measured these numbers; it did not watch or listen. The owner's watch decides Final."
+}

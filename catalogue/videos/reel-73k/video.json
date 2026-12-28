@@ -1,0 +1,327 @@
+{
+  "id": "reel-73k",
+  "title": "Reel: ₹73K when consistent",
+  "kind": "mine",
+  "group": "reel",
+  "theme": "reel-story",
+  "format": "9:16",
+  "owner": "Vivek Mishra",
+  "source": {
+    "url": null,
+    "file": null
+  },
+  "length": 62.6,
+  "fullLength": null,
+  "preview": "preview.mp4",
+  "sections": [
+    {
+      "from": 0,
+      "to": 4.4,
+      "name": "Opening: ₹49K vs ₹73K",
+      "layout": "split",
+      "scenes": [
+        "rmoney"
+      ]
+    },
+    {
+      "from": 4.4,
+      "to": 8.82,
+      "name": "Not consistent",
+      "layout": "split",
+      "scenes": [
+        "jpic"
+      ]
+    },
+    {
+      "from": 8.82,
+      "to": 11.52,
+      "name": "Consistent",
+      "layout": "split",
+      "scenes": [
+        "jpic"
+      ]
+    },
+    {
+      "from": 11.52,
+      "to": 12.76,
+      "name": "The difference",
+      "layout": "split",
+      "scenes": [
+        "jchart"
+      ]
+    },
+    {
+      "from": 12.76,
+      "to": 19.42,
+      "name": "10 days",
+      "layout": "split",
+      "scenes": [
+        "jpic"
+      ]
+    },
+    {
+      "from": 19.42,
+      "to": 22.98,
+      "name": "₹4.4K a day",
+      "layout": "split",
+      "scenes": [
+        "jcount"
+      ]
+    },
+    {
+      "from": 22.98,
+      "to": 26.58,
+      "name": "AdSense only",
+      "layout": "split",
+      "scenes": [
+        "rtiles"
+      ]
+    },
+    {
+      "from": 26.58,
+      "to": 28.52,
+      "name": "Be consistent",
+      "layout": "graphic",
+      "scenes": [
+        "jtwist"
+      ]
+    },
+    {
+      "from": 28.52,
+      "to": 30.48,
+      "name": "Simple activity",
+      "layout": "full",
+      "scenes": []
+    },
+    {
+      "from": 30.48,
+      "to": 34.96,
+      "name": "30 seconds",
+      "layout": "split",
+      "scenes": [
+        "jcount"
+      ]
+    },
+    {
+      "from": 34.96,
+      "to": 39.06,
+      "name": "30 a day",
+      "layout": "split",
+      "scenes": [
+        "jcount"
+      ]
+    },
+    {
+      "from": 39.06,
+      "to": 40.24,
+      "name": "7 days",
+      "layout": "split",
+      "scenes": [
+        "jcount"
+      ]
+    },
+    {
+      "from": 40.24,
+      "to": 42.14,
+      "name": "210 videos",
+      "layout": "split",
+      "scenes": [
+        "jcount"
+      ]
+    },
+    {
+      "from": 42.14,
+      "to": 50.32,
+      "name": "Play with delivery",
+      "layout": "full",
+      "scenes": []
+    },
+    {
+      "from": 50.32,
+      "to": 55.02,
+      "name": "The loop",
+      "layout": "split",
+      "scenes": [
+        "jquote"
+      ]
+    },
+    {
+      "from": 55.02,
+      "to": 58.4,
+      "name": "One week",
+      "layout": "full",
+      "scenes": []
+    },
+    {
+      "from": 58.4,
+      "to": 62.6,
+      "name": "Comment hustle",
+      "layout": "graphic",
+      "scenes": [
+        "rcta"
+      ]
+    }
+  ],
+  "placements": [
+    {
+      "effect": "E054",
+      "from": 0,
+      "to": 4.4,
+      "label": "Opening: ₹49K vs ₹73K"
+    },
+    {
+      "effect": "E062",
+      "from": 0,
+      "to": 4.4,
+      "label": "Opening: ₹49K vs ₹73K"
+    },
+    {
+      "effect": "E060",
+      "from": 4.4,
+      "to": 8.82,
+      "label": "Not consistent"
+    },
+    {
+      "effect": "E062",
+      "from": 4.4,
+      "to": 8.82,
+      "label": "Not consistent"
+    },
+    {
+      "effect": "E060",
+      "from": 8.82,
+      "to": 11.52,
+      "label": "Consistent"
+    },
+    {
+      "effect": "E062",
+      "from": 8.82,
+      "to": 11.52,
+      "label": "Consistent"
+    },
+    {
+      "effect": "E023",
+      "from": 11.52,
+      "to": 12.76,
+      "label": "The difference"
+    },
+    {
+      "effect": "E062",
+      "from": 11.52,
+      "to": 12.76,
+      "label": "The difference"
+    },
+    {
+      "effect": "E060",
+      "from": 12.76,
+      "to": 19.42,
+      "label": "10 days"
+    },
+    {
+      "effect": "E062",
+      "from": 12.76,
+      "to": 19.42,
+      "label": "10 days"
+    },
+    {
+      "effect": "E027",
+      "from": 19.42,
+      "to": 22.98,
+      "label": "₹4.4K a day"
+    },
+    {
+      "effect": "E062",
+      "from": 19.42,
+      "to": 22.98,
+      "label": "₹4.4K a day"
+    },
+    {
+      "effect": "E058",
+      "from": 22.98,
+      "to": 26.58,
+      "label": "AdSense only"
+    },
+    {
+      "effect": "E062",
+      "from": 22.98,
+      "to": 26.58,
+      "label": "AdSense only"
+    },
+    {
+      "effect": "E026",
+      "from": 26.58,
+      "to": 28.52,
+      "label": "Be consistent"
+    },
+    {
+      "effect": "E027",
+      "from": 30.48,
+      "to": 34.96,
+      "label": "30 seconds"
+    },
+    {
+      "effect": "E062",
+      "from": 30.48,
+      "to": 34.96,
+      "label": "30 seconds"
+    },
+    {
+      "effect": "E027",
+      "from": 34.96,
+      "to": 39.06,
+      "label": "30 a day"
+    },
+    {
+      "effect": "E062",
+      "from": 34.96,
+      "to": 39.06,
+      "label": "30 a day"
+    },
+    {
+      "effect": "E027",
+      "from": 39.06,
+      "to": 40.24,
+      "label": "7 days"
+    },
+    {
+      "effect": "E062",
+      "from": 39.06,
+      "to": 40.24,
+      "label": "7 days"
+    },
+    {
+      "effect": "E027",
+      "from": 40.24,
+      "to": 42.14,
+      "label": "210 videos"
+    },
+    {
+      "effect": "E062",
+      "from": 40.24,
+      "to": 42.14,
+      "label": "210 videos"
+    },
+    {
+      "effect": "E025",
+      "from": 50.32,
+      "to": 55.02,
+      "label": "The loop"
+    },
+    {
+      "effect": "E062",
+      "from": 50.32,
+      "to": 55.02,
+      "label": "The loop"
+    },
+    {
+      "effect": "E061",
+      "from": 58.4,
+      "to": 62.6,
+      "label": "Comment hustle"
+    }
+  ],
+  "sounds": [],
+  "notes": "Approved final. Private text blurred; no sound; 540p, for reference only.",
+  "created": "2026-12-12",
+  "credit": "Vivek Mishra"
+}

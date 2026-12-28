@@ -1,0 +1,110 @@
+{
+  "id": "E065",
+  "slug": "typed-word-captions",
+  "name": "Typed word captions",
+  "aliases": [
+    "word by word captions",
+    "karaoke captions",
+    "typing captions",
+    "chest captions"
+  ],
+  "category": "caption",
+  "summary": "A short line (up to ~30 letters) laid out centred at chest height; each word wipes in at the moment it is said, rising from grey to white.",
+  "useFor": "Spoken captions on a talking-head reel, one short line at a time at chest height.",
+  "themes": [],
+  "tags": [
+    "9:16"
+  ],
+  "status": "draft",
+  "statusNote": "Built 2026-12-12 from Video-71022; waiting for the owner's watch.",
+  "created": "2026-12-12",
+  "updated": "2026-12-18",
+  "timing": {
+    "length": null,
+    "fps": 30,
+    "beats": [
+      {
+        "at": 0,
+        "what": "line laid out centred; each word appears at its spoken start, wiping left to right in 0.2 s while it rises 10 px and grows 0.82→1, grey→white"
+      },
+      {
+        "at": 0,
+        "what": "line clears when the next line's first word starts"
+      }
+    ]
+  },
+  "look": {
+    "colours": {
+      "text": "#ffffff",
+      "incoming": "#a9a9a9"
+    },
+    "fonts": [
+      "Barlow Condensed 700 (stand-in for the reference's condensed font)"
+    ],
+    "placement": "centre y 1067 of 1920, 64 px"
+  },
+  "sound": [],
+  "params": [
+    {
+      "id": "captions",
+      "type": "string",
+      "label": "lines of [word, start, end] (JSON)",
+      "default": "from words.json"
+    },
+    {
+      "id": "captionSize",
+      "type": "number",
+      "label": "size",
+      "default": 64
+    },
+    {
+      "id": "captionY",
+      "type": "number",
+      "label": "height",
+      "default": 1067
+    }
+  ],
+  "template": {
+    "kind": "external",
+    "path": "apps/video-editor/templates/reel-yt-cards",
+    "variables": {},
+    "overlay": false,
+    "notes": "Template `reel-yt-cards` in the Arizal editor (apps/video-editor/templates/reel-yt-cards); its builder is ~/VideoReplicate/01_Projects/yt-cards-reel/04_Edit/build_template.py. Every part is a composition variable."
+  },
+  "references": [
+    {
+      "file": "references/r01.mp4",
+      "poster": "references/r01.jpg",
+      "from": "Video-71022 0:00",
+      "at": "0:00.00-0:05.00",
+      "length": 5.0,
+      "note": "",
+      "notIncluded": "left out when shared: someone else's video"
+    }
+  ],
+  "mine": [
+    {
+      "file": "mine/m01.mp4",
+      "poster": "mine/m01.jpg",
+      "from": "reel-yt-cards template render (placeholder pictures)",
+      "at": "0:00.00-0:05.00",
+      "length": 5.0,
+      "note": "",
+      "credit": "Vivek Mishra",
+      "muted": true
+    }
+  ],
+  "steps": [
+    "Break the words into lines of up to ~30 letters at punctuation; copy the reference's line breaks when copying.",
+    "Lay the whole line out centred so words don't move as more arrive.",
+    "Each word: clip wipe 0.2 s, y +10→0, scale 0.82→1, colour grey→white."
+  ],
+  "check": {
+    "region": [
+      0.05,
+      0.52,
+      0.9,
+      0.075
+    ]
+  }
+}

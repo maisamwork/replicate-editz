@@ -1,0 +1,126 @@
+{
+  "id": "E006",
+  "slug": "red-line-over-the-speaker-then-dark",
+  "name": "Red line over the speaker, then dark",
+  "aliases": [
+    "host words",
+    "red line over speaker",
+    "thesis line"
+  ],
+  "category": "caption",
+  "summary": "One red sentence appears all at once over the speaker: the key words in heavy capitals, the rest in light italic. After a beat the room cuts in one frame to a near-black ground with moving film grain and dark corners, and the same red line stays exactly where it was. No bounce, no fade. Mark the key words with [square brackets]. Set Background to your own video to replace the sample speaker.",
+  "useFor": "The one sentence of a section, said to camera.",
+  "themes": [
+    "dark-archive"
+  ],
+  "tags": [
+    "documentary",
+    "talking head",
+    "dark archive",
+    "16:9"
+  ],
+  "status": "draft",
+  "statusNote": "matched by eye in apps/doc-edit/review; not yet measured with vr.py check",
+  "created": "2026-11-28",
+  "updated": "2026-11-28",
+  "timing": {
+    "length": 5.0,
+    "fps": 30,
+    "fixedLength": false,
+    "beats": [
+      {
+        "at": 0.25,
+        "what": "the whole red line appears at once over the speaker (key words heavy capitals, the rest light italic)"
+      },
+      {
+        "at": 2.0,
+        "what": "the room cuts in one frame to near-black with moving film grain and dark corners; the line does not move"
+      },
+      {
+        "at": null,
+        "what": "to 5.0 s: hold"
+      },
+      {
+        "at": null,
+        "what": "Sound: one soft low hit at the cut and nothing else, as in the reference"
+      }
+    ]
+  },
+  "look": {
+    "colours": {
+      "glow": "#ff1622",
+      "edge": "#5f84ff",
+      "pale": "#ffffff"
+    },
+    "fonts": [],
+    "placement": "full screen"
+  },
+  "sound": [
+    {
+      "at": 2.0,
+      "kind": "boom",
+      "gain": -15.9
+    }
+  ],
+  "params": [
+    {
+      "id": "glow",
+      "type": "color",
+      "label": "Glow colour",
+      "default": "#ff1622"
+    },
+    {
+      "id": "edge",
+      "type": "color",
+      "label": "Edge colour",
+      "default": "#5f84ff"
+    },
+    {
+      "id": "pale",
+      "type": "color",
+      "label": "Pale colour",
+      "default": "#ffffff"
+    },
+    {
+      "id": "hostWords",
+      "type": "string",
+      "label": "Sentence (mark the key words with [ ])",
+      "default": "[CHINA] has already [WON]",
+      "maxLength": 90
+    }
+  ],
+  "template": {
+    "kind": "hyperframes",
+    "path": "doc-host-words",
+    "variables": {},
+    "overlay": false,
+    "notes": "Arizal editor template doc-host-words (made by apps/doc-edit/make_templates.py). Its knowledge.md has every setting."
+  },
+  "references": [
+    {
+      "file": "references/r01.mp4",
+      "poster": "references/r01.jpg",
+      "from": "IDK Show film 2:15-2:18",
+      "at": "0:00.00-0:03.32",
+      "length": 3.32,
+      "note": "",
+      "video": "idk-show-film",
+      "notIncluded": "left out when shared: someone else's video"
+    }
+  ],
+  "mine": [
+    {
+      "file": "mine/m01.mp4",
+      "poster": "mine/m01.jpg",
+      "from": "template doc-host-words preview",
+      "at": "0:00.00-0:05.00",
+      "length": 5.0,
+      "note": "",
+      "label": "template defaults",
+      "credit": "Vivek Mishra",
+      "muted": true
+    }
+  ],
+  "steps": [],
+  "textIsOurs": true
+}

@@ -1,0 +1,99 @@
+{
+  "id": "E066",
+  "slug": "numbered-teaser-tiles",
+  "name": "Numbered teaser tiles",
+  "aliases": [
+    "1 2 3 tiles",
+    "blurred thumbnails with numbers",
+    "teaser numbers"
+  ],
+  "category": "hook",
+  "summary": "Three blurred thumbnails in a row; a big number rolls up 0 to 1, 2, 3 in each, teasing a list before it starts.",
+  "useFor": "Teasing a numbered list before it starts ('these 3 videos').",
+  "themes": [],
+  "tags": [
+    "9:16"
+  ],
+  "status": "draft",
+  "statusNote": "Built 2026-12-12 from Video-71022; waiting for the owner's watch.",
+  "created": "2026-12-12",
+  "updated": "2026-12-18",
+  "timing": {
+    "length": 2.2,
+    "fps": 30,
+    "beats": [
+      {
+        "at": 0,
+        "what": "row fades in 0.2 s"
+      },
+      {
+        "at": 0.25,
+        "what": "each number rolls up one step every 0.17 s to 1, 2, 3"
+      },
+      {
+        "at": 1.98,
+        "what": "row fades out 0.2 s"
+      }
+    ]
+  },
+  "look": {
+    "colours": {
+      "number": "#ffffff"
+    },
+    "fonts": [
+      "Roboto 700 104 px"
+    ],
+    "placement": "three 16:9 tiles 264 x 148, gap 22, top 1125 (1080 wide)"
+  },
+  "sound": [],
+  "params": [
+    {
+      "id": "teaser",
+      "type": "string",
+      "label": "pixelated thumbnails, times (JSON)",
+      "default": "the three card thumbnails"
+    }
+  ],
+  "template": {
+    "kind": "external",
+    "path": "apps/video-editor/templates/reel-yt-cards",
+    "variables": {},
+    "overlay": false,
+    "notes": "Template `reel-yt-cards` in the Arizal editor (apps/video-editor/templates/reel-yt-cards); its builder is ~/VideoReplicate/01_Projects/yt-cards-reel/04_Edit/build_template.py. Every part is a composition variable."
+  },
+  "references": [
+    {
+      "file": "references/r01.mp4",
+      "poster": "references/r01.jpg",
+      "from": "Video-71022 0:03",
+      "at": "0:03.00-0:05.60",
+      "length": 2.6,
+      "note": "",
+      "notIncluded": "left out when shared: someone else's video"
+    }
+  ],
+  "mine": [
+    {
+      "file": "mine/m01.mp4",
+      "poster": "mine/m01.jpg",
+      "from": "reel-yt-cards template render (placeholder pictures)",
+      "at": "0:03.00-0:05.60",
+      "length": 2.6,
+      "note": "",
+      "credit": "Vivek Mishra",
+      "muted": true
+    }
+  ],
+  "steps": [
+    "Pixelate each thumbnail to about 18 x 10 blocks (scale down, then up with nearest neighbour), not a soft blur.",
+    "Big white number in the middle rolls like an odometer from 0 to its count."
+  ],
+  "check": {
+    "region": [
+      0.1,
+      0.578,
+      0.8,
+      0.092
+    ]
+  }
+}

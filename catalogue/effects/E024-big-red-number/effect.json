@@ -1,0 +1,85 @@
+{
+  "id": "E024",
+  "slug": "big-red-number",
+  "name": "Post on X beside a portrait",
+  "aliases": [
+    "tweet card",
+    "x post",
+    "jtweet"
+  ],
+  "category": "proof",
+  "summary": "The person's portrait in a ring and their post on a card beside it.",
+  "useFor": "When he quotes what someone posted.",
+  "themes": [
+    "news-split"
+  ],
+  "tags": [
+    "9:16",
+    "proven"
+  ],
+  "status": "final",
+  "statusNote": "approved by Vivek in the published reels",
+  "created": "2026-11-28",
+  "updated": "2026-12-12",
+  "timing": {
+    "length": 4.08,
+    "fps": 30,
+    "beats": []
+  },
+  "look": {
+    "colours": {},
+    "fonts": [],
+    "placement": ""
+  },
+  "sound": [],
+  "params": [
+    {
+      "id": "big",
+      "type": "string",
+      "label": "Figure",
+      "default": "−$601B",
+      "maxLength": 12
+    },
+    {
+      "id": "lab",
+      "type": "string",
+      "label": "Label",
+      "default": "12 Nov · intraday",
+      "maxLength": 40
+    },
+    {
+      "id": "sub",
+      "type": "string",
+      "label": "Line under",
+      "default": "wiped off in one morning",
+      "maxLength": 90
+    }
+  ],
+  "template": {
+    "kind": "external",
+    "path": "kits/talk-scenes/beats/j0.js",
+    "variables": {},
+    "overlay": false,
+    "notes": "Scene `TK.beats.jtweet` in kits/talk-scenes/beats/j0.js."
+  },
+  "references": [],
+  "mine": [
+    {
+      "range": true,
+      "video": "jensen-reel",
+      "from": 54.8,
+      "to": 58.5,
+      "at": "54.80-58.50",
+      "length": 3.7,
+      "poster": "mine/p01.jpg",
+      "label": "Musk",
+      "credit": "Vivek Mishra",
+      "muted": true
+    }
+  ],
+  "steps": [
+    "Times come from his words: transcribe the cut voice (word times), then key each scene's moments (seconds into the section) to the word that names them."
+  ],
+  "textIsOurs": true,
+  "owner": "Vivek Mishra"
+}

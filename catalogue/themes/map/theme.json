@@ -1,0 +1,15 @@
+{
+  "id": "map",
+  "name": "Map",
+  "summary": "Dark relief map, bright state colours, glow.",
+  "colours": {
+    "background": "#0b0f14",
+    "glow": "#ffc21a"
+  },
+  "fonts": [],
+  "captions": "",
+  "sound": [],
+  "rules": [],
+  "effects": [],
+  "created": "2026-11-28"
+}

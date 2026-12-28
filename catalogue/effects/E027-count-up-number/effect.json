@@ -1,0 +1,107 @@
+{
+  "id": "E027",
+  "slug": "count-up-number",
+  "name": "Count-up number",
+  "aliases": [
+    "count up",
+    "counter",
+    "number counting"
+  ],
+  "category": "data",
+  "summary": "A number counts up from zero to the figure, green for good news, with a label and a line under it.",
+  "useFor": "",
+  "themes": [
+    "news-split",
+    "reel-story"
+  ],
+  "tags": [
+    "9:16",
+    "proven"
+  ],
+  "status": "final",
+  "statusNote": "approved by Vivek in the published reels",
+  "created": "2026-11-28",
+  "updated": "2026-12-12",
+  "timing": {
+    "length": 4.38,
+    "fps": 30,
+    "beats": []
+  },
+  "look": {
+    "colours": {},
+    "fonts": [],
+    "placement": ""
+  },
+  "sound": [],
+  "params": [
+    {
+      "id": "count",
+      "type": "number",
+      "label": "Count to",
+      "default": 190000
+    },
+    {
+      "id": "lab",
+      "type": "string",
+      "label": "Label",
+      "default": "Stand with Jensen",
+      "maxLength": 40
+    },
+    {
+      "id": "sub",
+      "type": "string",
+      "label": "Line under",
+      "default": "signatures on the open letter",
+      "maxLength": 90
+    }
+  ],
+  "template": {
+    "kind": "external",
+    "path": "apps/video-editor/templates/talk-jensen",
+    "variables": {},
+    "overlay": false,
+    "notes": "A shot block of the Jensen reel (apps/doc-edit/jensen-reel/build.py, list SH). Make it by adding a row to SH, or in the editor's talk-jensen template. Also scene `TK.beats.jcount` in kits/talk-scenes/beats/j0.js. Also scene `TK.beats.jcount` in kits/talk-scenes/beats/j0.js."
+  },
+  "references": [],
+  "mine": [
+    {
+      "range": true,
+      "video": "reel-73k",
+      "from": 19.42,
+      "to": 22.98,
+      "at": "19.42-22.98",
+      "length": 3.56,
+      "poster": "mine/p01.jpg",
+      "label": "₹4.4K a day",
+      "credit": "Vivek Mishra",
+      "muted": true
+    },
+    {
+      "range": true,
+      "video": "jensen-reel",
+      "from": 26.06,
+      "to": 30.14,
+      "at": "26.06-30.14",
+      "length": 4.08,
+      "poster": "mine/p02.jpg",
+      "label": "−$601B",
+      "credit": "Vivek Mishra",
+      "muted": true
+    },
+    {
+      "range": true,
+      "video": "reel-73k",
+      "from": 30.48,
+      "to": 34.96,
+      "at": "30.48-34.96",
+      "length": 4.48,
+      "poster": "mine/p03.jpg",
+      "label": "30 seconds",
+      "credit": "Vivek Mishra",
+      "muted": true
+    }
+  ],
+  "steps": [],
+  "textIsOurs": true,
+  "owner": "Vivek Mishra"
+}

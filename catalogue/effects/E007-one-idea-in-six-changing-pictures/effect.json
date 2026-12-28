@@ -1,0 +1,185 @@
+{
+  "id": "E007",
+  "slug": "one-idea-in-six-changing-pictures",
+  "name": "One idea in six changing pictures",
+  "aliases": [
+    "morph flow",
+    "changing graphic",
+    "page peel"
+  ],
+  "category": "story",
+  "summary": "One continuous graphic on black that keeps changing. A dotted blue circle listens above a pill-shaped field where dots are typed in, white then blue then red. The dots become a small network of red and blue points joined by lines. The camera dives into one point: a big red dot with lines flying out, which turns blue. That becomes a wide moving grid of red and blue dots, the dots become rows of eyes, the eyes turn blue, and a page corner peels the whole thing away to twelve small calendars filling with red marks.",
+  "useFor": "How a system works step by step, as the one long graphic of a film.",
+  "themes": [
+    "dark-archive"
+  ],
+  "tags": [
+    "documentary",
+    "idea",
+    "showpiece",
+    "dark archive",
+    "16:9"
+  ],
+  "status": "draft",
+  "statusNote": "matched by eye in apps/doc-edit/review; not yet measured with vr.py check",
+  "created": "2026-11-28",
+  "updated": "2026-11-28",
+  "timing": {
+    "length": 15.5,
+    "fps": 30,
+    "fixedLength": true,
+    "beats": [
+      {
+        "at": null,
+        "what": "0 to 5.5 s: a dotted blue circle pulses above a pill-shaped field; dots are typed in, white, then blue, then red"
+      },
+      {
+        "at": null,
+        "what": "5.5 to 7.5 s: a small network of red and blue points joined by lines, slow push"
+      },
+      {
+        "at": null,
+        "what": "7.5 to 9 s: one big red dot with lines flying out; at 8.5 s it turns blue"
+      },
+      {
+        "at": null,
+        "what": "9 to 11.5 s: a wide grid of red and blue dots, pulling back and sliding"
+      },
+      {
+        "at": null,
+        "what": "11.5 to 13 s: rows of white eyes open; at 12.5 s they turn blue"
+      },
+      {
+        "at": 13.0,
+        "what": "a page corner peels from the top right (0.7 s) to twelve small calendars; red marks fill them"
+      }
+    ]
+  },
+  "look": {
+    "colours": {
+      "glow": "#1f3fff",
+      "edge": "#e0222b",
+      "pale": "#ffffff"
+    },
+    "fonts": [],
+    "placement": "full screen"
+  },
+  "sound": [
+    {
+      "at": 0.2,
+      "kind": "boom",
+      "gain": -15.9
+    },
+    {
+      "at": 1.0,
+      "kind": "typing",
+      "gain": -13.2
+    },
+    {
+      "at": 3.2,
+      "kind": "typing",
+      "gain": -13.2
+    },
+    {
+      "at": 5.5,
+      "kind": "whoosh",
+      "gain": -12.4
+    },
+    {
+      "at": 7.5,
+      "kind": "whoosh",
+      "gain": -10.5
+    },
+    {
+      "at": 8.5,
+      "kind": "tick",
+      "gain": -10.5
+    },
+    {
+      "at": 9.0,
+      "kind": "whoosh",
+      "gain": -12.4
+    },
+    {
+      "at": 11.5,
+      "kind": "click",
+      "gain": -11.7
+    },
+    {
+      "at": 12.5,
+      "kind": "tick",
+      "gain": -11.7
+    },
+    {
+      "at": 13.0,
+      "kind": "paper",
+      "gain": -8.9
+    },
+    {
+      "at": 13.9,
+      "kind": "roll",
+      "gain": -17.1
+    }
+  ],
+  "params": [
+    {
+      "id": "glow",
+      "type": "color",
+      "label": "Glow colour",
+      "default": "#1f3fff"
+    },
+    {
+      "id": "edge",
+      "type": "color",
+      "label": "Edge colour",
+      "default": "#e0222b"
+    },
+    {
+      "id": "pale",
+      "type": "color",
+      "label": "Pale colour",
+      "default": "#ffffff"
+    },
+    {
+      "id": "flowMonths",
+      "type": "string",
+      "label": "Month names (separated by spaces)",
+      "default": "Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec",
+      "maxLength": 80
+    }
+  ],
+  "template": {
+    "kind": "hyperframes",
+    "path": "doc-morph-flow",
+    "variables": {},
+    "overlay": false,
+    "notes": "Arizal editor template doc-morph-flow (made by apps/doc-edit/make_templates.py). Its knowledge.md has every setting."
+  },
+  "references": [
+    {
+      "file": "references/r01.mp4",
+      "poster": "references/r01.jpg",
+      "from": "IDK Show film 3:02-3:17",
+      "at": "0:00.00-0:15.60",
+      "length": 15.6,
+      "note": "",
+      "video": "idk-show-film",
+      "notIncluded": "left out when shared: someone else's video"
+    }
+  ],
+  "mine": [
+    {
+      "file": "mine/m01.mp4",
+      "poster": "mine/m01.jpg",
+      "from": "template doc-morph-flow preview",
+      "at": "0:00.00-0:15.50",
+      "length": 15.5,
+      "note": "",
+      "label": "template defaults",
+      "credit": "Vivek Mishra",
+      "muted": true
+    }
+  ],
+  "steps": [],
+  "textIsOurs": true
+}

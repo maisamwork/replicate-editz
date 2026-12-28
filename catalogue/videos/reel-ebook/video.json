@@ -1,0 +1,445 @@
+{
+  "id": "reel-ebook",
+  "title": "Reel: one prompt, full e-book",
+  "kind": "mine",
+  "group": "reel",
+  "theme": "reel-story",
+  "format": "9:16",
+  "owner": "Vivek Mishra",
+  "source": {
+    "url": null,
+    "file": null
+  },
+  "length": 73.0,
+  "fullLength": null,
+  "preview": "preview.mp4",
+  "sections": [
+    {
+      "from": 0,
+      "to": 3.62,
+      "name": "Opening: prompt to e-book",
+      "layout": "split",
+      "scenes": [
+        "rbook"
+      ]
+    },
+    {
+      "from": 3.62,
+      "to": 5.34,
+      "name": "New chat",
+      "layout": "split",
+      "scenes": [
+        "jclip"
+      ]
+    },
+    {
+      "from": 5.34,
+      "to": 8.1,
+      "name": "Paste",
+      "layout": "split",
+      "scenes": [
+        "jclip"
+      ]
+    },
+    {
+      "from": 8.1,
+      "to": 10.56,
+      "name": "Questions",
+      "layout": "split",
+      "scenes": [
+        "jclip"
+      ]
+    },
+    {
+      "from": 10.56,
+      "to": 13.46,
+      "name": "Research",
+      "layout": "split",
+      "scenes": [
+        "jclip"
+      ]
+    },
+    {
+      "from": 13.46,
+      "to": 15.62,
+      "name": "Titles",
+      "layout": "split",
+      "scenes": [
+        "jclip"
+      ]
+    },
+    {
+      "from": 15.62,
+      "to": 20.4,
+      "name": "The title",
+      "layout": "split",
+      "scenes": [
+        "jclip"
+      ]
+    },
+    {
+      "from": 20.4,
+      "to": 22.92,
+      "name": "Plain text",
+      "layout": "split",
+      "scenes": [
+        "jclip"
+      ]
+    },
+    {
+      "from": 22.92,
+      "to": 26.06,
+      "name": "Image prompts",
+      "layout": "split",
+      "scenes": [
+        "jclip"
+      ]
+    },
+    {
+      "from": 26.06,
+      "to": 31.68,
+      "name": "ChatGPT",
+      "layout": "split",
+      "scenes": [
+        "jclip"
+      ]
+    },
+    {
+      "from": 31.68,
+      "to": 35.32,
+      "name": "Covers",
+      "layout": "split",
+      "scenes": [
+        "jclip"
+      ]
+    },
+    {
+      "from": 35.32,
+      "to": 37.18,
+      "name": "Reference",
+      "layout": "split",
+      "scenes": [
+        "jclip"
+      ]
+    },
+    {
+      "from": 37.18,
+      "to": 42.08,
+      "name": "Pick a cover",
+      "layout": "split",
+      "scenes": [
+        "jclip"
+      ]
+    },
+    {
+      "from": 42.08,
+      "to": 45.55,
+      "name": "Chapter images",
+      "layout": "split",
+      "scenes": [
+        "jclip"
+      ]
+    },
+    {
+      "from": 45.55,
+      "to": 50.15,
+      "name": "Give Claude",
+      "layout": "split",
+      "scenes": [
+        "jclip"
+      ]
+    },
+    {
+      "from": 50.15,
+      "to": 55.85,
+      "name": "Scroll",
+      "layout": "split",
+      "scenes": [
+        "jclip"
+      ]
+    },
+    {
+      "from": 55.85,
+      "to": 58.75,
+      "name": "Visuals",
+      "layout": "split",
+      "scenes": [
+        "jclip"
+      ]
+    },
+    {
+      "from": 58.75,
+      "to": 63.11,
+      "name": "List it",
+      "layout": "split",
+      "scenes": [
+        "jclip"
+      ]
+    },
+    {
+      "from": 63.11,
+      "to": 66.81,
+      "name": "Draft",
+      "layout": "split",
+      "scenes": [
+        "jclip"
+      ]
+    },
+    {
+      "from": 66.81,
+      "to": 68.81,
+      "name": "The prompt does it",
+      "layout": "full",
+      "scenes": []
+    },
+    {
+      "from": 68.81,
+      "to": 73.01,
+      "name": "Comment hustle",
+      "layout": "graphic",
+      "scenes": [
+        "rcta"
+      ]
+    }
+  ],
+  "placements": [
+    {
+      "effect": "E055",
+      "from": 0,
+      "to": 3.62,
+      "label": "Opening: prompt to e-book"
+    },
+    {
+      "effect": "E062",
+      "from": 0,
+      "to": 3.62,
+      "label": "Opening: prompt to e-book"
+    },
+    {
+      "effect": "E059",
+      "from": 3.62,
+      "to": 5.34,
+      "label": "New chat"
+    },
+    {
+      "effect": "E062",
+      "from": 3.62,
+      "to": 5.34,
+      "label": "New chat"
+    },
+    {
+      "effect": "E059",
+      "from": 5.34,
+      "to": 8.1,
+      "label": "Paste"
+    },
+    {
+      "effect": "E062",
+      "from": 5.34,
+      "to": 8.1,
+      "label": "Paste"
+    },
+    {
+      "effect": "E059",
+      "from": 8.1,
+      "to": 10.56,
+      "label": "Questions"
+    },
+    {
+      "effect": "E062",
+      "from": 8.1,
+      "to": 10.56,
+      "label": "Questions"
+    },
+    {
+      "effect": "E059",
+      "from": 10.56,
+      "to": 13.46,
+      "label": "Research"
+    },
+    {
+      "effect": "E062",
+      "from": 10.56,
+      "to": 13.46,
+      "label": "Research"
+    },
+    {
+      "effect": "E059",
+      "from": 13.46,
+      "to": 15.62,
+      "label": "Titles"
+    },
+    {
+      "effect": "E062",
+      "from": 13.46,
+      "to": 15.62,
+      "label": "Titles"
+    },
+    {
+      "effect": "E059",
+      "from": 15.62,
+      "to": 20.4,
+      "label": "The title"
+    },
+    {
+      "effect": "E062",
+      "from": 15.62,
+      "to": 20.4,
+      "label": "The title"
+    },
+    {
+      "effect": "E059",
+      "from": 20.4,
+      "to": 22.92,
+      "label": "Plain text"
+    },
+    {
+      "effect": "E062",
+      "from": 20.4,
+      "to": 22.92,
+      "label": "Plain text"
+    },
+    {
+      "effect": "E059",
+      "from": 22.92,
+      "to": 26.06,
+      "label": "Image prompts"
+    },
+    {
+      "effect": "E062",
+      "from": 22.92,
+      "to": 26.06,
+      "label": "Image prompts"
+    },
+    {
+      "effect": "E059",
+      "from": 26.06,
+      "to": 31.68,
+      "label": "ChatGPT"
+    },
+    {
+      "effect": "E062",
+      "from": 26.06,
+      "to": 31.68,
+      "label": "ChatGPT"
+    },
+    {
+      "effect": "E059",
+      "from": 31.68,
+      "to": 35.32,
+      "label": "Covers"
+    },
+    {
+      "effect": "E062",
+      "from": 31.68,
+      "to": 35.32,
+      "label": "Covers"
+    },
+    {
+      "effect": "E059",
+      "from": 35.32,
+      "to": 37.18,
+      "label": "Reference"
+    },
+    {
+      "effect": "E062",
+      "from": 35.32,
+      "to": 37.18,
+      "label": "Reference"
+    },
+    {
+      "effect": "E059",
+      "from": 37.18,
+      "to": 42.08,
+      "label": "Pick a cover"
+    },
+    {
+      "effect": "E062",
+      "from": 37.18,
+      "to": 42.08,
+      "label": "Pick a cover"
+    },
+    {
+      "effect": "E059",
+      "from": 42.08,
+      "to": 45.55,
+      "label": "Chapter images"
+    },
+    {
+      "effect": "E062",
+      "from": 42.08,
+      "to": 45.55,
+      "label": "Chapter images"
+    },
+    {
+      "effect": "E059",
+      "from": 45.55,
+      "to": 50.15,
+      "label": "Give Claude"
+    },
+    {
+      "effect": "E062",
+      "from": 45.55,
+      "to": 50.15,
+      "label": "Give Claude"
+    },
+    {
+      "effect": "E059",
+      "from": 50.15,
+      "to": 55.85,
+      "label": "Scroll"
+    },
+    {
+      "effect": "E062",
+      "from": 50.15,
+      "to": 55.85,
+      "label": "Scroll"
+    },
+    {
+      "effect": "E059",
+      "from": 55.85,
+      "to": 58.75,
+      "label": "Visuals"
+    },
+    {
+      "effect": "E062",
+      "from": 55.85,
+      "to": 58.75,
+      "label": "Visuals"
+    },
+    {
+      "effect": "E059",
+      "from": 58.75,
+      "to": 63.11,
+      "label": "List it"
+    },
+    {
+      "effect": "E062",
+      "from": 58.75,
+      "to": 63.11,
+      "label": "List it"
+    },
+    {
+      "effect": "E059",
+      "from": 63.11,
+      "to": 66.81,
+      "label": "Draft"
+    },
+    {
+      "effect": "E062",
+      "from": 63.11,
+      "to": 66.81,
+      "label": "Draft"
+    },
+    {
+      "effect": "E061",
+      "from": 68.81,
+      "to": 73.01,
+      "label": "Comment hustle"
+    }
+  ],
+  "sounds": [],
+  "notes": "Approved final. Private text blurred; no sound; 540p, for reference only.",
+  "created": "2026-12-12",
+  "credit": "Vivek Mishra"
+}

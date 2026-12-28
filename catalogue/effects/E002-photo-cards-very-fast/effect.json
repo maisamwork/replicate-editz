@@ -1,0 +1,198 @@
+{
+  "id": "E002",
+  "slug": "photo-cards-very-fast",
+  "name": "Photo cards, very fast",
+  "aliases": [
+    "card burst",
+    "fast photo cards",
+    "name burst"
+  ],
+  "category": "card",
+  "summary": "Five photos, one after the other, each a rounded card with a thin light edge on black, each held for a fraction of a second with a hard cut between them and a tiny push inside each. It says: all of these, everyone, everywhere. Put in your own pictures.",
+  "useFor": "A list of people, companies or places named in one breath.",
+  "themes": [
+    "dark-archive"
+  ],
+  "tags": [
+    "documentary",
+    "burst",
+    "footage",
+    "dark archive",
+    "16:9"
+  ],
+  "status": "draft",
+  "statusNote": "matched by eye in apps/doc-edit/review; not yet measured with vr.py check",
+  "created": "2026-11-28",
+  "updated": "2026-11-28",
+  "timing": {
+    "length": 3.0,
+    "fps": 30,
+    "fixedLength": true,
+    "beats": [
+      {
+        "at": null,
+        "what": "every 0.2 s (a setting): the next photo, hard cut, a tiny push inside the card"
+      },
+      {
+        "at": null,
+        "what": "a shutter and a click together on every cut, balance changing from cut to cut"
+      },
+      {
+        "at": null,
+        "what": "the last card holds to the end"
+      }
+    ]
+  },
+  "look": {
+    "colours": {
+      "glow": "#ffffff",
+      "edge": "#ffffff",
+      "pale": "#ffffff"
+    },
+    "fonts": [],
+    "placement": "full screen"
+  },
+  "sound": [
+    {
+      "at": 0.0,
+      "kind": "shutter",
+      "gain": -10.5
+    },
+    {
+      "at": 0.0,
+      "kind": "click",
+      "gain": -11.7
+    },
+    {
+      "at": 0.2,
+      "kind": "shutter",
+      "gain": -11.7
+    },
+    {
+      "at": 0.205,
+      "kind": "click",
+      "gain": -10.5
+    },
+    {
+      "at": 0.4,
+      "kind": "shutter",
+      "gain": -10.5
+    },
+    {
+      "at": 0.405,
+      "kind": "click",
+      "gain": -11.7
+    },
+    {
+      "at": 0.6,
+      "kind": "shutter",
+      "gain": -11.7
+    },
+    {
+      "at": 0.605,
+      "kind": "click",
+      "gain": -10.5
+    },
+    {
+      "at": 0.8,
+      "kind": "shutter",
+      "gain": -9.9
+    },
+    {
+      "at": 0.805,
+      "kind": "click",
+      "gain": -11.1
+    }
+  ],
+  "params": [
+    {
+      "id": "glow",
+      "type": "color",
+      "label": "Glow colour",
+      "default": "#ffffff"
+    },
+    {
+      "id": "edge",
+      "type": "color",
+      "label": "Edge colour",
+      "default": "#ffffff"
+    },
+    {
+      "id": "pale",
+      "type": "color",
+      "label": "Pale colour",
+      "default": "#ffffff"
+    },
+    {
+      "id": "card1",
+      "type": "file",
+      "label": "Picture 1",
+      "default": "assets/s1-street.jpg"
+    },
+    {
+      "id": "card2",
+      "type": "file",
+      "label": "Picture 2",
+      "default": "assets/s2-library.jpg"
+    },
+    {
+      "id": "card3",
+      "type": "file",
+      "label": "Picture 3",
+      "default": "assets/s1-wide.jpg"
+    },
+    {
+      "id": "card4",
+      "type": "file",
+      "label": "Picture 4",
+      "default": "assets/s2-sunset.jpg"
+    },
+    {
+      "id": "card5",
+      "type": "file",
+      "label": "Picture 5",
+      "default": "assets/s1-grand.jpg"
+    },
+    {
+      "id": "cardHold",
+      "type": "string",
+      "label": "Seconds each card stays",
+      "default": "0.2",
+      "maxLength": 5
+    }
+  ],
+  "template": {
+    "kind": "hyperframes",
+    "path": "doc-card-burst",
+    "variables": {},
+    "overlay": false,
+    "notes": "Arizal editor template doc-card-burst (made by apps/doc-edit/make_templates.py). Its knowledge.md has every setting."
+  },
+  "references": [
+    {
+      "file": "references/r01.mp4",
+      "poster": "references/r01.jpg",
+      "from": "IDK Show film 0:54",
+      "at": "0:00.00-0:01.40",
+      "length": 1.4,
+      "note": "",
+      "video": "idk-show-film",
+      "notIncluded": "left out when shared: someone else's video"
+    }
+  ],
+  "mine": [
+    {
+      "file": "mine/m01.mp4",
+      "poster": "mine/m01.jpg",
+      "from": "template doc-card-burst preview",
+      "at": "0:00.00-0:03.00",
+      "length": 3.0,
+      "note": "",
+      "label": "template defaults",
+      "credit": "Vivek Mishra",
+      "muted": true
+    }
+  ],
+  "steps": [],
+  "textIsOurs": true
+}

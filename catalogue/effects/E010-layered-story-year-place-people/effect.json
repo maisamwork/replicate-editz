@@ -1,0 +1,294 @@
+{
+  "id": "E010",
+  "slug": "layered-story-year-place-people",
+  "name": "Layered story (year, place, people)",
+  "aliases": [
+    "story layers",
+    "layered story",
+    "cut-out parallax story"
+  ],
+  "category": "story",
+  "summary": "A short story told with cut-out pictures on layers, in one smooth run. A huge year fades in digit by digit over the sky, the building rises from below as the camera pulls back and the year shrinks away, and a person slides in to look at it. The sky turns red and a second person rises to block the way. The two stand face to face and a speech bubble pops. The whole scene pans away behind a blurred tree to a wide view of the place, where the person rises again, years later, easing back with the background. Smoke opens on a map of India dotted with small buildings, then a gold sign fills the frame and the camera pulls back to the hotel of today, the man steps in and the title wipes in. Every picture and every word can be swapped.",
+  "useFor": "An origin story with a year, a place and two people, when there is no footage.",
+  "themes": [
+    "layered-story"
+  ],
+  "tags": [
+    "documentary",
+    "story",
+    "layers",
+    "layered story",
+    "16:9"
+  ],
+  "status": "draft",
+  "statusNote": "matched by eye in apps/doc-edit/review; not yet measured with vr.py check",
+  "created": "2026-11-28",
+  "updated": "2026-11-28",
+  "timing": {
+    "length": 14.3,
+    "fps": 30,
+    "fixedLength": true,
+    "beats": [
+      {
+        "at": null,
+        "what": "0 to 1.3 s: the year tips in digit by digit over a drifting sky, the building rises and the camera pulls back while the year shrinks"
+      },
+      {
+        "at": 0.8,
+        "what": "a person slides in from the right, seen from behind"
+      },
+      {
+        "at": 3.7,
+        "what": "the sky turns red; 4.2 s: a guard rises with his hand up"
+      },
+      {
+        "at": 5.2,
+        "what": "cut to the two face to face; 5.9 s: speech bubble"
+      },
+      {
+        "at": null,
+        "what": "6.8 to 7.6 s: a blurred tree crosses and the wide view slides in under it"
+      },
+      {
+        "at": 8.8,
+        "what": "the man, years later, rises and eases back with the background"
+      },
+      {
+        "at": 10.6,
+        "what": "smoke opens on a map of India with small buildings"
+      },
+      {
+        "at": 12.4,
+        "what": "a gold sign fills the frame, the camera pulls back to today's hotel, a man steps in, the title wipes in"
+      }
+    ]
+  },
+  "look": {
+    "colours": {
+      "glow": "#8ed3cd",
+      "edge": "#e0322f",
+      "pale": "#ffffff"
+    },
+    "fonts": [],
+    "placement": "full screen"
+  },
+  "sound": [
+    {
+      "at": 0.2,
+      "kind": "whoosh",
+      "gain": -17.7
+    },
+    {
+      "at": 0.78,
+      "kind": "swipe",
+      "gain": -20.9
+    },
+    {
+      "at": 3.67,
+      "kind": "boom",
+      "gain": -20.0
+    },
+    {
+      "at": 4.24,
+      "kind": "whoosh",
+      "gain": -19.2
+    },
+    {
+      "at": 5.9,
+      "kind": "tick",
+      "gain": -18.4
+    },
+    {
+      "at": 6.84,
+      "kind": "whoosh",
+      "gain": -16.5
+    },
+    {
+      "at": 8.84,
+      "kind": "whoosh",
+      "gain": -19.2
+    },
+    {
+      "at": 10.4,
+      "kind": "whoosh",
+      "gain": -17.1
+    },
+    {
+      "at": 12.42,
+      "kind": "whoosh",
+      "gain": -16.5
+    },
+    {
+      "at": 12.95,
+      "kind": "swipe",
+      "gain": -20.9
+    }
+  ],
+  "params": [
+    {
+      "id": "glow",
+      "type": "color",
+      "label": "Glow colour",
+      "default": "#8ed3cd"
+    },
+    {
+      "id": "edge",
+      "type": "color",
+      "label": "Edge colour",
+      "default": "#e0322f"
+    },
+    {
+      "id": "pale",
+      "type": "color",
+      "label": "Pale colour",
+      "default": "#ffffff"
+    },
+    {
+      "id": "stYear",
+      "type": "string",
+      "label": "Year",
+      "default": "1922",
+      "maxLength": 8
+    },
+    {
+      "id": "stSign",
+      "type": "string",
+      "label": "Words on the building's sign",
+      "default": "CECIL HOTEL",
+      "maxLength": 22
+    },
+    {
+      "id": "stSay",
+      "type": "string",
+      "label": "Speech bubble, big word",
+      "default": "STOP!",
+      "maxLength": 12
+    },
+    {
+      "id": "stSay2",
+      "type": "string",
+      "label": "Speech bubble, small line",
+      "default": "DON'T COME HERE",
+      "maxLength": 26
+    },
+    {
+      "id": "stBrand",
+      "type": "string",
+      "label": "Name on the gold sign",
+      "default": "Oberoi",
+      "maxLength": 16
+    },
+    {
+      "id": "stTitle",
+      "type": "string",
+      "label": "Title at the end",
+      "default": "THE OBEROI STORY",
+      "maxLength": 30
+    },
+    {
+      "id": "stGrand",
+      "type": "file",
+      "label": "The place today",
+      "default": "assets/s1-grand.jpg"
+    },
+    {
+      "id": "stSuit",
+      "type": "file",
+      "label": "Person at the very end (cut-out)",
+      "default": "assets/s1-suit.png"
+    },
+    {
+      "id": "stSky",
+      "type": "file",
+      "label": "Sky",
+      "default": "assets/s1-sky.jpg"
+    },
+    {
+      "id": "stHotel",
+      "type": "file",
+      "label": "Building (cut-out)",
+      "default": "assets/s1-hotel.png"
+    },
+    {
+      "id": "stManBack",
+      "type": "file",
+      "label": "Person from behind (cut-out)",
+      "default": "assets/s1-manback.png"
+    },
+    {
+      "id": "stGuard",
+      "type": "file",
+      "label": "Second person, front (cut-out)",
+      "default": "assets/s1-guard.png"
+    },
+    {
+      "id": "stStreet",
+      "type": "file",
+      "label": "Second place",
+      "default": "assets/s1-street.jpg"
+    },
+    {
+      "id": "stManFront",
+      "type": "file",
+      "label": "Person from the front (cut-out)",
+      "default": "assets/s1-manfront.png"
+    },
+    {
+      "id": "stGuardBack",
+      "type": "file",
+      "label": "Second person from behind (cut-out)",
+      "default": "assets/s1-guardback.png"
+    },
+    {
+      "id": "stTree",
+      "type": "file",
+      "label": "Tree that sweeps across (cut-out)",
+      "default": "assets/s1-tree.png"
+    },
+    {
+      "id": "stWide",
+      "type": "file",
+      "label": "Wide view of the place",
+      "default": "assets/s1-wide.jpg"
+    },
+    {
+      "id": "stOwner",
+      "type": "file",
+      "label": "Person at the end (cut-out)",
+      "default": "assets/s1-owner.png"
+    }
+  ],
+  "template": {
+    "kind": "hyperframes",
+    "path": "doc-story-layers",
+    "variables": {},
+    "overlay": false,
+    "notes": "Arizal editor template doc-story-layers (made by apps/doc-edit/make_templates.py). Its knowledge.md has every setting."
+  },
+  "references": [
+    {
+      "file": "references/r01.mp4",
+      "poster": "references/r01.jpg",
+      "from": "Vivek's 1922 hotel recording",
+      "at": "0:00.00-0:14.30",
+      "length": 14.3,
+      "note": "",
+      "notIncluded": "left out when shared: someone else's video"
+    }
+  ],
+  "mine": [
+    {
+      "file": "mine/m01.mp4",
+      "poster": "mine/m01.jpg",
+      "from": "template doc-story-layers preview",
+      "at": "0:00.00-0:14.30",
+      "length": 14.3,
+      "note": "",
+      "label": "template defaults",
+      "credit": "Vivek Mishra",
+      "muted": true
+    }
+  ],
+  "steps": [],
+  "textIsOurs": true
+}

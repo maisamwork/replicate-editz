@@ -1,0 +1,88 @@
+{
+  "id": "E036",
+  "slug": "e-book-mock-up",
+  "created": "2026-12-12",
+  "references": [],
+  "mine": [
+    {
+      "range": true,
+      "video": "side-hustles",
+      "from": 24.33,
+      "to": 28.33,
+      "at": "24.33-28.33",
+      "length": 4.0,
+      "poster": "mine/p01.jpg",
+      "label": "The e-book",
+      "credit": "Vivek Mishra",
+      "muted": true
+    }
+  ],
+  "name": "E-book mock-up",
+  "aliases": [
+    "book reveal",
+    "3d book"
+  ],
+  "category": "card",
+  "summary": "A 3D book with the real cover turns in, real pages fan out of it, its name and facts land.",
+  "useFor": "Showing a product he made.",
+  "themes": [
+    "talk-screen"
+  ],
+  "tags": [
+    "16:9",
+    "proven"
+  ],
+  "status": "final",
+  "statusNote": "approved by Vivek in the published video",
+  "updated": "2026-12-12",
+  "owner": "Vivek Mishra",
+  "timing": {
+    "length": 4.33,
+    "fps": 30,
+    "beats": []
+  },
+  "look": {
+    "colours": {},
+    "fonts": [],
+    "placement": ""
+  },
+  "sound": [],
+  "params": [
+    {
+      "id": "cover",
+      "type": "string",
+      "label": "cover",
+      "default": "media/sh/eb-p01.jpg"
+    },
+    {
+      "id": "name",
+      "type": "string",
+      "label": "name",
+      "default": "The Real Height Playbook"
+    },
+    {
+      "id": "pageAt",
+      "type": "number",
+      "label": "pageAt",
+      "default": 0.6
+    },
+    {
+      "id": "nameAt",
+      "type": "number",
+      "label": "nameAt",
+      "default": 1
+    }
+  ],
+  "template": {
+    "kind": "external",
+    "path": "kits/talk-scenes/beats/h1.js",
+    "variables": {},
+    "overlay": false,
+    "notes": "Scene `TK.beats.hbook` in kits/talk-scenes/beats/h1.js."
+  },
+  "steps": [
+    "Cover and pages are images of the real product (PDF pages to JPG).",
+    "Times come from his words: transcribe the cut voice (word times), then key each scene's moments (seconds into the section) to the word that names them."
+  ],
+  "textIsOurs": true
+}

@@ -1,0 +1,102 @@
+{
+  "effect": "E013",
+  "ref": "references/r01.mp4",
+  "mine": "mine/m01.mp4",
+  "offset": -0.533,
+  "offsetCorrelation": 0.041,
+  "fps": 30,
+  "checked": "2026-11-28",
+  "checks": [
+    {
+      "id": "length",
+      "label": "Length",
+      "pass": false,
+      "value": "-15 frames (4.50s vs 5.00s)",
+      "limit": "±1 frame"
+    },
+    {
+      "id": "timing",
+      "label": "Timing",
+      "pass": false,
+      "value": "0/1 hits within 1 frame (worst 18)",
+      "limit": "each hit within ±1 frame",
+      "misses": [
+        {
+          "refFrame": 76,
+          "refTime": 2.533,
+          "oursFrame": 42,
+          "gapFrames": -18
+        }
+      ],
+      "refHits": [
+        76
+      ],
+      "oursHits": [
+        9,
+        20,
+        25,
+        29,
+        42
+      ]
+    },
+    {
+      "id": "position",
+      "label": "Position and size",
+      "pass": false,
+      "value": "362 px off at 1080p (largest edge)",
+      "limit": "≤ 6 px at 1080p",
+      "ref": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "ours": [
+        0.1451990632318501,
+        0.25,
+        0.7131147540983607,
+        0.6645833333333333
+      ],
+      "note": "measured on the area that moves; a judgement call for still frames"
+    },
+    {
+      "id": "colour",
+      "label": "Colour",
+      "pass": true,
+      "value": "worst ΔE 4.7",
+      "limit": "ΔE ≤ 5.0 (under 2 is invisible)",
+      "pairs": [
+        {
+          "ref": "#fdfdfd",
+          "ours": "#f3f0ed",
+          "deltaE": 4.74,
+          "share": 0.841
+        }
+      ],
+      "at": 4.967
+    },
+    {
+      "id": "text",
+      "label": "Text",
+      "pass": null,
+      "value": "our words by design (layout checked by position)",
+      "limit": "-",
+      "ref": "[reference text left out of the shared copy]",
+      "ours": [
+        "$5.2 trillion",
+        "promised to Al data centres by 2030",
+        "Source: company filings and analyst estinates, 2025"
+      ]
+    },
+    {
+      "id": "sound",
+      "label": "Sound hits",
+      "pass": null,
+      "value": "one of the clips has no sound",
+      "limit": "-"
+    }
+  ],
+  "sideBySide": "compare.mp4",
+  "watched": null,
+  "measuredOnly": "Claude measured these numbers; it did not watch or listen. The owner's watch decides Final."
+}

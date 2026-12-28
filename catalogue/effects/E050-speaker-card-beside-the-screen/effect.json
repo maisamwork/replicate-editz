@@ -1,0 +1,87 @@
+{
+  "id": "E050",
+  "slug": "speaker-card-beside-the-screen",
+  "created": "2026-12-12",
+  "references": [],
+  "mine": [
+    {
+      "range": true,
+      "video": "side-hustles",
+      "from": 2.8,
+      "to": 6.8,
+      "at": "2.80-6.80",
+      "length": 4.0,
+      "poster": "mine/p01.jpg",
+      "label": "Effort curve",
+      "credit": "Vivek Mishra",
+      "muted": true
+    },
+    {
+      "range": true,
+      "video": "side-hustles",
+      "from": 6.8,
+      "to": 10.8,
+      "at": "6.80-10.80",
+      "length": 4.0,
+      "poster": "mine/p02.jpg",
+      "label": "Three kinds",
+      "credit": "Vivek Mishra",
+      "muted": true
+    },
+    {
+      "range": true,
+      "video": "side-hustles",
+      "from": 10.8,
+      "to": 14.8,
+      "at": "10.80-14.80",
+      "length": 4.0,
+      "poster": "mine/p03.jpg",
+      "label": "The roadmap",
+      "credit": "Vivek Mishra",
+      "muted": true
+    }
+  ],
+  "name": "Speaker card beside the screen",
+  "aliases": [
+    "split",
+    "face card"
+  ],
+  "category": "layout",
+  "summary": "Graphic or screen fills the frame; his cut-out sits in a rounded card at the side (no gap above his head).",
+  "useFor": "Most of a teaching video.",
+  "themes": [
+    "talk-screen"
+  ],
+  "tags": [
+    "16:9",
+    "proven"
+  ],
+  "status": "final",
+  "statusNote": "approved by Vivek in the published video",
+  "updated": "2026-12-12",
+  "owner": "Vivek Mishra",
+  "timing": {
+    "length": 13.86,
+    "fps": 30,
+    "beats": []
+  },
+  "look": {
+    "colours": {},
+    "fonts": [],
+    "placement": ""
+  },
+  "sound": [],
+  "params": [],
+  "template": {
+    "kind": "external",
+    "path": "kits/talk-scenes/engine.js",
+    "variables": {},
+    "overlay": false,
+    "notes": "Made in the build scripts of the side-hustles edit (see steps)."
+  },
+  "steps": [
+    "Cut-out: Apple Vision person mask per frame; harden the alpha so he is not see-through.",
+    "Card position and zoom per section; nothing draws over his face."
+  ],
+  "textIsOurs": true
+}

@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en" data-composition-variables='[
+  {"id":"title","type":"string","label":"Title (*accent* words)","default":"Back in *11 days*","maxLength":60},
+  {"id":"label","type":"string","label":"Small label","default":"Nvidia · 2026","maxLength":40},
+  {"id":"accent","type":"color","label":"Accent colour","default":"#1f5cff"},
+  {"id":"background","type":"color","label":"Background","default":"#0b0c0f"},
+  {"id":"text","type":"color","label":"Text colour","default":"#ffffff"}
+]'>
+<!--
+  Starter for a new catalogue effect (copy this folder into the effect: catalogue/effects/E0xx-name/template/).
+  Rules: every visible thing is a variable above; every frame is a pure function of time (no Date.now, no random
+  without a seed); the timeline is registered in window.__timelines["main"]; length is data-duration on #root.
+  Render: npx -y hyperframes@0.8.138 render . --variables '{"title":"Hello *world*"}' -o out.mp4
+-->
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=1920, height=1080">
+<script src="gsap.min.js"></script>
+<style>
+  html, body { margin: 0; width: 1920px; height: 1080px; overflow: hidden; }
+  #root { position: relative; width: 1920px; height: 1080px; overflow: hidden;
+          font-family: -apple-system, "Inter", "Helvetica Neue", Arial, sans-serif; }
+  #bg { position: absolute; inset: 0; }
+  #label { position: absolute; left: 160px; top: 380px; font-size: 34px; font-weight: 600; letter-spacing: .02em;
+           padding: 6px 16px; border-radius: 8px; color: #fff; }
+  #title { position: absolute; left: 160px; top: 450px; right: 160px; font-size: 128px; font-weight: 800;
+           line-height: 1.02; letter-spacing: -.03em; }
+  #title .w { display: inline-block; margin-right: .22em; will-change: transform, opacity; }
+  #bar { position: absolute; left: 160px; top: 640px; height: 10px; width: 520px; transform-origin: left center; }
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="3.0" data-width="1920" data-height="1080">
+  <div id="bg"></div>
+  <div id="label"></div>
+  <div id="title"></div>
+  <div id="bar"></div>
+</div>
+<script>
+  const V = (window.__hyperframes && window.__hyperframes.getVariables && window.__hyperframes.getVariables()) || {};
+  const get = (id, d) => (V[id] === undefined || V[id] === "" ? d : V[id]);
+  const esc = (s) => String(s).replace(/[&<>]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;" }[c]));
+  const accent = get("accent", "#1f5cff");
+  document.getElementById("bg").style.background = get("background", "#0b0c0f");
+  const label = document.getElementById("label");
+  label.textContent = get("label", "Nvidia · 2026");
+  label.style.background = accent;
+  const title = document.getElementById("title");
+  title.style.color = get("text", "#ffffff");
+  // *word* = accent colour
+  let on = false;
+  title.innerHTML = String(get("title", "Back in *11 days*")).split(/(\*)/).map((part) => {
+    if (part === "*") { on = !on; return ""; }
+    return part.split(/\s+/).filter(Boolean).map((w) => `<span class="w"${on ? ` style="color:${accent}"` : ""}>${esc(w)}</span>`).join("");
+  }).join("");
+  document.getElementById("bar").style.background = accent;
+
+  const tl = gsap.timeline({ paused: true });
+  tl.from("#label", { y: 30, opacity: 0, duration: 0.35, ease: "power3.out" }, 0.0)
+    .from("#title .w", { y: 80, opacity: 0, duration: 0.45, ease: "power3.out", stagger: 0.08 }, 0.12)
+    .from("#bar", { scaleX: 0, duration: 0.5, ease: "power2.inOut" }, 0.55)
+    .to({}, { duration: 3.0 }, 0);
+  window.__timelines = window.__timelines || {};
+  window.__timelines["main"] = tl;
+</script>
+</body>
+</html>

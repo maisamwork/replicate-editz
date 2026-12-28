@@ -1,0 +1,37 @@
+{
+  "id": "talk-screen",
+  "name": "Talk + screen (16:9 teaching video)",
+  "summary": "Vivek's 16:9 teaching look: his cut-out in a card beside a full screen recording or a graphic; near-black ground with a visible grid (or white with a dot patch); lit glass cards; red labels and rings; words arriving from a blur.",
+  "colours": {
+    "ground": "#0b0b0b",
+    "panel": "#0f0f0f",
+    "glass": "#232325",
+    "edge": "#3d3d3f",
+    "accent red": "#ff3b4e",
+    "deep red": "#e0162f",
+    "good green": "#16a34a",
+    "text": "#ffffff"
+  },
+  "fonts": [
+    "Inter / system sans, weight 800-900 for titles, 500 for labels"
+  ],
+  "captions": "None at the bottom unless essential.",
+  "sound": [
+    "Music bed under the voice, restarts per part",
+    "Whoosh on chapter numbers and whip-pans",
+    "Click on screen clicks he says",
+    "Shutter on 'screenshot le lo' prompt cards"
+  ],
+  "rules": [
+    "Layers, back to front: ground + grid -> graphic or screen window -> his card -> labels and rings. Nothing draws over his face.",
+    "Show the whole screen; zoom only where he points; rings follow OCR boxes; labels in free space.",
+    "Every scene moment is keyed to the word he says (word times from the cut voice).",
+    "Cut stumbles and restarts; voice cut on the exact video frames kept (lip sync).",
+    "Blur only private text (email, phone, personal chat titles), tracked by OCR; check the finished render.",
+    "No bottom subtitles unless essential; voice at -14.5 LUFS; one sound per event (whoosh, click, shutter, paper, impact).",
+    "Hard cuts to full face between graphic sections."
+  ],
+  "effects": [],
+  "owner": "Vivek Mishra",
+  "created": "2026-12-12"
+}

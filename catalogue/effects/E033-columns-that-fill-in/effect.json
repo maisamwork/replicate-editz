@@ -1,0 +1,83 @@
+{
+  "id": "E033",
+  "slug": "columns-that-fill-in",
+  "created": "2026-12-12",
+  "references": [],
+  "mine": [
+    {
+      "range": true,
+      "video": "side-hustles",
+      "from": 6.8,
+      "to": 10.8,
+      "at": "6.80-10.80",
+      "length": 4.0,
+      "poster": "mine/p01.jpg",
+      "label": "Three kinds",
+      "credit": "Vivek Mishra",
+      "muted": true
+    }
+  ],
+  "name": "Columns that fill in",
+  "aliases": [
+    "vs columns",
+    "compare columns",
+    "physical vs digital"
+  ],
+  "category": "card",
+  "summary": "Two or three glass columns side by side; each line fills in as he names it, tick or cross per line, VS between.",
+  "useFor": "Comparing kinds of things (physical vs digital, three kinds).",
+  "themes": [
+    "talk-screen"
+  ],
+  "tags": [
+    "16:9",
+    "proven"
+  ],
+  "status": "final",
+  "statusNote": "approved by Vivek in the published video",
+  "updated": "2026-12-12",
+  "owner": "Vivek Mishra",
+  "timing": {
+    "length": 20.66,
+    "fps": 30,
+    "beats": []
+  },
+  "look": {
+    "colours": {},
+    "fonts": [],
+    "placement": ""
+  },
+  "sound": [],
+  "params": [
+    {
+      "id": "cw",
+      "type": "number",
+      "label": "cw",
+      "default": 430
+    },
+    {
+      "id": "gap",
+      "type": "number",
+      "label": "gap",
+      "default": 40
+    },
+    {
+      "id": "minH",
+      "type": "number",
+      "label": "minH",
+      "default": 420
+    }
+  ],
+  "template": {
+    "kind": "external",
+    "path": "kits/talk-scenes/beats/h0.js",
+    "variables": {},
+    "overlay": false,
+    "notes": "Scene `TK.beats.hcols` in kits/talk-scenes/beats/h0.js."
+  },
+  "steps": [
+    "One column per thing; each line has its own time (the word he says).",
+    "Times come from his words: transcribe the cut voice (word times), then key each scene's moments (seconds into the section) to the word that names them."
+  ],
+  "textIsOurs": true
+}

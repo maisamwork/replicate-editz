@@ -1,0 +1,87 @@
+{
+  "id": "E040",
+  "slug": "connector-plug",
+  "created": "2026-12-12",
+  "references": [],
+  "mine": [
+    {
+      "range": true,
+      "video": "side-hustles",
+      "from": 40.33,
+      "to": 44.33,
+      "at": "40.33-44.33",
+      "length": 4.0,
+      "poster": "mine/p01.jpg",
+      "label": "Connector",
+      "credit": "Vivek Mishra",
+      "muted": true
+    }
+  ],
+  "name": "Connector plug",
+  "aliases": [
+    "plug in",
+    "two apps joined"
+  ],
+  "category": "card",
+  "summary": "Two app tiles joined by a cable that plugs in, the connector's name over it.",
+  "useFor": "When he connects one app to another.",
+  "themes": [
+    "talk-screen"
+  ],
+  "tags": [
+    "16:9",
+    "proven"
+  ],
+  "status": "final",
+  "statusNote": "approved by Vivek in the published video",
+  "updated": "2026-12-12",
+  "owner": "Vivek Mishra",
+  "timing": {
+    "length": 7.15,
+    "fps": 30,
+    "beats": []
+  },
+  "look": {
+    "colours": {},
+    "fonts": [],
+    "placement": ""
+  },
+  "sound": [],
+  "params": [
+    {
+      "id": "an",
+      "type": "string",
+      "label": "an",
+      "default": "Super Profile"
+    },
+    {
+      "id": "bn",
+      "type": "string",
+      "label": "bn",
+      "default": "Claude"
+    },
+    {
+      "id": "name",
+      "type": "string",
+      "label": "name",
+      "default": "Connector"
+    },
+    {
+      "id": "at",
+      "type": "number",
+      "label": "at",
+      "default": 5.25
+    }
+  ],
+  "template": {
+    "kind": "external",
+    "path": "kits/talk-scenes/beats/h0.js",
+    "variables": {},
+    "overlay": false,
+    "notes": "Scene `TK.beats.hplug` in kits/talk-scenes/beats/h0.js."
+  },
+  "steps": [
+    "Plug goes in at `at` s, on the word 'connect'."
+  ],
+  "textIsOurs": true
+}

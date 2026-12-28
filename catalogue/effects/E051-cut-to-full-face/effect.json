@@ -1,0 +1,86 @@
+{
+  "id": "E051",
+  "slug": "cut-to-full-face",
+  "created": "2026-12-12",
+  "references": [],
+  "mine": [
+    {
+      "range": true,
+      "video": "side-hustles",
+      "from": 0.0,
+      "to": 2.8,
+      "at": "0.00-2.80",
+      "length": 2.8,
+      "poster": "mine/p01.jpg",
+      "label": "Hook: 100s of side hustles",
+      "credit": "Vivek Mishra",
+      "muted": true
+    },
+    {
+      "range": true,
+      "video": "side-hustles",
+      "from": 60.33,
+      "to": 61.53,
+      "at": "60.33-61.53",
+      "length": 1.2,
+      "poster": "mine/p02.jpg",
+      "label": "Outro",
+      "credit": "Vivek Mishra",
+      "muted": true
+    },
+    {
+      "range": true,
+      "video": "side-hustles",
+      "from": 61.53,
+      "to": 61.93,
+      "at": "61.53-61.93",
+      "length": 0.4,
+      "poster": "mine/p03.jpg",
+      "label": "Whip-pan into the ending",
+      "credit": "Vivek Mishra",
+      "muted": true
+    }
+  ],
+  "name": "Cut to full face",
+  "aliases": [
+    "full face",
+    "talking head"
+  ],
+  "category": "layout",
+  "summary": "Hard cut to his full shot, no graphics, between graphic sections.",
+  "useFor": "Opinions, stories, and to rest the eye.",
+  "themes": [
+    "talk-screen"
+  ],
+  "tags": [
+    "16:9",
+    "proven"
+  ],
+  "status": "final",
+  "statusNote": "approved by Vivek in the published video",
+  "updated": "2026-12-12",
+  "owner": "Vivek Mishra",
+  "timing": {
+    "length": 10.99,
+    "fps": 30,
+    "beats": []
+  },
+  "look": {
+    "colours": {},
+    "fonts": [],
+    "placement": ""
+  },
+  "sound": [],
+  "params": [],
+  "template": {
+    "kind": "external",
+    "path": "kits/talk-scenes/engine.js",
+    "variables": {},
+    "overlay": false,
+    "notes": "Made in the build scripts of the side-hustles edit (see steps)."
+  },
+  "steps": [
+    "Hard cut; no sound effect on the cut."
+  ],
+  "textIsOurs": true
+}

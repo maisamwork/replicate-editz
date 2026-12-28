@@ -1,0 +1,126 @@
+{
+  "id": "E059",
+  "slug": "screen-clip-kept-16-9-in-a-reel",
+  "created": "2026-12-12",
+  "references": [],
+  "mine": [
+    {
+      "range": true,
+      "video": "reel-ebook",
+      "from": 3.62,
+      "to": 5.34,
+      "at": "3.62-5.34",
+      "length": 1.72,
+      "poster": "mine/p01.jpg",
+      "label": "New chat",
+      "credit": "Vivek Mishra",
+      "muted": true
+    },
+    {
+      "range": true,
+      "video": "reel-auto-dm",
+      "from": 3.84,
+      "to": 8.44,
+      "at": "3.84-8.44",
+      "length": 4.6,
+      "poster": "mine/p02.jpg",
+      "label": "Set auto-DM",
+      "credit": "Vivek Mishra",
+      "muted": true
+    },
+    {
+      "range": true,
+      "video": "jensen-reel",
+      "from": 3.22,
+      "to": 8.28,
+      "at": "3.22-8.28",
+      "length": 5.06,
+      "poster": "mine/p03.jpg",
+      "label": "Resigns",
+      "credit": "Vivek Mishra",
+      "muted": true
+    }
+  ],
+  "name": "Screen clip kept 16:9 in a reel",
+  "aliases": [
+    "screen in reel",
+    "16:9 in 9:16",
+    "news clip",
+    "clip on a lit screen"
+  ],
+  "category": "screen",
+  "summary": "The screen recording stays 16:9 (whole screen) on the top part of the reel, with a slow push-in to what he names.",
+  "useFor": "Any screen moment in a reel.",
+  "themes": [
+    "reel-story"
+  ],
+  "tags": [
+    "9:16",
+    "proven"
+  ],
+  "status": "final",
+  "statusNote": "approved by Vivek in the published video",
+  "updated": "2026-12-12",
+  "owner": "Vivek Mishra",
+  "timing": {
+    "length": 3.73,
+    "fps": 30,
+    "beats": []
+  },
+  "look": {
+    "colours": {},
+    "fonts": [],
+    "placement": ""
+  },
+  "sound": [],
+  "params": [
+    {
+      "id": "src",
+      "type": "string",
+      "label": "src",
+      "default": "Claude"
+    },
+    {
+      "id": "z0",
+      "type": "number",
+      "label": "z0",
+      "default": 1
+    },
+    {
+      "id": "z1",
+      "type": "number",
+      "label": "z1",
+      "default": 1.35
+    },
+    {
+      "id": "fx",
+      "type": "number",
+      "label": "fx",
+      "default": 56
+    },
+    {
+      "id": "fy",
+      "type": "number",
+      "label": "fy",
+      "default": 62
+    },
+    {
+      "id": "zat",
+      "type": "number",
+      "label": "zat",
+      "default": 0.3
+    }
+  ],
+  "template": {
+    "kind": "external",
+    "path": "kits/talk-scenes/beats/j0.js",
+    "variables": {},
+    "overlay": false,
+    "notes": "Scene `TK.beats.jclip` in kits/talk-scenes/beats/j0.js."
+  },
+  "steps": [
+    "Never crop to a narrow column; crop only sides that need no attention.",
+    "Clip keys (his second, recording second) so the click happens on 'click'."
+  ],
+  "textIsOurs": true
+}

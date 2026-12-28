@@ -1,0 +1,93 @@
+{
+  "id": "E057",
+  "slug": "phone-dm-chat",
+  "created": "2026-12-12",
+  "references": [],
+  "mine": [
+    {
+      "range": true,
+      "video": "reel-auto-dm",
+      "from": 10.66,
+      "to": 14.94,
+      "at": "10.66-14.94",
+      "length": 4.28,
+      "poster": "mine/p01.jpg",
+      "label": "Lands in DMs",
+      "credit": "Vivek Mishra",
+      "muted": true
+    },
+    {
+      "range": true,
+      "video": "reel-auto-dm",
+      "from": 14.94,
+      "to": 17.86,
+      "at": "14.94-17.86",
+      "length": 2.92,
+      "poster": "mine/p02.jpg",
+      "label": "Tap the button",
+      "credit": "Vivek Mishra",
+      "muted": true
+    }
+  ],
+  "name": "Phone DM chat",
+  "aliases": [
+    "dm chat",
+    "instagram chat"
+  ],
+  "category": "story",
+  "summary": "The chat open on a phone: their message with a button; tapping it opens the product.",
+  "useFor": "Showing what the follower receives.",
+  "themes": [
+    "reel-story"
+  ],
+  "tags": [
+    "9:16",
+    "proven"
+  ],
+  "status": "final",
+  "statusNote": "approved by Vivek in the published video",
+  "updated": "2026-12-12",
+  "owner": "Vivek Mishra",
+  "timing": {
+    "length": 3.6,
+    "fps": 30,
+    "beats": []
+  },
+  "look": {
+    "colours": {},
+    "fonts": [],
+    "placement": ""
+  },
+  "sound": [],
+  "params": [
+    {
+      "id": "reply",
+      "type": "string",
+      "label": "reply",
+      "default": "Sent! Check your DMs 📩"
+    },
+    {
+      "id": "product",
+      "type": "string",
+      "label": "product",
+      "default": "The Real Height Playbook"
+    },
+    {
+      "id": "price",
+      "type": "string",
+      "label": "price",
+      "default": "₹99"
+    }
+  ],
+  "template": {
+    "kind": "external",
+    "path": "kits/talk-scenes/beats/r0.js",
+    "variables": {},
+    "overlay": false,
+    "notes": "Scene `TK.beats.rchat` in kits/talk-scenes/beats/r0.js."
+  },
+  "steps": [
+    "The tap happens on the word 'click'/'tap'."
+  ],
+  "textIsOurs": true
+}

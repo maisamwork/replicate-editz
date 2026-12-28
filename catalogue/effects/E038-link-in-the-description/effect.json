@@ -1,0 +1,88 @@
+{
+  "id": "E038",
+  "slug": "link-in-the-description",
+  "created": "2026-12-12",
+  "references": [],
+  "mine": [
+    {
+      "range": true,
+      "video": "side-hustles",
+      "from": 32.33,
+      "to": 36.33,
+      "at": "32.33-36.33",
+      "length": 4.0,
+      "poster": "mine/p01.jpg",
+      "label": "Super Profile: link",
+      "credit": "Vivek Mishra",
+      "muted": true
+    }
+  ],
+  "name": "Link in the description",
+  "aliases": [
+    "description box",
+    "link below"
+  ],
+  "category": "card",
+  "summary": "The real logo and name, then a YouTube description box with the line marked and 'Link in the description'.",
+  "useFor": "The first time he names a tool or offer that is linked below.",
+  "themes": [
+    "talk-screen"
+  ],
+  "tags": [
+    "16:9",
+    "proven"
+  ],
+  "status": "final",
+  "statusNote": "approved by Vivek in the published video",
+  "updated": "2026-12-12",
+  "owner": "Vivek Mishra",
+  "timing": {
+    "length": 5.75,
+    "fps": 30,
+    "beats": []
+  },
+  "look": {
+    "colours": {},
+    "fonts": [],
+    "placement": ""
+  },
+  "sound": [],
+  "params": [
+    {
+      "id": "wordText",
+      "type": "string",
+      "label": "wordText",
+      "default": "Super Profile"
+    },
+    {
+      "id": "intro",
+      "type": "string",
+      "label": "intro",
+      "default": "Sign up here to sell your e-book:"
+    },
+    {
+      "id": "line",
+      "type": "string",
+      "label": "line",
+      "default": "Super Profile: superprofile.bio"
+    },
+    {
+      "id": "call",
+      "type": "string",
+      "label": "call",
+      "default": "Link in the description"
+    }
+  ],
+  "template": {
+    "kind": "external",
+    "path": "kits/talk-scenes/beats/h1.js",
+    "variables": {},
+    "overlay": false,
+    "notes": "Scene `TK.beats.hlink` in kits/talk-scenes/beats/h1.js."
+  },
+  "steps": [
+    "Only the one product in the box (no other links).",
+    "Use the real logo as a vector."
+  ],
+  "textIsOurs": true
+}

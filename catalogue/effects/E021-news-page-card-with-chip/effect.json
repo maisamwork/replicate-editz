@@ -1,0 +1,108 @@
+{
+  "id": "E021",
+  "slug": "news-page-card-with-chip",
+  "name": "News pages on paper with a marker",
+  "aliases": [
+    "news page",
+    "headline stack",
+    "jpress"
+  ],
+  "category": "proof",
+  "summary": "One real news page on paper, or a stack landing one after another; an optional red marker box round the whole line that matters (never crossing it).",
+  "useFor": "Backing what he says with the real report.",
+  "themes": [
+    "news-split"
+  ],
+  "tags": [
+    "9:16",
+    "proven"
+  ],
+  "status": "final",
+  "statusNote": "approved by Vivek in the published reels",
+  "created": "2026-11-28",
+  "updated": "2026-12-12",
+  "timing": {
+    "length": 5.06,
+    "fps": 30,
+    "beats": []
+  },
+  "look": {
+    "colours": {},
+    "fonts": [],
+    "placement": ""
+  },
+  "sound": [],
+  "params": [
+    {
+      "id": "img",
+      "type": "file",
+      "label": "Page crop",
+      "default": ""
+    },
+    {
+      "id": "lab",
+      "type": "string",
+      "label": "Label",
+      "default": "12 Nov 2026",
+      "maxLength": 40
+    },
+    {
+      "id": "chip",
+      "type": "string",
+      "label": "Chip (*accent*)",
+      "default": "He *resigned*. No report says he was forced out.",
+      "maxLength": 90
+    }
+  ],
+  "template": {
+    "kind": "external",
+    "path": "kits/talk-scenes/beats/j0.js",
+    "variables": {},
+    "overlay": false,
+    "notes": "Scene `TK.beats.jpress` in kits/talk-scenes/beats/j0.js."
+  },
+  "references": [],
+  "mine": [
+    {
+      "range": true,
+      "video": "jensen-reel",
+      "from": 8.28,
+      "to": 13.37,
+      "at": "8.28-13.37",
+      "length": 5.09,
+      "poster": "mine/p01.jpg",
+      "label": "Affairs",
+      "credit": "Vivek Mishra",
+      "muted": true
+    },
+    {
+      "range": true,
+      "video": "jensen-reel",
+      "from": 40.9,
+      "to": 43.88,
+      "at": "40.90-43.88",
+      "length": 2.98,
+      "poster": "mine/p02.jpg",
+      "label": "Online",
+      "credit": "Vivek Mishra",
+      "muted": true
+    },
+    {
+      "range": true,
+      "video": "jensen-reel",
+      "from": 66.06,
+      "to": 67.04,
+      "at": "66.06-67.04",
+      "length": 0.98,
+      "poster": "mine/p03.jpg",
+      "label": "Bezos headline",
+      "credit": "Vivek Mishra",
+      "muted": true
+    }
+  ],
+  "steps": [
+    "Times come from his words: transcribe the cut voice (word times), then key each scene's moments (seconds into the section) to the word that names them."
+  ],
+  "textIsOurs": true,
+  "owner": "Vivek Mishra"
+}

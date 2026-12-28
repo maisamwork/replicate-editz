@@ -1,0 +1,93 @@
+{
+  "id": "E042",
+  "slug": "creator-profile-card",
+  "created": "2026-12-12",
+  "references": [],
+  "mine": [
+    {
+      "range": true,
+      "video": "side-hustles",
+      "from": 48.33,
+      "to": 52.33,
+      "at": "48.33-52.33",
+      "length": 4.0,
+      "poster": "mine/p01.jpg",
+      "label": "Chadtag",
+      "credit": "Vivek Mishra",
+      "muted": true
+    }
+  ],
+  "name": "Creator profile card",
+  "aliases": [
+    "creator card",
+    "channel card"
+  ],
+  "category": "proof",
+  "summary": "A real creator: avatar, name, handle and subscriber count, then what they sell (product image and price).",
+  "useFor": "When he names a creator as an example.",
+  "themes": [
+    "talk-screen"
+  ],
+  "tags": [
+    "16:9",
+    "proven"
+  ],
+  "status": "final",
+  "statusNote": "approved by Vivek in the published video",
+  "updated": "2026-12-12",
+  "owner": "Vivek Mishra",
+  "timing": {
+    "length": 15.95,
+    "fps": 30,
+    "beats": []
+  },
+  "look": {
+    "colours": {},
+    "fonts": [],
+    "placement": ""
+  },
+  "sound": [],
+  "params": [
+    {
+      "id": "name",
+      "type": "string",
+      "label": "name",
+      "default": "Chadtag"
+    },
+    {
+      "id": "handle",
+      "type": "string",
+      "label": "handle",
+      "default": "@chadtag"
+    },
+    {
+      "id": "subs",
+      "type": "string",
+      "label": "subs",
+      "default": "795K subscribers"
+    },
+    {
+      "id": "productLabel",
+      "type": "string",
+      "label": "productLabel",
+      "default": "His own e-book · ₹499"
+    },
+    {
+      "id": "productAt",
+      "type": "number",
+      "label": "productAt",
+      "default": 6.5
+    }
+  ],
+  "template": {
+    "kind": "external",
+    "path": "kits/talk-scenes/beats/h1.js",
+    "variables": {},
+    "overlay": false,
+    "notes": "Scene `TK.beats.hcreator` in kits/talk-scenes/beats/h1.js."
+  },
+  "steps": [
+    "Use the real channel avatar, count and product page (screenshot of the public page)."
+  ],
+  "textIsOurs": true
+}

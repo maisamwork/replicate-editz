@@ -1,0 +1,81 @@
+{
+  "id": "E041",
+  "slug": "height-bars",
+  "created": "2026-12-12",
+  "references": [],
+  "mine": [
+    {
+      "range": true,
+      "video": "side-hustles",
+      "from": 44.33,
+      "to": 48.33,
+      "at": "44.33-48.33",
+      "length": 4.0,
+      "poster": "mine/p01.jpg",
+      "label": "Heights",
+      "credit": "Vivek Mishra",
+      "muted": true
+    }
+  ],
+  "name": "Height bars",
+  "aliases": [
+    "bar chart",
+    "growing bars"
+  ],
+  "category": "data",
+  "summary": "Bars grow to values as he says them, labelled, against a scale.",
+  "useFor": "Comparing a few numbers he reads out.",
+  "themes": [
+    "talk-screen"
+  ],
+  "tags": [
+    "16:9",
+    "proven"
+  ],
+  "status": "final",
+  "statusNote": "approved by Vivek in the published video",
+  "updated": "2026-12-12",
+  "owner": "Vivek Mishra",
+  "timing": {
+    "length": 11.4,
+    "fps": 30,
+    "beats": []
+  },
+  "look": {
+    "colours": {},
+    "fonts": [],
+    "placement": ""
+  },
+  "sound": [],
+  "params": [
+    {
+      "id": "ax",
+      "type": "number",
+      "label": "ax",
+      "default": 700
+    },
+    {
+      "id": "ay",
+      "type": "number",
+      "label": "ay",
+      "default": 560
+    },
+    {
+      "id": "gs",
+      "type": "number",
+      "label": "gs",
+      "default": 0.9
+    }
+  ],
+  "template": {
+    "kind": "external",
+    "path": "kits/talk-scenes/beats/h1.js",
+    "variables": {},
+    "overlay": false,
+    "notes": "Scene `TK.beats.hheights` in kits/talk-scenes/beats/h1.js."
+  },
+  "steps": [
+    "Times come from his words: transcribe the cut voice (word times), then key each scene's moments (seconds into the section) to the word that names them."
+  ],
+  "textIsOurs": true
+}

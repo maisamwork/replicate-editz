@@ -1,0 +1,175 @@
+{
+  "effect": "E015",
+  "ref": "references/r01.mp4",
+  "mine": "mine/m01.mp4",
+  "offset": -0.667,
+  "offsetCorrelation": 0.305,
+  "fps": 30,
+  "checked": "2026-11-28",
+  "checks": [
+    {
+      "id": "length",
+      "label": "Length",
+      "pass": false,
+      "value": "+14 frames (5.00s vs 4.52s)",
+      "limit": "±1 frame"
+    },
+    {
+      "id": "timing",
+      "label": "Timing",
+      "pass": false,
+      "value": "1/2 hits within 1 frame (worst 2)",
+      "limit": "each hit within ±1 frame",
+      "misses": [
+        {
+          "refFrame": 23,
+          "refTime": 0.767,
+          "oursFrame": 1,
+          "gapFrames": -2
+        }
+      ],
+      "refHits": [
+        23,
+        103
+      ],
+      "oursHits": [
+        1,
+        6,
+        13,
+        18,
+        26,
+        32,
+        38,
+        43,
+        47,
+        51,
+        55,
+        59,
+        64,
+        69,
+        73,
+        79,
+        83,
+        88,
+        93,
+        97,
+        101,
+        107,
+        111,
+        115,
+        119,
+        125,
+        129,
+        133,
+        137,
+        142,
+        147
+      ]
+    },
+    {
+      "id": "position",
+      "label": "Position and size",
+      "pass": true,
+      "value": "0 px off at 1080p (largest edge)",
+      "limit": "≤ 6 px at 1080p",
+      "ref": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "ours": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "note": "measured on the area that moves; a judgement call for still frames"
+    },
+    {
+      "id": "colour",
+      "label": "Colour",
+      "pass": false,
+      "value": "worst ΔE 23.0",
+      "limit": "ΔE ≤ 5.0 (under 2 is invisible)",
+      "pairs": [
+        {
+          "ref": "#361806",
+          "ours": "#080405",
+          "deltaE": 22.96,
+          "share": 0.055
+        },
+        {
+          "ref": "#36251a",
+          "ours": "#080405",
+          "deltaE": 19.07,
+          "share": 0.05
+        },
+        {
+          "ref": "#170a04",
+          "ours": "#080405",
+          "deltaE": 5.36,
+          "share": 0.048
+        }
+      ],
+      "at": 4.467
+    },
+    {
+      "id": "text",
+      "label": "Text",
+      "pass": null,
+      "value": "our words by design (layout checked by position)",
+      "limit": "-",
+      "ref": "[reference text left out of the shared copy]",
+      "ours": [
+        "i motion. IE",
+        "would have",
+        ". He nevet",
+        "If the offer",
+        "m would be",
+        "ost brighly",
+        "the year.",
+        "he board to",
+        "visers",
+        "this",
+        "for jit both",
+        "The bankers, ledby two of",
+        "the largest firms on the street,",
+        "increased their offer for the",
+        "young browser maker to $28 a",
+        "share yesterday, raising the",
+        "deal's worth to $2.9 billion.",
+        "The offer price is $3 above",
+        "where the shares closed on",
+        "Monday, before rumors of the",
+        "offer surfaced. The price was",
+        "raised from the $24 to $26",
+        "range set last week.",
+        "lodos had naver adked her",
+        "Analy",
+        "meet",
+        "neт",
+        "for",
+        "lawye",
+        "comp",
+        "done",
+        "filed",
+        "SUCCC",
+        "amot",
+        "lever",
+        "Analy",
+        "WO"
+      ]
+    },
+    {
+      "id": "sound",
+      "label": "Sound hits",
+      "pass": null,
+      "value": "one of the clips has no sound",
+      "limit": "-"
+    }
+  ],
+  "sideBySide": "compare.mp4",
+  "watched": null,
+  "measuredOnly": "Claude measured these numbers; it did not watch or listen. The owner's watch decides Final."
+}

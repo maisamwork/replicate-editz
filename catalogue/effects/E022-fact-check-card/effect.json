@@ -1,0 +1,85 @@
+{
+  "id": "E022",
+  "slug": "fact-check-card",
+  "name": "Closing clip over a moving glow",
+  "aliases": [
+    "end clip",
+    "closing clip",
+    "jend"
+  ],
+  "category": "end",
+  "summary": "The closing clip, wide across the frame over a dark, slowly moving glow; no label on a joke clip.",
+  "useFor": "The last beat of a news reel.",
+  "themes": [
+    "news-split"
+  ],
+  "tags": [
+    "9:16",
+    "proven"
+  ],
+  "status": "final",
+  "statusNote": "approved by Vivek in the published reels",
+  "created": "2026-11-28",
+  "updated": "2026-12-12",
+  "timing": {
+    "length": 4.33,
+    "fps": 30,
+    "beats": []
+  },
+  "look": {
+    "colours": {},
+    "fonts": [],
+    "placement": ""
+  },
+  "sound": [],
+  "params": [
+    {
+      "id": "said",
+      "type": "string",
+      "label": "What was said",
+      "default": "3–4 affairs",
+      "maxLength": 60
+    },
+    {
+      "id": "is_",
+      "type": "string",
+      "label": "What is true (*accent*)",
+      "default": "",
+      "maxLength": 160
+    },
+    {
+      "id": "src",
+      "type": "string",
+      "label": "Source line",
+      "default": "",
+      "maxLength": 90
+    }
+  ],
+  "template": {
+    "kind": "external",
+    "path": "kits/talk-scenes/beats/j0.js",
+    "variables": {},
+    "overlay": false,
+    "notes": "Scene `TK.beats.jend` in kits/talk-scenes/beats/j0.js."
+  },
+  "references": [],
+  "mine": [
+    {
+      "range": true,
+      "video": "jensen-reel",
+      "from": 106.62,
+      "to": 115.32,
+      "at": "106.62-115.32",
+      "length": 8.7,
+      "poster": "mine/p01.jpg",
+      "label": "Jensen's message",
+      "credit": "Vivek Mishra",
+      "muted": true
+    }
+  ],
+  "steps": [
+    "Times come from his words: transcribe the cut voice (word times), then key each scene's moments (seconds into the section) to the word that names them."
+  ],
+  "textIsOurs": true,
+  "owner": "Vivek Mishra"
+}

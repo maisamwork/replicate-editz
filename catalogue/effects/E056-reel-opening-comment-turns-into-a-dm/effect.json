@@ -1,0 +1,87 @@
+{
+  "id": "E056",
+  "slug": "reel-opening-comment-turns-into-a-dm",
+  "created": "2026-12-12",
+  "references": [],
+  "mine": [
+    {
+      "range": true,
+      "video": "reel-auto-dm",
+      "from": 0,
+      "to": 3.84,
+      "at": "0.00-3.84",
+      "length": 3.84,
+      "poster": "mine/p01.jpg",
+      "label": "Opening: comment to DM",
+      "credit": "Vivek Mishra",
+      "muted": true
+    }
+  ],
+  "name": "Reel opening: comment turns into a DM",
+  "aliases": [
+    "auto-dm hook",
+    "comment to dm"
+  ],
+  "category": "hook",
+  "summary": "A comment with the keyword appears, then the DM arrives in an inbox among other chats.",
+  "useFor": "A reel about automation or a lead magnet.",
+  "themes": [
+    "reel-story"
+  ],
+  "tags": [
+    "9:16",
+    "proven"
+  ],
+  "status": "final",
+  "statusNote": "approved by Vivek in the published video",
+  "updated": "2026-12-12",
+  "owner": "Vivek Mishra",
+  "timing": {
+    "length": 3.84,
+    "fps": 30,
+    "beats": []
+  },
+  "look": {
+    "colours": {},
+    "fonts": [],
+    "placement": ""
+  },
+  "sound": [],
+  "params": [
+    {
+      "id": "word",
+      "type": "string",
+      "label": "word",
+      "default": "guide"
+    },
+    {
+      "id": "sender",
+      "type": "string",
+      "label": "sender",
+      "default": "vivekmishra.ai"
+    },
+    {
+      "id": "msg",
+      "type": "string",
+      "label": "msg",
+      "default": "Here's the guide you asked for 👇"
+    },
+    {
+      "id": "btn",
+      "type": "string",
+      "label": "btn",
+      "default": "Send me the Guide"
+    }
+  ],
+  "template": {
+    "kind": "external",
+    "path": "kits/talk-scenes/beats/r0.js",
+    "variables": {},
+    "overlay": false,
+    "notes": "Scene `TK.beats.rdm` in kits/talk-scenes/beats/r0.js."
+  },
+  "steps": [
+    "Show the inbox with other chats so it reads as Instagram DMs."
+  ],
+  "textIsOurs": true
+}

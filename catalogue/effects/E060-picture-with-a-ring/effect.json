@@ -1,0 +1,111 @@
+{
+  "id": "E060",
+  "slug": "picture-with-a-ring",
+  "created": "2026-12-12",
+  "references": [],
+  "mine": [
+    {
+      "range": true,
+      "video": "reel-73k",
+      "from": 4.4,
+      "to": 8.82,
+      "at": "4.40-8.82",
+      "length": 4.42,
+      "poster": "mine/p01.jpg",
+      "label": "Not consistent",
+      "credit": "Vivek Mishra",
+      "muted": true
+    },
+    {
+      "range": true,
+      "video": "jensen-reel",
+      "from": 16.2,
+      "to": 19.4,
+      "at": "16.20-19.40",
+      "length": 3.2,
+      "poster": "mine/p02.jpg",
+      "label": "Chinese spy",
+      "credit": "Vivek Mishra",
+      "muted": true
+    },
+    {
+      "range": true,
+      "video": "reel-73k",
+      "from": 8.82,
+      "to": 11.52,
+      "at": "8.82-11.52",
+      "length": 2.7,
+      "poster": "mine/p03.jpg",
+      "label": "Consistent",
+      "credit": "Vivek Mishra",
+      "muted": true
+    }
+  ],
+  "name": "Picture with a ring",
+  "aliases": [
+    "screenshot ring",
+    "proof screenshot"
+  ],
+  "category": "photo",
+  "summary": "A real screenshot pushes in to a number or line, ringed in red.",
+  "useFor": "Proof screenshots (earnings, analytics).",
+  "themes": [
+    "reel-story"
+  ],
+  "tags": [
+    "9:16",
+    "proven"
+  ],
+  "status": "final",
+  "statusNote": "approved by Vivek in the published video",
+  "updated": "2026-12-12",
+  "owner": "Vivek Mishra",
+  "timing": {
+    "length": 4.25,
+    "fps": 30,
+    "beats": []
+  },
+  "look": {
+    "colours": {},
+    "fonts": [],
+    "placement": ""
+  },
+  "sound": [],
+  "params": [
+    {
+      "id": "name",
+      "type": "string",
+      "label": "name",
+      "default": "My YouTube Studio · November"
+    },
+    {
+      "id": "z1",
+      "type": "number",
+      "label": "z1",
+      "default": 1.7
+    },
+    {
+      "id": "zat",
+      "type": "number",
+      "label": "zat",
+      "default": 0.5
+    },
+    {
+      "id": "zd",
+      "type": "number",
+      "label": "zd",
+      "default": 1.3
+    }
+  ],
+  "template": {
+    "kind": "external",
+    "path": "kits/talk-scenes/beats/j0.js",
+    "variables": {},
+    "overlay": false,
+    "notes": "Scene `TK.beats.jpic` in kits/talk-scenes/beats/j0.js."
+  },
+  "steps": [
+    "Blur private data in the screenshot first."
+  ],
+  "textIsOurs": true
+}

@@ -1,0 +1,161 @@
+{
+  "id": "E001",
+  "slug": "bars-with-a-bracket",
+  "name": "Bars with a bracket",
+  "aliases": [
+    "bar bracket",
+    "bars with bracket",
+    "gap bars"
+  ],
+  "category": "data",
+  "summary": "Bars rise one after the other while their numbers count up. Then a dashed line runs from the top of the first bar, and a bracket marks the gap up to the last one with your label. Write the bars as Label:number, separated by |.",
+  "useFor": "A comparison where the gap is the point.",
+  "themes": [
+    "dark-archive"
+  ],
+  "tags": [
+    "documentary",
+    "data",
+    "dark archive",
+    "16:9"
+  ],
+  "status": "draft",
+  "statusNote": "matched by eye in apps/doc-edit/review; not yet measured with vr.py check",
+  "created": "2026-11-28",
+  "updated": "2026-11-28",
+  "timing": {
+    "length": 6.0,
+    "fps": 30,
+    "fixedLength": true,
+    "beats": [
+      {
+        "at": 0.5,
+        "what": "bars rise one after the other, 0.35 s apart, numbers counting"
+      },
+      {
+        "at": null,
+        "what": "then a dashed line runs from the top of the first bar"
+      },
+      {
+        "at": null,
+        "what": "then the bracket closes up to the last bar and its label appears"
+      }
+    ]
+  },
+  "look": {
+    "colours": {
+      "glow": "#2b55ff",
+      "edge": "#5f84ff",
+      "pale": "#ffffff"
+    },
+    "fonts": [],
+    "placement": "full screen"
+  },
+  "sound": [
+    {
+      "at": 0.5,
+      "kind": "tick",
+      "gain": -8.9
+    },
+    {
+      "at": 0.85,
+      "kind": "tick",
+      "gain": -8.9
+    },
+    {
+      "at": 1.2,
+      "kind": "tick",
+      "gain": -8.9
+    },
+    {
+      "at": 1.55,
+      "kind": "tick",
+      "gain": -8.9
+    },
+    {
+      "at": 3.0,
+      "kind": "stroke",
+      "gain": -10.5
+    },
+    {
+      "at": 3.5,
+      "kind": "impact",
+      "gain": -10.5
+    }
+  ],
+  "params": [
+    {
+      "id": "glow",
+      "type": "color",
+      "label": "Glow colour",
+      "default": "#2b55ff"
+    },
+    {
+      "id": "edge",
+      "type": "color",
+      "label": "Edge colour",
+      "default": "#5f84ff"
+    },
+    {
+      "id": "pale",
+      "type": "color",
+      "label": "Pale colour",
+      "default": "#ffffff"
+    },
+    {
+      "id": "barTitle",
+      "type": "string",
+      "label": "Title",
+      "default": "Money spent on data centres, $ billion",
+      "maxLength": 60
+    },
+    {
+      "id": "barData",
+      "type": "string",
+      "label": "Bars: Label:number, separated by |",
+      "default": "2019:12|2021:28|2023:95|2025:310",
+      "maxLength": 120
+    },
+    {
+      "id": "barNote",
+      "type": "string",
+      "label": "Label on the bracket",
+      "default": "26 times more",
+      "maxLength": 22
+    }
+  ],
+  "template": {
+    "kind": "hyperframes",
+    "path": "doc-bar-bracket",
+    "variables": {},
+    "overlay": false,
+    "notes": "Arizal editor template doc-bar-bracket (made by apps/doc-edit/make_templates.py). Its knowledge.md has every setting."
+  },
+  "references": [
+    {
+      "file": "references/r01.mp4",
+      "poster": "references/r01.jpg",
+      "from": "IDK Show film 5:05, 11:18",
+      "at": "0:00.00-0:06.00",
+      "length": 6.0,
+      "note": "",
+      "video": "idk-show-film",
+      "notIncluded": "left out when shared: someone else's video"
+    }
+  ],
+  "mine": [
+    {
+      "file": "mine/m01.mp4",
+      "poster": "mine/m01.jpg",
+      "from": "template doc-bar-bracket preview",
+      "at": "0:00.00-0:06.00",
+      "length": 6.0,
+      "note": "",
+      "label": "template defaults",
+      "credit": "Vivek Mishra",
+      "muted": true
+    }
+  ],
+  "steps": [],
+  "textIsOurs": true
+}

@@ -1,0 +1,92 @@
+{
+  "id": "E028",
+  "slug": "punch-in-zoom",
+  "name": "Punch-in zoom",
+  "aliases": [
+    "punch in",
+    "zoom cut",
+    "jump cut zoom",
+    "push in"
+  ],
+  "category": "camera",
+  "summary": "Zoom into the footage for a beat (instant or eased) to hide a jump cut or hit a word.",
+  "useFor": "",
+  "themes": [
+    "camera"
+  ],
+  "tags": [
+    "built-in"
+  ],
+  "status": "draft",
+  "statusNote": "built into vr.py (ffmpeg); preview with: vr.py preview \"Punch-in zoom\"",
+  "created": "2026-11-28",
+  "updated": "2026-11-30",
+  "timing": {
+    "length": null,
+    "fps": 30,
+    "beats": []
+  },
+  "look": {
+    "colours": {},
+    "fonts": [],
+    "placement": ""
+  },
+  "sound": [],
+  "params": [
+    {
+      "id": "zoom",
+      "type": "number",
+      "label": "Zoom",
+      "default": 1.2,
+      "min": 1.0,
+      "max": 2.0
+    },
+    {
+      "id": "ease",
+      "type": "number",
+      "label": "Ease in (s, 0 = instant)",
+      "default": 0,
+      "min": 0,
+      "max": 2
+    },
+    {
+      "id": "focusX",
+      "type": "number",
+      "label": "Focus left-right (0-1)",
+      "default": 0.5,
+      "min": 0,
+      "max": 1
+    },
+    {
+      "id": "focusY",
+      "type": "number",
+      "label": "Focus up-down (0-1)",
+      "default": 0.42,
+      "min": 0,
+      "max": 1
+    }
+  ],
+  "template": {
+    "kind": "ffmpeg",
+    "path": "punch-in",
+    "variables": {},
+    "overlay": false,
+    "notes": ""
+  },
+  "references": [],
+  "mine": [
+    {
+      "file": "mine/m01.mp4",
+      "poster": "mine/m01.jpg",
+      "from": "test card (no footage)",
+      "at": "0:00.00-0:03.50",
+      "length": 3.5,
+      "note": "",
+      "label": "zoomed in 1.3x from 1.0s, eased 0.3s",
+      "credit": "Vivek Mishra",
+      "muted": true
+    }
+  ],
+  "steps": [],
+  "textIsOurs": true
+}

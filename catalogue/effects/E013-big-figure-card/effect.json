@@ -1,0 +1,146 @@
+{
+  "id": "E013",
+  "slug": "big-figure-card",
+  "name": "Big figure card",
+  "aliases": [
+    "big figure",
+    "big number card"
+  ],
+  "category": "data",
+  "summary": "One huge number on white. It counts up fast and lands, a thick line draws under it, then one line says what it is and a small line names the source. For the number that must land.",
+  "useFor": "The single number the viewer must remember.",
+  "themes": [
+    "paper-desk"
+  ],
+  "tags": [
+    "documentary",
+    "data",
+    "paper",
+    "paper desk",
+    "16:9"
+  ],
+  "status": "draft",
+  "statusNote": "matched by eye in apps/doc-edit/review; not yet measured with vr.py check",
+  "created": "2026-11-28",
+  "updated": "2026-11-28",
+  "timing": {
+    "length": 4.5,
+    "fps": 30,
+    "fixedLength": false,
+    "beats": [
+      {
+        "at": null,
+        "what": "0.2 to 1.4 s: the number counts up fast and lands with a small overshoot"
+      },
+      {
+        "at": 1.5,
+        "what": "a thick line draws under it"
+      },
+      {
+        "at": 1.8,
+        "what": "the label; 2.3 s: the source line"
+      }
+    ]
+  },
+  "look": {
+    "colours": {
+      "glow": "#ff3b30",
+      "edge": "#0c0c0e",
+      "pale": "#f4f3ef"
+    },
+    "fonts": [],
+    "placement": "full screen"
+  },
+  "sound": [
+    {
+      "at": 0.2,
+      "kind": "roll",
+      "gain": -14.0
+    },
+    {
+      "at": 1.4,
+      "kind": "impact",
+      "gain": -9.4
+    },
+    {
+      "at": 1.6,
+      "kind": "stroke",
+      "gain": -10.5
+    }
+  ],
+  "params": [
+    {
+      "id": "glow",
+      "type": "color",
+      "label": "Glow colour",
+      "default": "#ff3b30"
+    },
+    {
+      "id": "edge",
+      "type": "color",
+      "label": "Edge colour",
+      "default": "#0c0c0e"
+    },
+    {
+      "id": "pale",
+      "type": "color",
+      "label": "Pale colour",
+      "default": "#f4f3ef"
+    },
+    {
+      "id": "figText",
+      "type": "string",
+      "label": "The number (with its sign or unit)",
+      "default": "$5.2 trillion",
+      "maxLength": 18
+    },
+    {
+      "id": "figLabel",
+      "type": "string",
+      "label": "What it is",
+      "default": "promised to AI data centres by 2030",
+      "maxLength": 70
+    },
+    {
+      "id": "figSource",
+      "type": "string",
+      "label": "Source, small",
+      "default": "Source: company filings and analyst estimates, 2025",
+      "maxLength": 90
+    }
+  ],
+  "template": {
+    "kind": "hyperframes",
+    "path": "doc-big-figure",
+    "variables": {},
+    "overlay": false,
+    "notes": "Arizal editor template doc-big-figure (made by apps/doc-edit/make_templates.py). Its knowledge.md has every setting."
+  },
+  "references": [
+    {
+      "file": "references/r01.mp4",
+      "poster": "references/r01.jpg",
+      "from": "IDK Show film 12:02",
+      "at": "0:00.00-0:05.00",
+      "length": 5.0,
+      "note": "",
+      "video": "idk-show-film",
+      "notIncluded": "left out when shared: someone else's video"
+    }
+  ],
+  "mine": [
+    {
+      "file": "mine/m01.mp4",
+      "poster": "mine/m01.jpg",
+      "from": "template doc-big-figure preview",
+      "at": "0:00.00-0:04.50",
+      "length": 4.5,
+      "note": "",
+      "label": "template defaults",
+      "credit": "Vivek Mishra",
+      "muted": true
+    }
+  ],
+  "steps": [],
+  "textIsOurs": true
+}

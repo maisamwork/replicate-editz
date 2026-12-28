@@ -1,0 +1,89 @@
+{
+  "id": "E034",
+  "slug": "three-step-roadmap",
+  "created": "2026-12-12",
+  "references": [],
+  "mine": [
+    {
+      "range": true,
+      "video": "side-hustles",
+      "from": 10.8,
+      "to": 14.8,
+      "at": "10.80-14.80",
+      "length": 4.0,
+      "poster": "mine/p01.jpg",
+      "label": "The roadmap",
+      "credit": "Vivek Mishra",
+      "muted": true
+    }
+  ],
+  "name": "Three-step roadmap",
+  "aliases": [
+    "roadmap",
+    "three cards joined"
+  ],
+  "category": "story",
+  "summary": "Three glass cards lit one by one, a star on the favourite, then joined by a line; names stay blurred until revealed.",
+  "useFor": "Announcing the plan of the video, and recapping it at the end.",
+  "themes": [
+    "talk-screen"
+  ],
+  "tags": [
+    "16:9",
+    "proven"
+  ],
+  "status": "final",
+  "statusNote": "approved by Vivek in the published video",
+  "updated": "2026-12-12",
+  "owner": "Vivek Mishra",
+  "timing": {
+    "length": 14.1,
+    "fps": 30,
+    "beats": []
+  },
+  "look": {
+    "colours": {},
+    "fonts": [],
+    "placement": ""
+  },
+  "sound": [],
+  "params": [
+    {
+      "id": "link",
+      "type": "number",
+      "label": "link",
+      "default": 6.3
+    },
+    {
+      "id": "fav",
+      "type": "number",
+      "label": "fav",
+      "default": 9.9
+    },
+    {
+      "id": "loop",
+      "type": "number",
+      "label": "loop",
+      "default": 13.8
+    },
+    {
+      "id": "hide",
+      "type": "boolean",
+      "label": "hide",
+      "default": true
+    }
+  ],
+  "template": {
+    "kind": "external",
+    "path": "kits/talk-scenes/beats/h0.js",
+    "variables": {},
+    "overlay": false,
+    "notes": "Scene `TK.beats.hthree` in kits/talk-scenes/beats/h0.js."
+  },
+  "steps": [
+    "Cards light on the words; `fav` puts the star; `link` draws the joining line.",
+    "`hide` keeps names blurred until he says them (no spoilers).",
+    "Times come from his words: transcribe the cut voice (word times), then key each scene's moments (seconds into the section) to the word that names them."
+  ],
+  "textIsOurs": true
+}

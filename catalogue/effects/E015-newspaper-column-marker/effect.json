@@ -1,0 +1,139 @@
+{
+  "id": "E015",
+  "slug": "newspaper-column-marker",
+  "name": "Newspaper column, marker",
+  "aliases": [
+    "paper marker",
+    "newspaper marker",
+    "highlighter on newspaper"
+  ],
+  "category": "proof",
+  "summary": "One newspaper column, very close and full from top to bottom, with a rule and the blurred neighbouring columns at both sides. A marker runs over the words you put in [square brackets]. Use | for a new paragraph. The columns around it are filled from the second text.",
+  "useFor": "A figure or a sentence that comes from the press, a court paper or a company statement.",
+  "themes": [
+    "paper-desk"
+  ],
+  "tags": [
+    "documentary",
+    "proof",
+    "paper",
+    "paper desk",
+    "16:9"
+  ],
+  "status": "draft",
+  "statusNote": "matched by eye in apps/doc-edit/review; not yet measured with vr.py check",
+  "created": "2026-11-28",
+  "updated": "2026-11-28",
+  "timing": {
+    "length": 5.0,
+    "fps": 30,
+    "fixedLength": true,
+    "beats": [
+      {
+        "at": 0.0,
+        "what": "one justified column, very close, with a rule and blurred columns at both sides"
+      },
+      {
+        "at": 0.6,
+        "what": "the marker runs over the first marked words (0.5 s)"
+      },
+      {
+        "at": null,
+        "what": "each further mark 0.9 s later"
+      },
+      {
+        "at": null,
+        "what": "to 5.0 s: slow drift up and left"
+      }
+    ]
+  },
+  "look": {
+    "colours": {
+      "glow": "#d9f21c",
+      "edge": "#101014",
+      "pale": "#ffffff"
+    },
+    "fonts": [],
+    "placement": "full screen"
+  },
+  "sound": [
+    {
+      "at": 0.02,
+      "kind": "paper",
+      "gain": -8.0
+    },
+    {
+      "at": 0.6,
+      "kind": "stroke",
+      "gain": -8.9
+    }
+  ],
+  "params": [
+    {
+      "id": "glow",
+      "type": "color",
+      "label": "Glow colour",
+      "default": "#d9f21c"
+    },
+    {
+      "id": "edge",
+      "type": "color",
+      "label": "Edge colour",
+      "default": "#101014"
+    },
+    {
+      "id": "pale",
+      "type": "color",
+      "label": "Pale colour",
+      "default": "#ffffff"
+    },
+    {
+      "id": "paperText",
+      "type": "string",
+      "label": "The column (mark the key words with [ ], new paragraph with |)",
+      "default": "The bankers, led by two of the largest firms on the street, increased their offer for the young browser maker to $28 a share yesterday, raising the deal's worth to [$2.9 billion.]|The offer price is $3 above where the shares closed on Monday, before rumors of the offer surfaced. The price was raised from the $24 to $26 range set last week.",
+      "maxLength": 560
+    },
+    {
+      "id": "paperFill",
+      "type": "string",
+      "label": "Text for the columns around it",
+      "default": "she said the lodge had never asked her lawyers for it both ways. The lawyers, she held, told the company they would have done the same. He never filed a motion. If the offer succeeds, the firm would be among the most highly leveraged of the year. Analysts expect the board to meet with advisers this week. Its shares rose 12 percent on rumors of the bid yesterday, and trading was halted twice before the close.",
+      "maxLength": 620
+    }
+  ],
+  "template": {
+    "kind": "hyperframes",
+    "path": "doc-paper-marker",
+    "variables": {},
+    "overlay": false,
+    "notes": "Arizal editor template doc-paper-marker (made by apps/doc-edit/make_templates.py). Its knowledge.md has every setting."
+  },
+  "references": [
+    {
+      "file": "references/r01.mp4",
+      "poster": "references/r01.jpg",
+      "from": "IDK Show film 0:27",
+      "at": "0:00.00-0:04.52",
+      "length": 4.52,
+      "note": "",
+      "video": "idk-show-film",
+      "notIncluded": "left out when shared: someone else's video"
+    }
+  ],
+  "mine": [
+    {
+      "file": "mine/m01.mp4",
+      "poster": "mine/m01.jpg",
+      "from": "template doc-paper-marker preview",
+      "at": "0:00.00-0:05.00",
+      "length": 5.0,
+      "note": "",
+      "label": "template defaults",
+      "credit": "Vivek Mishra",
+      "muted": true
+    }
+  ],
+  "steps": [],
+  "textIsOurs": true
+}

@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Effects by video</title>
+<script>document.write('<link rel="stylesheet" href="style.css' + (/^http/.test(location.protocol) ? '?' + Date.now() : '') + '">');</script>
+</head>
+<body>
+<noscript>This sheet needs JavaScript.</noscript>
+<script>/* fresh data and code every time */ var V = /^http/.test(location.protocol) ? '?' + Date.now() : ''; document.write('<script src="data.js' + V + '"><\/script><script src="app.js' + V + '"><\/script>');</script>
+<script>
+if (!window.DATA) document.body.innerHTML = '<main><p>No data yet. Run: <code>python3 scripts/vr.py build</code></p></main>';
+else VR.videoPage();
+</script>
+</body>
+</html>

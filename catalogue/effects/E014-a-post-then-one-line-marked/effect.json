@@ -1,0 +1,185 @@
+{
+  "id": "E014",
+  "slug": "a-post-then-one-line-marked",
+  "name": "A post, then one line marked",
+  "aliases": [
+    "chat line",
+    "post then marked line"
+  ],
+  "category": "proof",
+  "summary": "A small post card sits on black with a slow push. Hard cut very close on the reply inside it: a pale card, the app name, a small status line, and the reply running off the right edge, where a green-yellow marker lands on its first words.",
+  "useFor": "What a product, a chatbot or a person actually wrote, with the telling words marked.",
+  "themes": [
+    "paper-desk"
+  ],
+  "tags": [
+    "documentary",
+    "proof",
+    "screen",
+    "paper desk",
+    "16:9"
+  ],
+  "status": "draft",
+  "statusNote": "matched by eye in apps/doc-edit/review; not yet measured with vr.py check",
+  "created": "2026-11-28",
+  "updated": "2026-11-28",
+  "timing": {
+    "length": 4.2,
+    "fps": 30,
+    "fixedLength": true,
+    "beats": [
+      {
+        "at": null,
+        "what": "0 to 1.0 s: a small post card on black, slow push"
+      },
+      {
+        "at": 1.0,
+        "what": "hard cut very close on the reply: pale card, app name, status line, the reply running off the right"
+      },
+      {
+        "at": 1.38,
+        "what": "the marker lands on the marked words (0.28 s)"
+      },
+      {
+        "at": null,
+        "what": "to 4.2 s: slow drift"
+      }
+    ]
+  },
+  "look": {
+    "colours": {
+      "glow": "#c8f51e",
+      "edge": "#1b1c1f",
+      "pale": "#f1f1f3"
+    },
+    "fonts": [],
+    "placement": "full screen"
+  },
+  "sound": [
+    {
+      "at": 1.0,
+      "kind": "click",
+      "gain": -12.4
+    },
+    {
+      "at": 1.6,
+      "kind": "stroke",
+      "gain": -10.5
+    },
+    {
+      "at": 1.93,
+      "kind": "tick",
+      "gain": -14.0
+    }
+  ],
+  "params": [
+    {
+      "id": "glow",
+      "type": "color",
+      "label": "Glow colour",
+      "default": "#c8f51e"
+    },
+    {
+      "id": "edge",
+      "type": "color",
+      "label": "Edge colour",
+      "default": "#1b1c1f"
+    },
+    {
+      "id": "pale",
+      "type": "color",
+      "label": "Pale colour",
+      "default": "#f1f1f3"
+    },
+    {
+      "id": "chatWho",
+      "type": "string",
+      "label": "Who posted (small, first view)",
+      "default": "Posted by a user",
+      "maxLength": 40
+    },
+    {
+      "id": "chatSay",
+      "type": "string",
+      "label": "Their comment (small, first view)",
+      "default": "It still calls itself by another name.",
+      "maxLength": 80
+    },
+    {
+      "id": "chatAsk",
+      "type": "string",
+      "label": "The question asked",
+      "default": "What's your name?",
+      "maxLength": 40
+    },
+    {
+      "id": "chatApp",
+      "type": "string",
+      "label": "App name",
+      "default": "Orbit AI",
+      "maxLength": 24
+    },
+    {
+      "id": "chatStatus",
+      "type": "string",
+      "label": "Small status line",
+      "default": "Thought",
+      "maxLength": 20
+    },
+    {
+      "id": "chatLine",
+      "type": "string",
+      "label": "The reply (mark the key words with [ ])",
+      "default": "[I'm Atlas,] an AI assistant made by another company.",
+      "maxLength": 110
+    },
+    {
+      "id": "chatLine2",
+      "type": "string",
+      "label": "Second line of the reply",
+      "default": "What can I help you with today?",
+      "maxLength": 70
+    },
+    {
+      "id": "chatFoot",
+      "type": "string",
+      "label": "Footer (time, views)",
+      "default": "10:42 AM · 878.4K Views",
+      "maxLength": 40
+    }
+  ],
+  "template": {
+    "kind": "hyperframes",
+    "path": "doc-chat-line",
+    "variables": {},
+    "overlay": false,
+    "notes": "Arizal editor template doc-chat-line (made by apps/doc-edit/make_templates.py). Its knowledge.md has every setting."
+  },
+  "references": [
+    {
+      "file": "references/r01.mp4",
+      "poster": "references/r01.jpg",
+      "from": "IDK Show film 4:09",
+      "at": "0:00.00-0:03.00",
+      "length": 3.0,
+      "note": "",
+      "video": "idk-show-film",
+      "notIncluded": "left out when shared: someone else's video"
+    }
+  ],
+  "mine": [
+    {
+      "file": "mine/m01.mp4",
+      "poster": "mine/m01.jpg",
+      "from": "template doc-chat-line preview",
+      "at": "0:00.00-0:04.20",
+      "length": 4.2,
+      "note": "",
+      "label": "template defaults",
+      "credit": "Vivek Mishra",
+      "muted": true
+    }
+  ],
+  "steps": [],
+  "textIsOurs": true
+}

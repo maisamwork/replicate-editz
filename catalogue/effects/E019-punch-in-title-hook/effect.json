@@ -1,0 +1,90 @@
+{
+  "id": "E019",
+  "slug": "punch-in-title-hook",
+  "name": "Reel opening: cut-out over a giant word",
+  "aliases": [
+    "aura hook",
+    "giant word hook",
+    "jaura"
+  ],
+  "category": "hook",
+  "summary": "The hook: the room is covered, a red gradient box opens above him with one giant word sliding up letter by letter; the person it is about rises as a cut-out inside the box and the word moves up. His hair sits over the box's bottom edge.",
+  "useFor": "The first 3 seconds of a news reel; again when the story turns.",
+  "themes": [
+    "news-split"
+  ],
+  "tags": [
+    "9:16",
+    "proven"
+  ],
+  "status": "final",
+  "statusNote": "approved by Vivek in the published reels",
+  "created": "2026-11-28",
+  "updated": "2026-12-12",
+  "timing": {
+    "length": 1.62,
+    "fps": 30,
+    "beats": []
+  },
+  "look": {
+    "colours": {},
+    "fonts": [],
+    "placement": ""
+  },
+  "sound": [],
+  "params": [
+    {
+      "id": "ttl",
+      "type": "string",
+      "label": "Title (*accent*)",
+      "default": "CEO quit. *Back in 11 days.*",
+      "maxLength": 60
+    },
+    {
+      "id": "lab",
+      "type": "string",
+      "label": "Label",
+      "default": "Nvidia",
+      "maxLength": 30
+    }
+  ],
+  "template": {
+    "kind": "external",
+    "path": "kits/talk-scenes/beats/j0.js",
+    "variables": {},
+    "overlay": false,
+    "notes": "Scene `TK.beats.jaura` in kits/talk-scenes/beats/j0.js."
+  },
+  "references": [],
+  "mine": [
+    {
+      "range": true,
+      "video": "jensen-reel",
+      "from": 0,
+      "to": 3.22,
+      "at": "0.00-3.22",
+      "length": 3.22,
+      "poster": "mine/p01.jpg",
+      "label": "Hook: aura",
+      "credit": "Vivek Mishra",
+      "muted": true
+    },
+    {
+      "range": true,
+      "video": "jensen-reel",
+      "from": 84.72,
+      "to": 86.7,
+      "at": "84.72-86.70",
+      "length": 1.98,
+      "poster": "mine/p02.jpg",
+      "label": "Aura again",
+      "credit": "Vivek Mishra",
+      "muted": true
+    }
+  ],
+  "steps": [
+    "Times come from his words: transcribe the cut voice (word times), then key each scene's moments (seconds into the section) to the word that names them."
+  ],
+  "textIsOurs": true,
+  "owner": "Vivek Mishra"
+}

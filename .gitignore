@@ -1,0 +1,8 @@
+# Clips are kept on disk but not in git: other people's footage must not be published, and our clips are large.
+catalogue/**/*.mp4
+catalogue/**/*.jpg
+catalogue/**/template/
+catalogue/**/.tmp/
+__pycache__/
+*.pyc
+.DS_Store

@@ -1,0 +1,222 @@
+{
+  "id": "E005",
+  "slug": "two-cubes-one-sinks",
+  "name": "Two cubes, one sinks",
+  "aliases": [
+    "two cubes",
+    "cube compare"
+  ],
+  "category": "data",
+  "summary": "Two glowing cubes on black, blue on the left and red on the right, each under a small spaced label, with a row of icons floating above and a mark of three signs on its face. The red cube sinks and its signs drop to two, then one; the icons follow it down. Then the blue one sinks a little. In the second half both cubes stand level again, a white tile lands on each, and the red one's tile lifts and becomes nine.",
+  "useFor": "Two sides compared: cost falling on one, then output multiplying on it.",
+  "themes": [
+    "dark-archive"
+  ],
+  "tags": [
+    "documentary",
+    "compare",
+    "idea",
+    "dark archive",
+    "16:9"
+  ],
+  "status": "draft",
+  "statusNote": "matched by eye in apps/doc-edit/review; not yet measured with vr.py check",
+  "created": "2026-11-28",
+  "updated": "2026-11-28",
+  "timing": {
+    "length": 14.5,
+    "fps": 30,
+    "fixedLength": true,
+    "beats": [
+      {
+        "at": 0.1,
+        "what": "two cubes rise, blue left and red right; 0.6 s: icons appear above each"
+      },
+      {
+        "at": null,
+        "what": "1.8 to 2.9 s: the red cube sinks; its signs go from three to two to one; its icons follow"
+      },
+      {
+        "at": null,
+        "what": "5.5 to 6.6 s: the blue cube sinks a little"
+      },
+      {
+        "at": 8.1,
+        "what": "cut: both level again; a white tile lands on each"
+      },
+      {
+        "at": 10.5,
+        "what": "the red cube's tile lifts; 13.2 s: it becomes nine tiles"
+      },
+      {
+        "at": null,
+        "what": "Sounds sit on the moments measured from the reference's audio"
+      }
+    ]
+  },
+  "look": {
+    "colours": {
+      "glow": "#1f3fff",
+      "edge": "#e0222b",
+      "pale": "#ffffff"
+    },
+    "fonts": [],
+    "placement": "full screen"
+  },
+  "sound": [
+    {
+      "at": 0.1,
+      "kind": "boom",
+      "gain": -14.0
+    },
+    {
+      "at": 0.64,
+      "kind": "tick",
+      "gain": -10.5
+    },
+    {
+      "at": 1.72,
+      "kind": "whoosh",
+      "gain": -12.4
+    },
+    {
+      "at": 1.86,
+      "kind": "tick",
+      "gain": -12.4
+    },
+    {
+      "at": 3.98,
+      "kind": "tick",
+      "gain": -13.2
+    },
+    {
+      "at": 5.64,
+      "kind": "whoosh",
+      "gain": -14.0
+    },
+    {
+      "at": 5.89,
+      "kind": "tick",
+      "gain": -12.4
+    },
+    {
+      "at": 8.29,
+      "kind": "click",
+      "gain": -10.5
+    },
+    {
+      "at": 9.21,
+      "kind": "tick",
+      "gain": -12.4
+    },
+    {
+      "at": 10.51,
+      "kind": "whoosh",
+      "gain": -11.7
+    },
+    {
+      "at": 10.9,
+      "kind": "impact",
+      "gain": -11.7
+    },
+    {
+      "at": 12.46,
+      "kind": "tick",
+      "gain": -13.2
+    },
+    {
+      "at": 13.21,
+      "kind": "impact",
+      "gain": -10.5
+    }
+  ],
+  "params": [
+    {
+      "id": "glow",
+      "type": "color",
+      "label": "Glow colour",
+      "default": "#1f3fff"
+    },
+    {
+      "id": "edge",
+      "type": "color",
+      "label": "Edge colour",
+      "default": "#e0222b"
+    },
+    {
+      "id": "pale",
+      "type": "color",
+      "label": "Pale colour",
+      "default": "#ffffff"
+    },
+    {
+      "id": "cubeLeft",
+      "type": "string",
+      "label": "Left label",
+      "default": "U.S.A",
+      "maxLength": 16
+    },
+    {
+      "id": "cubeRight",
+      "type": "string",
+      "label": "Right label",
+      "default": "CHINA",
+      "maxLength": 16
+    },
+    {
+      "id": "cubeIconsL",
+      "type": "string",
+      "label": "Icons above the left cube (icon names, separated by |)",
+      "default": "Sparkles|Sun|Star",
+      "maxLength": 60
+    },
+    {
+      "id": "cubeIconsR",
+      "type": "string",
+      "label": "Icons above the right cube",
+      "default": "Zap|Cpu|Atom|Bot",
+      "maxLength": 60
+    },
+    {
+      "id": "cubeSign",
+      "type": "string",
+      "label": "The sign on the cubes",
+      "default": "$",
+      "maxLength": 3
+    }
+  ],
+  "template": {
+    "kind": "hyperframes",
+    "path": "doc-cube-compare",
+    "variables": {},
+    "overlay": false,
+    "notes": "Arizal editor template doc-cube-compare (made by apps/doc-edit/make_templates.py). Its knowledge.md has every setting."
+  },
+  "references": [
+    {
+      "file": "references/r01.mp4",
+      "poster": "references/r01.jpg",
+      "from": "IDK Show film 16:56-17:12",
+      "at": "0:00.00-0:14.52",
+      "length": 14.52,
+      "note": "",
+      "video": "idk-show-film",
+      "notIncluded": "left out when shared: someone else's video"
+    }
+  ],
+  "mine": [
+    {
+      "file": "mine/m01.mp4",
+      "poster": "mine/m01.jpg",
+      "from": "template doc-cube-compare preview",
+      "at": "0:00.00-0:14.50",
+      "length": 14.5,
+      "note": "",
+      "label": "template defaults",
+      "credit": "Vivek Mishra",
+      "muted": true
+    }
+  ],
+  "steps": [],
+  "textIsOurs": true
+}

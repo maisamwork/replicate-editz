@@ -1,0 +1,111 @@
+{
+  "effect": "E064",
+  "ref": "references/r01.mp4",
+  "mine": "mine/m01.mp4",
+  "offset": 0.0,
+  "offsetCorrelation": 0.744,
+  "region": [
+    0.19,
+    0.095,
+    0.62,
+    0.18
+  ],
+  "fps": 30,
+  "checked": "2026-12-18",
+  "checks": [
+    {
+      "id": "length",
+      "label": "Length",
+      "pass": true,
+      "value": "-0 frames (3.20s vs 3.21s)",
+      "limit": "±1 frame"
+    },
+    {
+      "id": "timing",
+      "label": "Timing",
+      "pass": true,
+      "value": "4/4 hits within 1 frame (worst 1)",
+      "limit": "each hit within ±1 frame",
+      "misses": [],
+      "refHits": [
+        6,
+        11,
+        85,
+        89
+      ],
+      "oursHits": [
+        6,
+        10,
+        85,
+        89
+      ]
+    },
+    {
+      "id": "position",
+      "label": "Position and size",
+      "pass": null,
+      "value": "the whole frame moves; compare positions on the stills",
+      "limit": "-",
+      "ref": [
+        0.018072289156626505,
+        0.03488372093023256,
+        0.9759036144578314,
+        0.9534883720930233
+      ],
+      "ours": [
+        0.0,
+        0.03488372093023256,
+        1.0,
+        0.9651162790697675
+      ]
+    },
+    {
+      "id": "colour",
+      "label": "Colour",
+      "pass": false,
+      "value": "worst ΔE 21.4",
+      "limit": "ΔE ≤ 5.0 (under 2 is invisible)",
+      "pairs": [
+        {
+          "ref": "#564b45",
+          "ours": "#292625",
+          "deltaE": 17.98,
+          "share": 0.267
+        },
+        {
+          "ref": "#6d615a",
+          "ours": "#a99589",
+          "deltaE": 21.41,
+          "share": 0.032
+        }
+      ],
+      "at": 2.967
+    },
+    {
+      "id": "text",
+      "label": "Text",
+      "pass": null,
+      "value": "our words by design (layout checked by position)",
+      "limit": "-",
+      "ref": "[reference text left out of the shared copy]",
+      "ours": []
+    },
+    {
+      "id": "sound",
+      "label": "Sound hits",
+      "pass": null,
+      "value": "one of the clips has no sound",
+      "limit": "-"
+    },
+    {
+      "id": "region",
+      "label": "Measured area",
+      "pass": null,
+      "value": "x,y,w,h = 0.19,0.095,0.62,0.18 of the frame",
+      "limit": "-"
+    }
+  ],
+  "sideBySide": "compare.mp4",
+  "watched": null,
+  "measuredOnly": "Claude measured these numbers; it did not watch or listen. The owner's watch decides Final."
+}

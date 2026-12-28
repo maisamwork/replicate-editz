@@ -1,0 +1,228 @@
+{
+  "id": "reel-auto-dm",
+  "title": "Reel: comment to auto-DM",
+  "kind": "mine",
+  "group": "reel",
+  "theme": "reel-story",
+  "format": "9:16",
+  "owner": "Vivek Mishra",
+  "source": {
+    "url": null,
+    "file": null
+  },
+  "length": 43.2,
+  "fullLength": null,
+  "preview": "preview.mp4",
+  "sections": [
+    {
+      "from": 0,
+      "to": 3.84,
+      "name": "Opening: comment to DM",
+      "layout": "split",
+      "scenes": [
+        "rdm"
+      ]
+    },
+    {
+      "from": 3.84,
+      "to": 8.44,
+      "name": "Set auto-DM",
+      "layout": "split",
+      "scenes": [
+        "jclip"
+      ]
+    },
+    {
+      "from": 8.44,
+      "to": 10.66,
+      "name": "Keyword",
+      "layout": "split",
+      "scenes": [
+        "jclip"
+      ]
+    },
+    {
+      "from": 10.66,
+      "to": 14.94,
+      "name": "Lands in DMs",
+      "layout": "split",
+      "scenes": [
+        "rchat"
+      ]
+    },
+    {
+      "from": 14.94,
+      "to": 17.86,
+      "name": "Tap the button",
+      "layout": "split",
+      "scenes": [
+        "rchat"
+      ]
+    },
+    {
+      "from": 17.86,
+      "to": 20.92,
+      "name": "Button text",
+      "layout": "split",
+      "scenes": [
+        "jclip"
+      ]
+    },
+    {
+      "from": 20.92,
+      "to": 24.82,
+      "name": "Link",
+      "layout": "split",
+      "scenes": [
+        "jclip"
+      ]
+    },
+    {
+      "from": 24.82,
+      "to": 30.8,
+      "name": "Automatic",
+      "layout": "split",
+      "scenes": [
+        "jclip"
+      ]
+    },
+    {
+      "from": 30.8,
+      "to": 39.02,
+      "name": "Schedule",
+      "layout": "split",
+      "scenes": [
+        "jclip"
+      ]
+    },
+    {
+      "from": 39.02,
+      "to": 43.22,
+      "name": "Comment hustle",
+      "layout": "graphic",
+      "scenes": [
+        "rcta"
+      ]
+    }
+  ],
+  "placements": [
+    {
+      "effect": "E056",
+      "from": 0,
+      "to": 3.84,
+      "label": "Opening: comment to DM"
+    },
+    {
+      "effect": "E062",
+      "from": 0,
+      "to": 3.84,
+      "label": "Opening: comment to DM"
+    },
+    {
+      "effect": "E059",
+      "from": 3.84,
+      "to": 8.44,
+      "label": "Set auto-DM"
+    },
+    {
+      "effect": "E062",
+      "from": 3.84,
+      "to": 8.44,
+      "label": "Set auto-DM"
+    },
+    {
+      "effect": "E059",
+      "from": 8.44,
+      "to": 10.66,
+      "label": "Keyword"
+    },
+    {
+      "effect": "E062",
+      "from": 8.44,
+      "to": 10.66,
+      "label": "Keyword"
+    },
+    {
+      "effect": "E057",
+      "from": 10.66,
+      "to": 14.94,
+      "label": "Lands in DMs"
+    },
+    {
+      "effect": "E062",
+      "from": 10.66,
+      "to": 14.94,
+      "label": "Lands in DMs"
+    },
+    {
+      "effect": "E057",
+      "from": 14.94,
+      "to": 17.86,
+      "label": "Tap the button"
+    },
+    {
+      "effect": "E062",
+      "from": 14.94,
+      "to": 17.86,
+      "label": "Tap the button"
+    },
+    {
+      "effect": "E059",
+      "from": 17.86,
+      "to": 20.92,
+      "label": "Button text"
+    },
+    {
+      "effect": "E062",
+      "from": 17.86,
+      "to": 20.92,
+      "label": "Button text"
+    },
+    {
+      "effect": "E059",
+      "from": 20.92,
+      "to": 24.82,
+      "label": "Link"
+    },
+    {
+      "effect": "E062",
+      "from": 20.92,
+      "to": 24.82,
+      "label": "Link"
+    },
+    {
+      "effect": "E059",
+      "from": 24.82,
+      "to": 30.8,
+      "label": "Automatic"
+    },
+    {
+      "effect": "E062",
+      "from": 24.82,
+      "to": 30.8,
+      "label": "Automatic"
+    },
+    {
+      "effect": "E059",
+      "from": 30.8,
+      "to": 39.02,
+      "label": "Schedule"
+    },
+    {
+      "effect": "E062",
+      "from": 30.8,
+      "to": 39.02,
+      "label": "Schedule"
+    },
+    {
+      "effect": "E061",
+      "from": 39.02,
+      "to": 43.22,
+      "label": "Comment hustle"
+    }
+  ],
+  "sounds": [],
+  "notes": "Approved final. Private text blurred; no sound; 540p, for reference only.",
+  "created": "2026-12-12",
+  "credit": "Vivek Mishra"
+}

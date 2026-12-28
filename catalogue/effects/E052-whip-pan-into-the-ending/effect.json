@@ -1,0 +1,63 @@
+{
+  "id": "E052",
+  "slug": "whip-pan-into-the-ending",
+  "created": "2026-12-12",
+  "references": [],
+  "mine": [
+    {
+      "range": true,
+      "video": "side-hustles",
+      "from": 61.53,
+      "to": 61.93,
+      "at": "61.53-61.93",
+      "length": 0.4,
+      "poster": "mine/p01.jpg",
+      "label": "Whip-pan into the ending",
+      "credit": "Vivek Mishra",
+      "muted": true
+    }
+  ],
+  "name": "Whip-pan into the ending",
+  "aliases": [
+    "whip pan",
+    "whip transition"
+  ],
+  "category": "transition",
+  "summary": "12 frames (0.4 s) of sideways motion blur that peaks in the middle, with a whoosh, into a new shot.",
+  "useFor": "Joining a differently shot clip (phone take) to the main video.",
+  "themes": [
+    "talk-screen"
+  ],
+  "tags": [
+    "16:9",
+    "proven"
+  ],
+  "status": "final",
+  "statusNote": "approved by Vivek in the published video",
+  "updated": "2026-12-12",
+  "owner": "Vivek Mishra",
+  "timing": {
+    "length": 0.4,
+    "fps": 30,
+    "beats": []
+  },
+  "look": {
+    "colours": {},
+    "fonts": [],
+    "placement": ""
+  },
+  "sound": [],
+  "params": [],
+  "template": {
+    "kind": "external",
+    "path": null,
+    "variables": {},
+    "overlay": false,
+    "notes": "Made in the build scripts of the side-hustles edit (see steps)."
+  },
+  "steps": [
+    "Make the 12 frames from the last and first frames with a growing horizontal blur.",
+    "Whoosh starts 0.40 s into it."
+  ],
+  "textIsOurs": true
+}

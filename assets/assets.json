@@ -1,0 +1,118 @@
+{
+  "licence": "CC0: made by scripts/make_sounds.py from maths, no samples. Use, change and share freely.",
+  "sounds": [
+    {
+      "file": "sounds/whoosh.wav",
+      "kind": "whoosh",
+      "seconds": 0.65,
+      "use": "something travels across; a card or text arrives"
+    },
+    {
+      "file": "sounds/whoosh-short.wav",
+      "kind": "whoosh",
+      "seconds": 0.35,
+      "use": "a fast slide or a quick swap"
+    },
+    {
+      "file": "sounds/whoosh-long.wav",
+      "kind": "whoosh",
+      "seconds": 1.15,
+      "use": "a slow push or a big move"
+    },
+    {
+      "file": "sounds/pop.wav",
+      "kind": "pop",
+      "seconds": 0.17,
+      "use": "a chip, a bubble or a number appears"
+    },
+    {
+      "file": "sounds/click.wav",
+      "kind": "click",
+      "seconds": 0.1,
+      "use": "a mouse click, a button press"
+    },
+    {
+      "file": "sounds/shutter.wav",
+      "kind": "shutter",
+      "seconds": 0.29,
+      "use": "a photo or a card lands"
+    },
+    {
+      "file": "sounds/tick.wav",
+      "kind": "tick",
+      "seconds": 0.08,
+      "use": "one step of a counter; repeat quieter"
+    },
+    {
+      "file": "sounds/riser.wav",
+      "kind": "riser",
+      "seconds": 2.07,
+      "use": "build-up before a reveal (start it so it ends on the reveal)"
+    },
+    {
+      "file": "sounds/impact.wav",
+      "kind": "impact",
+      "seconds": 1.25,
+      "use": "a big reveal, a hard cut on a punchline"
+    },
+    {
+      "file": "sounds/boom.wav",
+      "kind": "boom",
+      "seconds": 2.05,
+      "use": "the biggest moment; use once"
+    },
+    {
+      "file": "sounds/ding.wav",
+      "kind": "ding",
+      "seconds": 1.45,
+      "use": "a correct answer, a result, a tick mark"
+    },
+    {
+      "file": "sounds/notify.wav",
+      "kind": "notification",
+      "seconds": 0.47,
+      "use": "a message or a sale arrives"
+    },
+    {
+      "file": "sounds/glitch.wav",
+      "kind": "glitch",
+      "seconds": 0.26,
+      "use": "a glitch transition or an error"
+    },
+    {
+      "file": "sounds/paper.wav",
+      "kind": "paper",
+      "seconds": 0.4,
+      "use": "a page or a document lands"
+    },
+    {
+      "file": "sounds/typing.wav",
+      "kind": "typing",
+      "seconds": 1.25,
+      "use": "someone types (under a prompt box)"
+    }
+  ],
+  "music": [
+    {
+      "file": "music/upbeat-pluck-112.m4a",
+      "bpm": 112,
+      "seconds": 34.29,
+      "loops": true,
+      "use": "bright and moving: tutorials, tips, results"
+    },
+    {
+      "file": "music/lofi-calm-84.m4a",
+      "bpm": 84,
+      "seconds": 22.86,
+      "loops": true,
+      "use": "relaxed: talking-head explainers, stories"
+    },
+    {
+      "file": "music/ambient-tension-70.m4a",
+      "bpm": 70,
+      "seconds": 27.43,
+      "loops": true,
+      "use": "slow and serious: news, a reveal, a build-up"
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "id": "E039",
+  "slug": "pain-pile-that-collapses",
+  "created": "2026-12-12",
+  "references": [],
+  "mine": [
+    {
+      "range": true,
+      "video": "side-hustles",
+      "from": 36.33,
+      "to": 40.33,
+      "at": "36.33-40.33",
+      "length": 4.0,
+      "poster": "mine/p01.jpg",
+      "label": "Doing it yourself",
+      "credit": "Vivek Mishra",
+      "muted": true
+    }
+  ],
+  "name": "Pain pile that collapses",
+  "aliases": [
+    "struck through tasks",
+    "doing it yourself"
+  ],
+  "category": "story",
+  "summary": "The tasks of doing it yourself pile up, get struck through, and collapse into one card (the tool that does it all).",
+  "useFor": "Before/after of a tool that replaces many steps.",
+  "themes": [
+    "talk-screen"
+  ],
+  "tags": [
+    "16:9",
+    "proven"
+  ],
+  "status": "final",
+  "statusNote": "approved by Vivek in the published video",
+  "updated": "2026-12-12",
+  "owner": "Vivek Mishra",
+  "timing": {
+    "length": 18.01,
+    "fps": 30,
+    "beats": []
+  },
+  "look": {
+    "colours": {},
+    "fonts": [],
+    "placement": ""
+  },
+  "sound": [],
+  "params": [
+    {
+      "id": "one",
+      "type": "string",
+      "label": "one",
+      "default": "One place for all of it"
+    },
+    {
+      "id": "strike",
+      "type": "number",
+      "label": "strike",
+      "default": 14.81
+    },
+    {
+      "id": "collapse",
+      "type": "number",
+      "label": "collapse",
+      "default": 16.21
+    }
+  ],
+  "template": {
+    "kind": "external",
+    "path": "kits/talk-scenes/beats/h0.js",
+    "variables": {},
+    "overlay": false,
+    "notes": "Scene `TK.beats.hpain` in kits/talk-scenes/beats/h0.js."
+  },
+  "steps": [
+    "Each task lands on its word; strike at `strike` s; collapse into the logo card at `collapse` s."
+  ],
+  "textIsOurs": true
+}

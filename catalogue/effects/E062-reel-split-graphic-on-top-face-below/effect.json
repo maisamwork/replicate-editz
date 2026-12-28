@@ -1,0 +1,85 @@
+{
+  "id": "E062",
+  "slug": "reel-split-graphic-on-top-face-below",
+  "created": "2026-12-12",
+  "references": [],
+  "mine": [
+    {
+      "range": true,
+      "video": "reel-73k",
+      "from": 0,
+      "to": 4.4,
+      "at": "0.00-4.40",
+      "length": 4.4,
+      "poster": "mine/p01.jpg",
+      "label": "Opening: ₹49K vs ₹73K",
+      "credit": "Vivek Mishra",
+      "muted": true
+    },
+    {
+      "range": true,
+      "video": "reel-ebook",
+      "from": 0,
+      "to": 3.62,
+      "at": "0.00-3.62",
+      "length": 3.62,
+      "poster": "mine/p02.jpg",
+      "label": "Opening: prompt to e-book",
+      "credit": "Vivek Mishra",
+      "muted": true
+    },
+    {
+      "range": true,
+      "video": "reel-auto-dm",
+      "from": 0,
+      "to": 3.84,
+      "at": "0.00-3.84",
+      "length": 3.84,
+      "poster": "mine/p03.jpg",
+      "label": "Opening: comment to DM",
+      "credit": "Vivek Mishra",
+      "muted": true
+    }
+  ],
+  "name": "Reel split: graphic on top, face below",
+  "aliases": [
+    "reel split"
+  ],
+  "category": "layout",
+  "summary": "9:16: graphic on the top part, his face card below (zoom 1.25, inside the frame with room around him).",
+  "useFor": "Most of a reel.",
+  "themes": [
+    "reel-story"
+  ],
+  "tags": [
+    "9:16",
+    "proven"
+  ],
+  "status": "final",
+  "statusNote": "approved by Vivek in the published video",
+  "updated": "2026-12-12",
+  "owner": "Vivek Mishra",
+  "timing": {
+    "length": 3.66,
+    "fps": 30,
+    "beats": []
+  },
+  "look": {
+    "colours": {},
+    "fonts": [],
+    "placement": ""
+  },
+  "sound": [],
+  "params": [],
+  "template": {
+    "kind": "external",
+    "path": "kits/talk-scenes/engine.js",
+    "variables": {},
+    "overlay": false,
+    "notes": "Made in the build scripts of the side-hustles edit (see steps)."
+  },
+  "steps": [
+    "Face card zoom 1.25; no head pop-out above the card."
+  ],
+  "textIsOurs": true
+}

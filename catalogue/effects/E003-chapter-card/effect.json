@@ -1,0 +1,149 @@
+{
+  "id": "E003",
+  "slug": "chapter-card",
+  "name": "Chapter card",
+  "aliases": [
+    "chapter card",
+    "chapter title"
+  ],
+  "category": "title",
+  "summary": "A small numbered chapter title on black: the number, a thin line that draws itself, the title wiping in, then a short note. Quiet on purpose, so the film can breathe before the next part.",
+  "useFor": "The start of a chapter.",
+  "themes": [
+    "dark-archive"
+  ],
+  "tags": [
+    "documentary",
+    "structure",
+    "dark archive",
+    "16:9"
+  ],
+  "status": "draft",
+  "statusNote": "matched by eye in apps/doc-edit/review; not yet measured with vr.py check",
+  "created": "2026-11-28",
+  "updated": "2026-11-28",
+  "timing": {
+    "length": 3.5,
+    "fps": 30,
+    "fixedLength": false,
+    "beats": [
+      {
+        "at": 0.15,
+        "what": "the number types in"
+      },
+      {
+        "at": null,
+        "what": "0.3 to 1.0 s: a line draws itself"
+      },
+      {
+        "at": null,
+        "what": "0.5 to 1.1 s: the title wipes in"
+      },
+      {
+        "at": 1.2,
+        "what": "the note appears"
+      }
+    ]
+  },
+  "look": {
+    "colours": {
+      "glow": "#2b55ff",
+      "edge": "#5f84ff",
+      "pale": "#ffffff"
+    },
+    "fonts": [],
+    "placement": "full screen"
+  },
+  "sound": [
+    {
+      "at": 0.2,
+      "kind": "tick",
+      "gain": -8.9
+    },
+    {
+      "at": 0.45,
+      "kind": "swipe",
+      "gain": -11.7
+    },
+    {
+      "at": 0.5,
+      "kind": "boom",
+      "gain": -13.2
+    }
+  ],
+  "params": [
+    {
+      "id": "glow",
+      "type": "color",
+      "label": "Glow colour",
+      "default": "#2b55ff"
+    },
+    {
+      "id": "edge",
+      "type": "color",
+      "label": "Edge colour",
+      "default": "#5f84ff"
+    },
+    {
+      "id": "pale",
+      "type": "color",
+      "label": "Pale colour",
+      "default": "#ffffff"
+    },
+    {
+      "id": "chapNo",
+      "type": "string",
+      "label": "Number",
+      "default": "02",
+      "maxLength": 6
+    },
+    {
+      "id": "chapTitle",
+      "type": "string",
+      "label": "Title",
+      "default": "The money loop",
+      "maxLength": 40
+    },
+    {
+      "id": "chapNote",
+      "type": "string",
+      "label": "Small note under it",
+      "default": "Who is paying whom",
+      "maxLength": 60
+    }
+  ],
+  "template": {
+    "kind": "hyperframes",
+    "path": "doc-chapter-card",
+    "variables": {},
+    "overlay": false,
+    "notes": "Arizal editor template doc-chapter-card (made by apps/doc-edit/make_templates.py). Its knowledge.md has every setting."
+  },
+  "references": [
+    {
+      "file": "references/r01.mp4",
+      "poster": "references/r01.jpg",
+      "from": "IDK Show film 6:21",
+      "at": "0:00.00-0:04.00",
+      "length": 4.0,
+      "note": "",
+      "video": "idk-show-film",
+      "notIncluded": "left out when shared: someone else's video"
+    }
+  ],
+  "mine": [
+    {
+      "file": "mine/m01.mp4",
+      "poster": "mine/m01.jpg",
+      "from": "template doc-chapter-card preview",
+      "at": "0:00.00-0:03.50",
+      "length": 3.5,
+      "note": "",
+      "label": "template defaults",
+      "credit": "Vivek Mishra",
+      "muted": true
+    }
+  ],
+  "steps": [],
+  "textIsOurs": true
+}

@@ -1,0 +1,65 @@
+{
+  "id": "E030",
+  "slug": "flash-cut",
+  "name": "Flash cut",
+  "aliases": [
+    "white flash",
+    "flash transition",
+    "flash frame"
+  ],
+  "category": "transition",
+  "summary": "A quick flash of colour over a cut: fades up to full and back down over the placement.",
+  "useFor": "",
+  "themes": [
+    "camera"
+  ],
+  "tags": [
+    "built-in"
+  ],
+  "status": "draft",
+  "statusNote": "built into vr.py (ffmpeg); preview with: vr.py preview \"Flash cut\"",
+  "created": "2026-11-28",
+  "updated": "2026-11-30",
+  "timing": {
+    "length": null,
+    "fps": 30,
+    "beats": []
+  },
+  "look": {
+    "colours": {},
+    "fonts": [],
+    "placement": ""
+  },
+  "sound": [],
+  "params": [
+    {
+      "id": "colour",
+      "type": "color",
+      "label": "Flash colour",
+      "default": "#ffffff"
+    }
+  ],
+  "template": {
+    "kind": "ffmpeg",
+    "path": "flash",
+    "variables": {},
+    "overlay": false,
+    "notes": ""
+  },
+  "references": [],
+  "mine": [
+    {
+      "file": "mine/m01.mp4",
+      "poster": "mine/m01.jpg",
+      "from": "test card (no footage)",
+      "at": "0:00.00-0:03.50",
+      "length": 3.5,
+      "note": "",
+      "label": "white flash at 1.0s",
+      "credit": "Vivek Mishra",
+      "muted": true
+    }
+  ],
+  "steps": [],
+  "textIsOurs": true
+}

@@ -1,0 +1,96 @@
+{
+  "id": "E025",
+  "slug": "quote-card",
+  "name": "Quote card",
+  "aliases": [
+    "board quote",
+    "quote card",
+    "statement card"
+  ],
+  "category": "proof",
+  "summary": "A quote in large type with who said it and where.",
+  "useFor": "",
+  "themes": [
+    "news-split",
+    "reel-story"
+  ],
+  "tags": [
+    "9:16",
+    "proven"
+  ],
+  "status": "final",
+  "statusNote": "approved by Vivek in the published reels",
+  "created": "2026-11-28",
+  "updated": "2026-12-12",
+  "timing": {
+    "length": 4.84,
+    "fps": 30,
+    "beats": []
+  },
+  "look": {
+    "colours": {},
+    "fonts": [],
+    "placement": ""
+  },
+  "sound": [],
+  "params": [
+    {
+      "id": "q",
+      "type": "string",
+      "label": "Quote",
+      "default": "“The board does not intend to reinstate Jensen as CEO.”",
+      "maxLength": 140
+    },
+    {
+      "id": "who",
+      "type": "string",
+      "label": "Who and where",
+      "default": "Harvey Jones, board chair",
+      "maxLength": 80
+    },
+    {
+      "id": "lab",
+      "type": "string",
+      "label": "Label",
+      "default": "Nvidia board · 17 Nov",
+      "maxLength": 40
+    }
+  ],
+  "template": {
+    "kind": "external",
+    "path": "apps/video-editor/templates/talk-jensen",
+    "variables": {},
+    "overlay": false,
+    "notes": "A shot block of the Jensen reel (apps/doc-edit/jensen-reel/build.py, list SH). Make it by adding a row to SH, or in the editor's talk-jensen template. Also scene `TK.beats.jquote` in kits/talk-scenes/beats/j0.js. Also scene `TK.beats.jquote` in kits/talk-scenes/beats/j0.js."
+  },
+  "references": [],
+  "mine": [
+    {
+      "range": true,
+      "video": "reel-73k",
+      "from": 50.32,
+      "to": 55.02,
+      "at": "50.32-55.02",
+      "length": 4.7,
+      "poster": "mine/p01.jpg",
+      "label": "The loop",
+      "credit": "Vivek Mishra",
+      "muted": true
+    },
+    {
+      "range": true,
+      "video": "jensen-reel",
+      "from": 33.16,
+      "to": 38.08,
+      "at": "33.16-38.08",
+      "length": 4.92,
+      "poster": "mine/p02.jpg",
+      "label": "Board says no",
+      "credit": "Vivek Mishra",
+      "muted": true
+    }
+  ],
+  "steps": [],
+  "textIsOurs": true,
+  "owner": "Vivek Mishra"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "reel-story",
+  "name": "Reel story (9:16 cut from a long video)",
+  "summary": "Vivek's 9:16 reel look: graphic or 16:9 screen on top, his face card below; dark lit-glass tiles with white rim glow, a red title bar with a white line, red glows; ends on a comment-keyword card with the full video's thumbnail.",
+  "colours": {
+    "ground": "#070707",
+    "glass": "#0b0b0b",
+    "red glow": "#1c0509",
+    "accent red": "#ff3b4e",
+    "text": "#ffffff"
+  },
+  "fonts": [
+    "Inter / system sans, weight 800-900"
+  ],
+  "captions": "None at the bottom unless essential.",
+  "sound": [
+    "Music that moves under the voice",
+    "One whoosh into the end card"
+  ],
+  "rules": [
+    "The first second creates context (what this reel is about), new for every reel.",
+    "Merge clips into one story; cut long-video connectors at piece starts ('aur in fact', 'to', 'lekin').",
+    "Screens stay 16:9; the click happens on 'click'.",
+    "End card: big plain keyword, 'Full video explaining this', the 16:9 thumbnail; no discount line.",
+    "Face card zoom 1.25, inside the frame with room around him."
+  ],
+  "effects": [],
+  "owner": "Vivek Mishra",
+  "created": "2026-12-12"
+}

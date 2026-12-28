@@ -1,0 +1,71 @@
+/* The Jensen Huang reel (beats/j0.js): lit screens, paper pages, portraits, chart, numbers. Prefix .j-. Dark first; .light below. */
+.j .j-tv { width: 940px; height: 529px; border-radius: 30px; overflow: hidden; background: #000; border: 2px solid rgba(255,255,255,0.22); border-top-color: rgba(255,255,255,0.5);
+  box-shadow: 0 0 90px rgba(255,255,255,0.10), 0 0 10px rgba(255,255,255,0.18), 0 50px 110px rgba(0,0,0,0.7); }
+.j .j-tv video, .j .j-tv img { position: absolute; left: 0; top: 0; width: 100%; height: 100%; object-fit: cover; }
+.j .j-tv.j-wide { width: 1080px; height: 608px; border-radius: 0; border-left: 0; border-right: 0; }
+.j .j-lab { display: inline-block; padding: 8px 20px 10px; background: var(--accent); color: #fff; font-size: 34px; font-weight: 800; letter-spacing: -0.02em; white-space: nowrap; line-height: 1; }
+.j .j-lab .w { display: inline-block; }
+.j .j-src { font-size: 30px; letter-spacing: 0.02em; text-transform: uppercase; }
+.j .j-paper { border-radius: 14px; overflow: hidden; background: #fff; box-shadow: 0 0 0 2px rgba(255,255,255,0.18), 0 40px 100px rgba(0,0,0,0.65), 0 0 70px rgba(255,255,255,0.08); }
+.j .j-paper img { display: block; width: 100%; }
+.j .j-mark { position: absolute; border: 6px solid var(--line); border-radius: 12px; box-shadow: 0 0 18px color-mix(in srgb, var(--line) 60%, transparent); }
+.j .j-photo { border-radius: 34px; overflow: hidden; background: #222; border: 2px solid rgba(255,255,255,0.25); border-top-color: rgba(255,255,255,0.55);
+  box-shadow: 0 0 90px color-mix(in srgb, var(--accent) 30%, transparent), 0 45px 100px rgba(0,0,0,0.7); }
+.j .j-photo img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.j .j-name { font-size: 70px; font-weight: 800; letter-spacing: -0.05em; white-space: nowrap; line-height: 1; color: #fff; }
+.j .j-name .w { display: inline-block; }
+.j .j-role { font-size: 32px; }
+.j .j-ring { width: 300px; height: 300px; border-radius: 50%; overflow: hidden; border: 4px solid var(--line); box-shadow: 0 0 70px color-mix(in srgb, var(--accent) 45%, transparent), 0 30px 80px rgba(0,0,0,0.6); }
+.j .j-ring img { width: 100%; height: 100%; object-fit: cover; }
+.j .j-chart svg { display: block; overflow: visible; filter: drop-shadow(0 0 14px currentColor); }
+.j .j-px { font-size: 52px; font-weight: 800; letter-spacing: -0.04em; white-space: nowrap; color: #fff; text-shadow: 0 2px 18px rgba(0,0,0,0.7); }
+.j .j-pill { padding: 6px 16px 10px; border-radius: 12px; background: var(--line); color: #fff !important; text-shadow: none; box-shadow: 0 10px 30px rgba(0,0,0,0.45); }
+.j .j-day { font-size: 30px; font-weight: 600; color: rgba(255,255,255,0.6); white-space: nowrap; letter-spacing: -0.02em; }
+.j .j-big { font-size: 220px; font-weight: 900; letter-spacing: -0.065em; white-space: nowrap; line-height: 1; color: #fff; text-shadow: 0 0 60px rgba(255,255,255,0.25); }
+.j .j-big.red { color: #ff2a3d; text-shadow: 0 0 70px rgba(255,42,61,0.5); } .j .j-big.green { color: var(--good); text-shadow: 0 0 70px color-mix(in srgb, var(--good) 50%, transparent); }
+.j .j-sub { font-size: 38px; }
+.j .j-big.green { font-size: 196px; }
+.j .j-glass { border-radius: 30px; background: linear-gradient(180deg, #3d3d3f 0%, #2a2a2c 48%, #1b1b1d 100%); border: 2px solid rgba(255,255,255,0.16); border-top-color: rgba(255,255,255,0.42);
+  box-shadow: 0 0 80px rgba(255,255,255,0.10), 0 0 8px rgba(255,255,255,0.18), inset 0 1px 0 rgba(255,255,255,0.12), 0 40px 90px rgba(0,0,0,0.6); color: #fff; }
+.j .j-quote { width: 920px; padding: 60px 60px 56px; }
+.j .j-qm { position: absolute; left: 40px; top: -40px; font: italic 400 220px/1 "Instrument Serif", Georgia, serif; color: var(--accent); }
+.j .j-q { font-size: 70px; font-weight: 800; letter-spacing: -0.05em; line-height: 1.08; }
+.j .j-q .w { display: inline-block; }
+.j .j-who { margin-top: 30px; font-size: 34px; font-weight: 500; letter-spacing: -0.03em; color: rgba(255,255,255,0.65); }
+.j .j-twist { font-size: 190px; font-weight: 900; letter-spacing: -0.065em; white-space: nowrap; line-height: 1; color: #fff; }
+.j .j-serif { font: italic 400 1.15em/1 "Instrument Serif", Georgia, serif; letter-spacing: -0.03em; color: var(--accent); }
+
+/* a post on X: on its own white card with room round it, like the post itself */
+.j .j-paper.j-post { box-sizing: border-box; padding: 36px 40px 30px; border-radius: 30px; }
+/* the hook (jaura): the room covered, a red gradient box with the giant word, the cut-out person inside it */
+.j .j-bg { left: -540px; top: -792px; width: 1080px; height: 1920px; background: radial-gradient(ellipse 90% 55% at 50% 32%, #1c0509 0%, #070707 70%); }
+.j .j-abox { width: 960px; height: 880px; border-radius: 56px; overflow: hidden;
+  background: linear-gradient(162deg, #ff4457 0%, #e0162f 34%, #a30c24 70%, #5c0614 100%);
+  box-shadow: 0 50px 110px rgba(0,0,0,0.6), inset 0 2px 0 rgba(255,255,255,0.4), inset 0 -60px 120px rgba(0,0,0,0.28); }
+.j .j-abox .j-auraw { position: absolute; left: 50%; font-size: 330px; font-weight: 900; letter-spacing: -0.06em; line-height: 0.9; white-space: nowrap; color: #fff; }
+.j .j-abox .j-auraw .m { display: inline-block; overflow: hidden; padding: 0 0.03em; margin: 0 -0.03em; vertical-align: top; }
+.j .j-abox .j-auraw .w { display: inline-block; }
+.j .j-shine { position: absolute; top: -10%; left: 0; width: 30%; height: 120%; background: linear-gradient(90deg, transparent, rgba(255,255,255,0.16), transparent); }
+.j .j-abox .j-cut { position: absolute; left: 50%; bottom: -90px; width: 740px; height: auto; filter: drop-shadow(0 20px 40px rgba(0,0,0,0.45)); }
+.light .j .j-bg { background: radial-gradient(ellipse 90% 55% at 50% 32%, #ffffff 0%, #e8e8e8 75%); }
+.light .j .j-abox { box-shadow: 0 40px 90px rgba(150,10,30,0.28), inset 0 2px 0 rgba(255,255,255,0.4), inset 0 -60px 120px rgba(0,0,0,0.22); }
+/* jpic: a news photo with a ring on the person */
+.j .j-pic img { object-fit: cover; }
+.j .j-circ { position: absolute; border: 7px solid var(--line); border-radius: 50%; box-shadow: 0 0 24px var(--line), inset 0 0 18px color-mix(in srgb, var(--line) 50%, transparent); }
+.j .j-cred { position: absolute; left: 22px; bottom: 18px; font-size: 22px; font-weight: 600; color: rgba(255,255,255,0.85); text-shadow: 0 1px 6px rgba(0,0,0,0.9); letter-spacing: 0.01em; }
+
+/* light variation: dark words on the dotted paper background; screens and photos keep their own light rims */
+.light .j .j-name, .light .j .j-big:not(.red):not(.green), .light .j .j-twist, .light .j .j-px { color: #0b0b0b; text-shadow: none; }
+.light .j .j-pill { padding: 6px 16px 10px; border-radius: 12px; background: var(--line); color: #fff !important; text-shadow: none; box-shadow: 0 10px 30px rgba(0,0,0,0.45); }
+.j .j-day { color: rgba(0,0,0,0.55); }
+.light .j .j-tv, .light .j .j-photo { border-color: rgba(0,0,0,0.08); box-shadow: 0 30px 80px rgba(0,0,0,0.28), 0 4px 14px rgba(0,0,0,0.12); }
+.light .j .j-paper { box-shadow: 0 0 0 1.5px rgba(0,0,0,0.12), 0 30px 80px rgba(0,0,0,0.25); }
+.light .j .j-glass { background: #fff; color: #0b0b0b; border-color: rgba(0,0,0,0.1); box-shadow: 0 30px 80px rgba(0,0,0,0.18), 0 2px 8px rgba(0,0,0,0.08); }
+.light .j .j-who { color: rgba(0,0,0,0.55); }
+.light .j .j-big.red { text-shadow: none; }
+
+/* 16:9: the hook covers the whole wide frame, its box is wide; the closing clip fills the frame */
+.wide .j .j-bg { left: -960px; top: -540px; width: 1920px; height: 1080px; background: radial-gradient(ellipse 60% 70% at 50% 35%, #1c0509 0%, #070707 70%); }
+.wide .j .j-abox .j-auraw { font-size: 500px; }
+.wide .j .j-abox .j-cut { width: 640px; }
+.wide .j .j-tv.j-full { width: 1920px; height: 1080px; border: 0; border-radius: 0; box-shadow: none; }

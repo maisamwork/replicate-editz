@@ -1,0 +1,377 @@
+{
+  "id": "E011",
+  "slug": "layered-story-2-a-life-in-six-scenes",
+  "name": "Layered story 2 (a life in six scenes)",
+  "aliases": [
+    "life in six scenes",
+    "story two"
+  ],
+  "category": "story",
+  "summary": "A life story in six scenes with no cuts. A year fades in over a child's room, an old game screen rises, two children sit in front of it and the boy rises to face us. The whole scene shrinks into a TV set in a study, where the boy now sits at a computer among glowing lines of code. A plant sweeps past into a library: he reads, and two glowing words arrive from the sides. The picture dissolves to the same boy upset, and other children push in from both sides. A pan to a terrace at sunset, a drop through the floor, and the ending builds itself: a rocket, a building, the grown man, a tower and a car slide in, and the rocket lifts off. Every picture and word can be swapped.",
+  "useFor": "A founder's or inventor's life from childhood to today, in six joined scenes.",
+  "themes": [
+    "layered-story"
+  ],
+  "tags": [
+    "documentary",
+    "story",
+    "layers",
+    "layered story",
+    "16:9"
+  ],
+  "status": "draft",
+  "statusNote": "matched by eye in apps/doc-edit/review; not yet measured with vr.py check",
+  "created": "2026-11-28",
+  "updated": "2026-11-28",
+  "timing": {
+    "length": 26.0,
+    "fps": 30,
+    "fixedLength": true,
+    "beats": [
+      {
+        "at": null,
+        "what": "0 to 3 s: the year tips in; an old monitor on a bench rises; two children sit before it"
+      },
+      {
+        "at": 4.3,
+        "what": "the boy rises to face us"
+      },
+      {
+        "at": null,
+        "what": "6.0 to 8.4 s: the whole scene shrinks into a TV set in a study; the boy sits among glowing code"
+      },
+      {
+        "at": 9.3,
+        "what": "a plant crosses to a library; 10.4 s: a glowing word slides in, the second is typed"
+      },
+      {
+        "at": null,
+        "what": "13.5 to 14.9 s: the room and the boy change in place to the upset boy"
+      },
+      {
+        "at": 15.7,
+        "what": "other children push in; 17.6 s: the pushing boy carries the scene away to a sunset terrace"
+      },
+      {
+        "at": 19.3,
+        "what": "drop through the floor; a building, the man, a tower and a car slide in; 22.4 s: the rocket lifts off"
+      }
+    ]
+  },
+  "look": {
+    "colours": {
+      "glow": "#2fd3ff",
+      "edge": "#e0322f",
+      "pale": "#ffffff"
+    },
+    "fonts": [],
+    "placement": "full screen"
+  },
+  "sound": [
+    {
+      "at": 0.3,
+      "kind": "whoosh",
+      "gain": -18.4
+    },
+    {
+      "at": 1.8,
+      "kind": "swipe",
+      "gain": -21.9
+    },
+    {
+      "at": 4.3,
+      "kind": "whoosh",
+      "gain": -20.0
+    },
+    {
+      "at": 5.95,
+      "kind": "whoosh",
+      "gain": -17.1
+    },
+    {
+      "at": 6.95,
+      "kind": "swipe",
+      "gain": -20.9
+    },
+    {
+      "at": 9.3,
+      "kind": "whoosh",
+      "gain": -16.5
+    },
+    {
+      "at": 10.3,
+      "kind": "swipe",
+      "gain": -20.9
+    },
+    {
+      "at": 11.0,
+      "kind": "swipe",
+      "gain": -23.1
+    },
+    {
+      "at": 13.5,
+      "kind": "boom",
+      "gain": -20.0
+    },
+    {
+      "at": 15.7,
+      "kind": "swipe",
+      "gain": -20.9
+    },
+    {
+      "at": 17.62,
+      "kind": "whoosh",
+      "gain": -16.5
+    },
+    {
+      "at": 19.45,
+      "kind": "whoosh",
+      "gain": -16.5
+    },
+    {
+      "at": 20.5,
+      "kind": "swipe",
+      "gain": -20.9
+    },
+    {
+      "at": 21.2,
+      "kind": "swipe",
+      "gain": -20.9
+    },
+    {
+      "at": 22.4,
+      "kind": "roll",
+      "gain": -18.4
+    }
+  ],
+  "params": [
+    {
+      "id": "glow",
+      "type": "color",
+      "label": "Glow colour",
+      "default": "#2fd3ff"
+    },
+    {
+      "id": "edge",
+      "type": "color",
+      "label": "Edge colour",
+      "default": "#e0322f"
+    },
+    {
+      "id": "pale",
+      "type": "color",
+      "label": "Pale colour",
+      "default": "#ffffff"
+    },
+    {
+      "id": "s2Year",
+      "type": "string",
+      "label": "Year",
+      "default": "1984",
+      "maxLength": 8
+    },
+    {
+      "id": "s2Word1",
+      "type": "string",
+      "label": "Glowing word, left",
+      "default": "GENIUS",
+      "maxLength": 14
+    },
+    {
+      "id": "s2Word2",
+      "type": "string",
+      "label": "Glowing word, right",
+      "default": "EXCEPTIONAL",
+      "maxLength": 16
+    },
+    {
+      "id": "s2Room",
+      "type": "file",
+      "label": "Room at the start",
+      "default": "assets/s2-room.jpg"
+    },
+    {
+      "id": "s2Crt",
+      "type": "file",
+      "label": "Old monitor (cut-out)",
+      "default": "assets/s2-crt.png"
+    },
+    {
+      "id": "s2Bench",
+      "type": "file",
+      "label": "Bench under the monitor (cut-out)",
+      "default": "assets/s2-bench.png"
+    },
+    {
+      "id": "s2KidL",
+      "type": "file",
+      "label": "Child from behind, left (cut-out)",
+      "default": "assets/s2-kidl.png"
+    },
+    {
+      "id": "s2KidR",
+      "type": "file",
+      "label": "Child from behind, right (cut-out)",
+      "default": "assets/s2-kidr.png"
+    },
+    {
+      "id": "s2Boy",
+      "type": "file",
+      "label": "The boy, front (cut-out)",
+      "default": "assets/s2-boy.png"
+    },
+    {
+      "id": "s2Tv",
+      "type": "file",
+      "label": "TV set the scene shrinks into (cut-out)",
+      "default": "assets/s2-tv.png"
+    },
+    {
+      "id": "s2Study",
+      "type": "file",
+      "label": "Study room",
+      "default": "assets/s2-study.jpg"
+    },
+    {
+      "id": "s2BoyBack",
+      "type": "file",
+      "label": "The boy from behind (cut-out)",
+      "default": "assets/s2-boyback.png"
+    },
+    {
+      "id": "s2Plant",
+      "type": "file",
+      "label": "Plant that sweeps across (cut-out)",
+      "default": "assets/s2-plant.png"
+    },
+    {
+      "id": "s2Library",
+      "type": "file",
+      "label": "Library",
+      "default": "assets/s2-library.jpg"
+    },
+    {
+      "id": "s2Reader",
+      "type": "file",
+      "label": "The boy reading (cut-out)",
+      "default": "assets/s2-reader.png"
+    },
+    {
+      "id": "s2Formulas",
+      "type": "file",
+      "label": "Glowing drawings (white on black)",
+      "default": "assets/s2-formulas.jpg"
+    },
+    {
+      "id": "s2Sad",
+      "type": "file",
+      "label": "The boy, upset (cut-out)",
+      "default": "assets/s2-sad.png"
+    },
+    {
+      "id": "s2Wall",
+      "type": "file",
+      "label": "Dark room",
+      "default": "assets/s2-wall.jpg"
+    },
+    {
+      "id": "s2Bully1",
+      "type": "file",
+      "label": "Child at the left edge (cut-out)",
+      "default": "assets/s2-bully1.png"
+    },
+    {
+      "id": "s2Bully2",
+      "type": "file",
+      "label": "Second child from the left (cut-out)",
+      "default": "assets/s2-bully2.png"
+    },
+    {
+      "id": "s2Bully3",
+      "type": "file",
+      "label": "Child pushing from the right (cut-out)",
+      "default": "assets/s2-bully3.png"
+    },
+    {
+      "id": "s2Sunset",
+      "type": "file",
+      "label": "Terrace at sunset",
+      "default": "assets/s2-sunset.jpg"
+    },
+    {
+      "id": "s2Stand",
+      "type": "file",
+      "label": "The boy standing (cut-out)",
+      "default": "assets/s2-stand.png"
+    },
+    {
+      "id": "s2Sky",
+      "type": "file",
+      "label": "Sky at the end",
+      "default": "assets/s2-sky.jpg"
+    },
+    {
+      "id": "s2Rocket",
+      "type": "file",
+      "label": "Rocket (cut-out)",
+      "default": "assets/s2-rocket.png"
+    },
+    {
+      "id": "s2Sign",
+      "type": "file",
+      "label": "Building from the left (cut-out)",
+      "default": "assets/s2-sign.png"
+    },
+    {
+      "id": "s2Man",
+      "type": "file",
+      "label": "The grown man (cut-out)",
+      "default": "assets/s2-man.png"
+    },
+    {
+      "id": "s2Tower",
+      "type": "file",
+      "label": "Tower from the right (cut-out)",
+      "default": "assets/s2-tower.png"
+    },
+    {
+      "id": "s2Car",
+      "type": "file",
+      "label": "Car (cut-out)",
+      "default": "assets/s2-car.png"
+    }
+  ],
+  "template": {
+    "kind": "hyperframes",
+    "path": "doc-story-two",
+    "variables": {},
+    "overlay": false,
+    "notes": "Arizal editor template doc-story-two (made by apps/doc-edit/make_templates.py). Its knowledge.md has every setting."
+  },
+  "references": [
+    {
+      "file": "references/r01.mp4",
+      "poster": "references/r01.jpg",
+      "from": "Vivek's 1984 recording",
+      "at": "0:00.00-0:26.00",
+      "length": 26.0,
+      "note": "",
+      "notIncluded": "left out when shared: someone else's video"
+    }
+  ],
+  "mine": [
+    {
+      "file": "mine/m01.mp4",
+      "poster": "mine/m01.jpg",
+      "from": "template doc-story-two preview",
+      "at": "0:00.00-0:26.00",
+      "length": 26.0,
+      "note": "",
+      "label": "template defaults",
+      "credit": "Vivek Mishra",
+      "muted": true
+    }
+  ],
+  "steps": [],
+  "textIsOurs": true
+}

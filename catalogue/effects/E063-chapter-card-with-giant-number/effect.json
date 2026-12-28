@@ -1,0 +1,88 @@
+{
+  "id": "E063",
+  "slug": "chapter-card-with-giant-number",
+  "created": "2026-12-12",
+  "references": [],
+  "mine": [
+    {
+      "range": true,
+      "video": "side-hustles",
+      "from": 14.8,
+      "to": 17.55,
+      "at": "14.80-17.55",
+      "length": 2.75,
+      "poster": "mine/p01.jpg",
+      "label": "Chapter 1",
+      "credit": "Vivek Mishra",
+      "muted": true
+    }
+  ],
+  "name": "Chapter card with giant number",
+  "aliases": [
+    "chapter",
+    "big number card"
+  ],
+  "category": "title",
+  "summary": "Small label, giant number, the chapter name arriving word by word.",
+  "useFor": "Start of each part of a long video.",
+  "themes": [
+    "talk-screen"
+  ],
+  "tags": [
+    "16:9",
+    "proven"
+  ],
+  "status": "final",
+  "statusNote": "approved by Vivek in the published video",
+  "updated": "2026-12-12",
+  "owner": "Vivek Mishra",
+  "timing": {
+    "length": 4.35,
+    "fps": 30,
+    "beats": []
+  },
+  "look": {
+    "colours": {},
+    "fonts": [],
+    "placement": ""
+  },
+  "sound": [],
+  "params": [
+    {
+      "id": "small",
+      "type": "string",
+      "label": "small",
+      "default": "Side hustle"
+    },
+    {
+      "id": "num",
+      "type": "string",
+      "label": "num",
+      "default": "01"
+    },
+    {
+      "id": "name",
+      "type": "string",
+      "label": "name",
+      "default": "Digital Product"
+    },
+    {
+      "id": "nameAt",
+      "type": "number",
+      "label": "nameAt",
+      "default": 1.6
+    }
+  ],
+  "template": {
+    "kind": "external",
+    "path": "kits/talk-scenes/beats/h0.js",
+    "variables": {},
+    "overlay": false,
+    "notes": "Scene `TK.beats.hchapter` in kits/talk-scenes/beats/h0.js."
+  },
+  "steps": [
+    "2.5-6 s on a graphic layout; the name lands at `nameAt` s.",
+    "Sound: one whoosh on the number, nothing else."
+  ],
+  "textIsOurs": true
+}

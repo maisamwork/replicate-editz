@@ -1,0 +1,157 @@
+{
+  "id": "E009",
+  "slug": "filmed-screen-cursor-select",
+  "name": "Filmed screen, cursor select",
+  "aliases": [
+    "screen select",
+    "cursor select",
+    "highlight on screen"
+  ],
+  "category": "proof",
+  "summary": "A full page of typed text on a black screen, close enough that the lines run off both sides. The cursor travels to two marked phrases and selects each in solid blue, and the page slides so the selected words stay in the middle. Put the phrases to mark in [square brackets].",
+  "useFor": "Two numbers or phrases inside one written source: a review, a report, an old web page.",
+  "themes": [
+    "dark-archive"
+  ],
+  "tags": [
+    "documentary",
+    "proof",
+    "dark archive",
+    "16:9"
+  ],
+  "status": "draft",
+  "statusNote": "matched by eye in apps/doc-edit/review; not yet measured with vr.py check",
+  "created": "2026-11-28",
+  "updated": "2026-11-28",
+  "timing": {
+    "length": 6.0,
+    "fps": 30,
+    "fixedLength": true,
+    "beats": [
+      {
+        "at": 0.0,
+        "what": "the page is already there, close, white type on black, running off both sides"
+      },
+      {
+        "at": 1.0,
+        "what": "the cursor reaches the first marked phrase and a solid blue block grows over it"
+      },
+      {
+        "at": null,
+        "what": "2.6 to 3.4 s: the page slides so the second phrase comes to the middle"
+      },
+      {
+        "at": 3.5,
+        "what": "the second phrase is selected"
+      },
+      {
+        "at": null,
+        "what": "to 6.0 s: slow push"
+      }
+    ]
+  },
+  "look": {
+    "colours": {
+      "glow": "#1f4bff",
+      "edge": "#5f84ff",
+      "pale": "#f4f4f4"
+    },
+    "fonts": [],
+    "placement": "full screen"
+  },
+  "sound": [
+    {
+      "at": 0.05,
+      "kind": "typing",
+      "gain": -10.5
+    },
+    {
+      "at": 1.0,
+      "kind": "tick",
+      "gain": -8.9
+    },
+    {
+      "at": 1.3,
+      "kind": "stroke",
+      "gain": -11.7
+    },
+    {
+      "at": 3.5,
+      "kind": "tick",
+      "gain": -8.9
+    },
+    {
+      "at": 3.8,
+      "kind": "stroke",
+      "gain": -11.7
+    }
+  ],
+  "params": [
+    {
+      "id": "glow",
+      "type": "color",
+      "label": "Glow colour",
+      "default": "#1f4bff"
+    },
+    {
+      "id": "edge",
+      "type": "color",
+      "label": "Edge colour",
+      "default": "#5f84ff"
+    },
+    {
+      "id": "pale",
+      "type": "color",
+      "label": "Pale colour",
+      "default": "#f4f4f4"
+    },
+    {
+      "id": "pageText",
+      "type": "string",
+      "label": "The lines that matter (mark two phrases with [ ])",
+      "default": "the browser most people used. you could buy a shrink-wrapped box at a software store. it cost about [39 dollars] for the home version. for the first year of its existence, it held about [90 percent] of the web browser market.",
+      "maxLength": 320
+    },
+    {
+      "id": "pageRest",
+      "type": "string",
+      "label": "Text for the rest of the page",
+      "default": "this period was short. the bigger company shipped its own browser in august, bundled with every new computer. by the end of the decade, with a market share of around sixty percent, the newcomer had taken the lead and the pioneer was a third-place product behind it, with a small but loyal audience. i remember installing it from a disc that came with a magazine. it took several minutes to install. once installed, it was how i browsed the web for the next two years.",
+      "maxLength": 700
+    }
+  ],
+  "template": {
+    "kind": "hyperframes",
+    "path": "doc-screen-select",
+    "variables": {},
+    "overlay": false,
+    "notes": "Arizal editor template doc-screen-select (made by apps/doc-edit/make_templates.py). Its knowledge.md has every setting."
+  },
+  "references": [
+    {
+      "file": "references/r01.mp4",
+      "poster": "references/r01.jpg",
+      "from": "IDK Show film 0:22",
+      "at": "0:00.00-0:06.00",
+      "length": 6.0,
+      "note": "",
+      "video": "idk-show-film",
+      "notIncluded": "left out when shared: someone else's video"
+    }
+  ],
+  "mine": [
+    {
+      "file": "mine/m01.mp4",
+      "poster": "mine/m01.jpg",
+      "from": "template doc-screen-select preview",
+      "at": "0:00.00-0:06.00",
+      "length": 6.0,
+      "note": "",
+      "label": "template defaults",
+      "credit": "Vivek Mishra",
+      "muted": true
+    }
+  ],
+  "steps": [],
+  "textIsOurs": true
+}

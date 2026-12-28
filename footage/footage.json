@@ -1,0 +1,9 @@
+{
+  "note": "The owner's own clips, made for templates and previews. Silent, loopable (joins are jump cuts), private text blurred at the source and checked with privacy-check. Loop any of them: python3 scripts/vr.py footage NAME --length 90 --out F",
+  "clips": [
+    {"name": "facecam-9x16", "file": "facecam-9x16.mp4", "seconds": 64.57, "size": "720x1280", "use": "talking-head reels: graphics over the face"},
+    {"name": "facecam-16x9", "file": "facecam-16x9.mp4", "seconds": 64.97, "size": "1920x1080", "use": "YouTube talking head, split screens, face cards"},
+    {"name": "cutout-9x16", "file": "cutout-9x16.webm", "seconds": 64.57, "size": "720x1280", "use": "the speaker without background (alpha), for graphics behind him"},
+    {"name": "screen-16x9", "file": "screen-16x9.mp4", "seconds": 90.0, "size": "1920x1246", "use": "fast screen-recording moments (Claude, Canva, Super Profile); sidebar chats blurred"}
+  ]
+}

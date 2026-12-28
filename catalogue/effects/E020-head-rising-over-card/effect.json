@@ -1,0 +1,108 @@
+{
+  "id": "E020",
+  "slug": "head-rising-over-card",
+  "name": "Portraits of the people named",
+  "aliases": [
+    "portrait card",
+    "people photos",
+    "jphoto"
+  ],
+  "category": "photo",
+  "summary": "The people he names, as lit portraits with name and role: one big, or two or three fanned out.",
+  "useFor": "Whenever he names a person.",
+  "themes": [
+    "news-split"
+  ],
+  "tags": [
+    "9:16",
+    "proven"
+  ],
+  "status": "final",
+  "statusNote": "approved by Vivek in the published reels",
+  "created": "2026-11-28",
+  "updated": "2026-12-12",
+  "timing": {
+    "length": 1.6,
+    "fps": 30,
+    "beats": []
+  },
+  "look": {
+    "colours": {},
+    "fonts": [],
+    "placement": ""
+  },
+  "sound": [],
+  "params": [
+    {
+      "id": "img",
+      "type": "file",
+      "label": "Cut-out picture (PNG with clear background)",
+      "default": ""
+    },
+    {
+      "id": "ttl",
+      "type": "string",
+      "label": "Name (*accent*)",
+      "default": "Jensen *Huang*",
+      "maxLength": 40
+    },
+    {
+      "id": "lab",
+      "type": "string",
+      "label": "Label",
+      "default": "Co-founded Nvidia · 1993",
+      "maxLength": 40
+    }
+  ],
+  "template": {
+    "kind": "external",
+    "path": "kits/talk-scenes/beats/j0.js",
+    "variables": {},
+    "overlay": false,
+    "notes": "Scene `TK.beats.jphoto` in kits/talk-scenes/beats/j0.js."
+  },
+  "references": [],
+  "mine": [
+    {
+      "range": true,
+      "video": "jensen-reel",
+      "from": 47,
+      "to": 52.4,
+      "at": "47.00-52.40",
+      "length": 5.4,
+      "poster": "mine/p01.jpg",
+      "label": "Colette Kress",
+      "credit": "Vivek Mishra",
+      "muted": true
+    },
+    {
+      "range": true,
+      "video": "jensen-reel",
+      "from": 62.86,
+      "to": 66.06,
+      "at": "62.86-66.06",
+      "length": 3.2,
+      "poster": "mine/p02.jpg",
+      "label": "Musk and Bezos",
+      "credit": "Vivek Mishra",
+      "muted": true
+    },
+    {
+      "range": true,
+      "video": "jensen-reel",
+      "from": 86.7,
+      "to": 88.9,
+      "at": "86.70-88.90",
+      "length": 2.2,
+      "poster": "mine/p03.jpg",
+      "label": "US President",
+      "credit": "Vivek Mishra",
+      "muted": true
+    }
+  ],
+  "steps": [
+    "Times come from his words: transcribe the cut voice (word times), then key each scene's moments (seconds into the section) to the word that names them."
+  ],
+  "textIsOurs": true,
+  "owner": "Vivek Mishra"
+}

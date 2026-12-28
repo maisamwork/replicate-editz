@@ -1,0 +1,239 @@
+{
+  "id": "E004",
+  "slug": "market-squares-then-line-chart-push",
+  "name": "Market squares, then line chart push",
+  "aliases": [
+    "chart push",
+    "market squares",
+    "line chart push"
+  ],
+  "category": "data",
+  "summary": "A market grid of sixty small coloured squares, green to red. Seven of them turn blue one after the other, grow into big tiles with a blue glow while the rest go dark, and hold. Cut to a thin line chart on black with a serif title: the line draws itself flat, the camera pushes into the last part, a label marks where the rise starts, and a blue band grows with the line as it shoots up to the top label.",
+  "useFor": "A few names that carry a whole market, then the one line that took off.",
+  "themes": [
+    "dark-archive"
+  ],
+  "tags": [
+    "documentary",
+    "data",
+    "proof",
+    "dark archive",
+    "16:9"
+  ],
+  "status": "draft",
+  "statusNote": "matched by eye in apps/doc-edit/review; not yet measured with vr.py check",
+  "created": "2026-11-28",
+  "updated": "2026-11-28",
+  "timing": {
+    "length": 10.1,
+    "fps": 30,
+    "fixedLength": true,
+    "beats": [
+      {
+        "at": null,
+        "what": "0 to 0.4 s: sixty small squares pop in, green on the left to red on the right"
+      },
+      {
+        "at": 0.75,
+        "what": "seven squares turn blue, one every 0.09 s"
+      },
+      {
+        "at": null,
+        "what": "1.55 to 2.2 s: the seven grow into big tiles (four in a left column, three in a right one); the other squares go dark and lose their names; a blue glow rises around the block"
+      },
+      {
+        "at": null,
+        "what": "to 3.9 s: hold with a slow push"
+      },
+      {
+        "at": 3.92,
+        "what": "hard cut to the chart: serif title, scale on the left, years below"
+      },
+      {
+        "at": null,
+        "what": "4.3 to 6.5 s: the line draws itself, flat"
+      },
+      {
+        "at": null,
+        "what": "6.4 to 6.9 s: the camera pushes in on the last part; the title leaves; a dot and the first label appear"
+      },
+      {
+        "at": null,
+        "what": "6.8 to 8.7 s: the line shoots up and the blue band grows with it"
+      },
+      {
+        "at": 8.9,
+        "what": "a dot and the top label land"
+      }
+    ]
+  },
+  "look": {
+    "colours": {
+      "glow": "#1f4bff",
+      "edge": "#3d5cff",
+      "pale": "#ffffff"
+    },
+    "fonts": [],
+    "placement": "full screen"
+  },
+  "sound": [
+    {
+      "at": 0.1,
+      "kind": "click",
+      "gain": -11.1
+    },
+    {
+      "at": 0.85,
+      "kind": "boom",
+      "gain": -14.9
+    },
+    {
+      "at": 1.24,
+      "kind": "whoosh",
+      "gain": -12.4
+    },
+    {
+      "at": 2.0,
+      "kind": "impact",
+      "gain": -15.9
+    },
+    {
+      "at": 4.61,
+      "kind": "tick",
+      "gain": -14.0
+    },
+    {
+      "at": 4.76,
+      "kind": "tick",
+      "gain": -12.4
+    },
+    {
+      "at": 5.12,
+      "kind": "tick",
+      "gain": -14.0
+    },
+    {
+      "at": 6.79,
+      "kind": "whoosh",
+      "gain": -11.7
+    },
+    {
+      "at": 7.16,
+      "kind": "tick",
+      "gain": -9.4
+    },
+    {
+      "at": 8.09,
+      "kind": "tick",
+      "gain": -12.4
+    },
+    {
+      "at": 9.32,
+      "kind": "impact",
+      "gain": -12.4
+    }
+  ],
+  "params": [
+    {
+      "id": "glow",
+      "type": "color",
+      "label": "Glow colour",
+      "default": "#1f4bff"
+    },
+    {
+      "id": "edge",
+      "type": "color",
+      "label": "Edge colour",
+      "default": "#3d5cff"
+    },
+    {
+      "id": "pale",
+      "type": "color",
+      "label": "Pale colour",
+      "default": "#ffffff"
+    },
+    {
+      "id": "gridKeys",
+      "type": "string",
+      "label": "The seven big names (separated by |)",
+      "default": "META|MSFT|AMZN|GOOG|AAPL|TSLA|NVDA",
+      "maxLength": 60
+    },
+    {
+      "id": "gridRest",
+      "type": "string",
+      "label": "Names on the small squares (separated by spaces)",
+      "default": "V FLTR ORCL COST ADBE CSCO PEP KO JNJ XOM WMT HD BAC DELL ANET INTC IBM QCOM TXN AMD CRM NFLX DIS NKE MCD SBUX PFE MRK ABT TMO UNH CVX LIN CAT GE BA MMM HON UPS FDX T VZ CMCSA TMUS PYPL SQ SHOP UBER ABNB SNOW PLTR",
+      "maxLength": 400
+    },
+    {
+      "id": "chartTitle",
+      "type": "string",
+      "label": "Chart title",
+      "default": "Nvidia Market Capitalisation",
+      "maxLength": 50
+    },
+    {
+      "id": "chartYears",
+      "type": "string",
+      "label": "Years under the chart (first and last)",
+      "default": "2018 2026",
+      "maxLength": 12
+    },
+    {
+      "id": "chartTop",
+      "type": "string",
+      "label": "Top of the scale",
+      "default": "$5T",
+      "maxLength": 8
+    },
+    {
+      "id": "chartA",
+      "type": "string",
+      "label": "Label where the rise starts",
+      "default": "$600 Billion",
+      "maxLength": 32
+    },
+    {
+      "id": "chartB",
+      "type": "string",
+      "label": "Label at the top",
+      "default": "$5 Trillion",
+      "maxLength": 31
+    }
+  ],
+  "template": {
+    "kind": "hyperframes",
+    "path": "doc-chart-push",
+    "variables": {},
+    "overlay": false,
+    "notes": "Arizal editor template doc-chart-push (made by apps/doc-edit/make_templates.py). Its knowledge.md has every setting."
+  },
+  "references": [
+    {
+      "file": "references/r01.mp4",
+      "poster": "references/r01.jpg",
+      "from": "IDK Show film 0:55-1:05",
+      "at": "0:00.00-0:10.12",
+      "length": 10.12,
+      "note": "",
+      "video": "idk-show-film",
+      "notIncluded": "left out when shared: someone else's video"
+    }
+  ],
+  "mine": [
+    {
+      "file": "mine/m01.mp4",
+      "poster": "mine/m01.jpg",
+      "from": "template doc-chart-push preview",
+      "at": "0:00.00-0:10.10",
+      "length": 10.1,
+      "note": "",
+      "label": "template defaults",
+      "credit": "Vivek Mishra",
+      "muted": true
+    }
+  ],
+  "steps": [],
+  "textIsOurs": true
+}

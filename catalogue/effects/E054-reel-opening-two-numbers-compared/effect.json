@@ -1,0 +1,94 @@
+{
+  "id": "E054",
+  "slug": "reel-opening-two-numbers-compared",
+  "created": "2026-12-12",
+  "references": [],
+  "mine": [
+    {
+      "range": true,
+      "video": "reel-73k",
+      "from": 0,
+      "to": 4.4,
+      "at": "0.00-4.40",
+      "length": 4.4,
+      "poster": "mine/p01.jpg",
+      "label": "Opening: ₹49K vs ₹73K",
+      "credit": "Vivek Mishra",
+      "muted": true
+    }
+  ],
+  "name": "Reel opening: two numbers compared",
+  "aliases": [
+    "money hook",
+    "49K vs 73K"
+  ],
+  "category": "hook",
+  "summary": "Two months side by side with their amounts counting up and what was different, a +% stamp on the winner.",
+  "useFor": "A reel whose point is a before/after result.",
+  "themes": [
+    "reel-story"
+  ],
+  "tags": [
+    "9:16",
+    "proven"
+  ],
+  "status": "final",
+  "statusNote": "approved by Vivek in the published video",
+  "updated": "2026-12-12",
+  "owner": "Vivek Mishra",
+  "timing": {
+    "length": 4.4,
+    "fps": 30,
+    "beats": []
+  },
+  "look": {
+    "colours": {},
+    "fonts": [],
+    "placement": ""
+  },
+  "sound": [],
+  "params": [
+    {
+      "id": "m1",
+      "type": "string",
+      "label": "m1",
+      "default": "November"
+    },
+    {
+      "id": "v1",
+      "type": "number",
+      "label": "v1",
+      "default": 49000
+    },
+    {
+      "id": "m2",
+      "type": "string",
+      "label": "m2",
+      "default": "October"
+    },
+    {
+      "id": "v2",
+      "type": "number",
+      "label": "v2",
+      "default": 73000
+    },
+    {
+      "id": "stamp",
+      "type": "string",
+      "label": "stamp",
+      "default": "+49%"
+    }
+  ],
+  "template": {
+    "kind": "external",
+    "path": "kits/talk-scenes/beats/r0.js",
+    "variables": {},
+    "overlay": false,
+    "notes": "Scene `TK.beats.rmoney` in kits/talk-scenes/beats/r0.js."
+  },
+  "steps": [
+    "The first second must say what the reel is about (context, not a giant word).",
+    "Times come from his words: transcribe the cut voice (word times), then key each scene's moments (seconds into the section) to the word that names them."
+  ],
+  "textIsOurs": true
+}

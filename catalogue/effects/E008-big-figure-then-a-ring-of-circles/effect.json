@@ -1,0 +1,215 @@
+{
+  "id": "E008",
+  "slug": "big-figure-then-a-ring-of-circles",
+  "name": "Big figure, then a ring of circles",
+  "aliases": [
+    "node zoom",
+    "ring of circles",
+    "who depends on"
+  ],
+  "category": "data",
+  "summary": "A name and a figure fill a white frame in blue monospace type, soft at first and sharpening. Cut: it was the centre of a white circle on black. The camera eases back while blue circles pop onto its rim one after the other, small ones with labels outside on the left, then three large circles slide in at the corners, thin red lines run from the centre to each, and a red circle arrives from the right.",
+  "useFor": "Who depends on one company, person or country; then the rival appears.",
+  "themes": [
+    "dark-archive"
+  ],
+  "tags": [
+    "documentary",
+    "data",
+    "idea",
+    "dark archive",
+    "16:9"
+  ],
+  "status": "draft",
+  "statusNote": "matched by eye in apps/doc-edit/review; not yet measured with vr.py check",
+  "created": "2026-11-28",
+  "updated": "2026-11-28",
+  "timing": {
+    "length": 8.0,
+    "fps": 30,
+    "fixedLength": true,
+    "beats": [
+      {
+        "at": null,
+        "what": "0 to 2.6 s: the name and figure fill a white frame, soft then sharp, easing back"
+      },
+      {
+        "at": 2.6,
+        "what": "cut: the white is a circle on black; the camera eases back"
+      },
+      {
+        "at": 2.95,
+        "what": "blue circles pop onto the rim, 0.2 s apart; small ones with outside labels follow"
+      },
+      {
+        "at": 4.6,
+        "what": "three large circles slide in at the corners"
+      },
+      {
+        "at": 5.3,
+        "what": "thin red lines run from the centre to each circle"
+      },
+      {
+        "at": 6.6,
+        "what": "a red circle arrives from the right and the view shifts to make room"
+      }
+    ]
+  },
+  "look": {
+    "colours": {
+      "glow": "#1f3fff",
+      "edge": "#e0222b",
+      "pale": "#ffffff"
+    },
+    "fonts": [],
+    "placement": "full screen"
+  },
+  "sound": [
+    {
+      "at": 0.6,
+      "kind": "click",
+      "gain": -11.1
+    },
+    {
+      "at": 0.7,
+      "kind": "shutter",
+      "gain": -11.1
+    },
+    {
+      "at": 2.6,
+      "kind": "click",
+      "gain": -12.4
+    },
+    {
+      "at": 3.34,
+      "kind": "whoosh",
+      "gain": -10.5
+    },
+    {
+      "at": 3.6,
+      "kind": "tick",
+      "gain": -12.4
+    },
+    {
+      "at": 4.16,
+      "kind": "tick",
+      "gain": -12.4
+    },
+    {
+      "at": 4.6,
+      "kind": "whoosh",
+      "gain": -14.0
+    },
+    {
+      "at": 5.53,
+      "kind": "stroke",
+      "gain": -13.2
+    },
+    {
+      "at": 6.71,
+      "kind": "whoosh",
+      "gain": -11.1
+    },
+    {
+      "at": 6.9,
+      "kind": "impact",
+      "gain": -10.5
+    }
+  ],
+  "params": [
+    {
+      "id": "glow",
+      "type": "color",
+      "label": "Glow colour",
+      "default": "#1f3fff"
+    },
+    {
+      "id": "edge",
+      "type": "color",
+      "label": "Edge colour",
+      "default": "#e0222b"
+    },
+    {
+      "id": "pale",
+      "type": "color",
+      "label": "Pale colour",
+      "default": "#ffffff"
+    },
+    {
+      "id": "nodeName",
+      "type": "string",
+      "label": "Name at the centre",
+      "default": "NVIDIA",
+      "maxLength": 16
+    },
+    {
+      "id": "nodeValue",
+      "type": "string",
+      "label": "Figure under it",
+      "default": "$5T",
+      "maxLength": 10
+    },
+    {
+      "id": "nodeRing",
+      "type": "string",
+      "label": "Circles on the rim (separated by |)",
+      "default": "ORACLE|OPEN AI|ANTHROPIC|XAI|INTEL|AMD",
+      "maxLength": 120
+    },
+    {
+      "id": "nodeSmall",
+      "type": "string",
+      "label": "Small ones with labels outside (separated by |)",
+      "default": "NEBIUS|FIGURE AI|COREWEAVE|NSCALE|MISTRAL",
+      "maxLength": 120
+    },
+    {
+      "id": "nodeBig",
+      "type": "string",
+      "label": "Three large circles (separated by |)",
+      "default": "MICROSOFT|GOOGLE|AMAZON",
+      "maxLength": 60
+    },
+    {
+      "id": "nodeRival",
+      "type": "string",
+      "label": "Red circle at the end",
+      "default": "HUAWEI",
+      "maxLength": 16
+    }
+  ],
+  "template": {
+    "kind": "hyperframes",
+    "path": "doc-node-zoom",
+    "variables": {},
+    "overlay": false,
+    "notes": "Arizal editor template doc-node-zoom (made by apps/doc-edit/make_templates.py). Its knowledge.md has every setting."
+  },
+  "references": [
+    {
+      "file": "references/r01.mp4",
+      "poster": "references/r01.jpg",
+      "from": "IDK Show film 12:02-12:10",
+      "at": "0:00.00-0:07.60",
+      "length": 7.6,
+      "note": "",
+      "video": "idk-show-film",
+      "notIncluded": "left out when shared: someone else's video"
+    }
+  ],
+  "mine": [
+    {
+      "file": "mine/m01.mp4",
+      "poster": "mine/m01.jpg",
+      "from": "template doc-node-zoom preview",
+      "at": "0:00.00-0:08.00",
+      "length": 8.0,
+      "note": "",
+      "label": "template defaults",
+      "credit": "Vivek Mishra",
+      "muted": true
+    }
+  ],
+  "steps": [],
+  "textIsOurs": true
+}

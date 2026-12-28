@@ -1,0 +1,133 @@
+@font-face { font-family: "Inter"; src: url("data/inter.woff2") format("woff2"); font-weight: 100 900; }
+* { box-sizing: border-box; margin: 0; }
+html, body { height: 100%; }
+body { background: #111113; color: #e8e8ea; font: 13px/1.4 "Inter", system-ui, sans-serif; overflow: hidden; }
+main { display: grid; grid-template-columns: 1fr 340px; height: 100vh; }
+
+/* ---- The page around the picture ---- */
+.view { display: flex; flex-direction: column; align-items: center; justify-content: space-between; padding: 12px 16px 0; min-width: 0; }
+.frames { display: flex; gap: 16px; }
+figure { display: flex; flex-direction: column; align-items: center; gap: 6px; }
+figcaption { color: #8a8a93; font-size: 11px; text-transform: uppercase; letter-spacing: 0.06em; }
+#refv { display: block; border-radius: 10px; box-shadow: 0 0 0 1px #2a2a2e; background: #000; }
+.tabs { display: flex; gap: 4px; margin: 10px 0 8px; }
+.tabs a { flex: 1; text-align: center; padding: 5px; border-radius: 7px; background: #1f1f24; color: #a0a0a8; text-decoration: none; }
+.tabs a.on { background: #34343c; color: #fff; }
+.dot { display: inline-block; width: 9px; height: 9px; border-radius: 3px; margin-right: 6px; }
+.dot.built, #blocks i.built { background: #2f9e6b; } .dot.plate, #blocks i.plate { background: #8f6a22; } .dot.full, #blocks i.full { background: #4a4a52; }
+#fit { position: relative; flex: none; border-radius: 10px; overflow: hidden; box-shadow: 0 0 0 1px #2a2a2e; }
+.bar { display: flex; align-items: center; gap: 12px; width: 100%; height: 56px; }
+.bar button, #reset { background: #26262b; color: inherit; border: 1px solid #36363c; border-radius: 7px; padding: 6px 14px; font: inherit; cursor: pointer; }
+.bar button { width: 68px; }
+#time { font-variant-numeric: tabular-nums; width: 52px; color: #a0a0a8; }
+#now { width: 170px; text-align: right; color: #a0a0a8; white-space: nowrap; }
+#tl { position: relative; flex: 1; height: 26px; cursor: pointer; touch-action: none; }
+#blocks i { position: absolute; top: 6px; height: 14px; border-radius: 4px; box-shadow: inset 0 0 0 1px #111113; }
+#head { position: absolute; top: 0; width: 2px; height: 26px; background: #fff; margin-left: -1px; pointer-events: none; }
+aside { border-left: 1px solid #26262b; padding: 16px; overflow-y: auto; background: #151518; }
+aside h1 { font-size: 15px; font-weight: 650; }
+aside h2 { font-size: 11px; text-transform: uppercase; letter-spacing: 0.06em; color: #8a8a93; margin: 18px 0 8px; }
+aside h3 { font-size: 12px; font-weight: 650; margin: 14px 0 6px; }
+.hint { color: #8a8a93; margin-top: 4px; }
+#sections { display: grid; gap: 2px; }
+#sections button { display: grid; grid-template-columns: 16px 1fr 44px; align-items: center; text-align: left; background: none; border: 0; color: inherit; font: inherit; padding: 5px 8px; border-radius: 6px; cursor: pointer; }
+#sections button:hover { background: #1f1f24; }
+#sections button.on { background: #2a2a31; }
+#sections b { font-weight: 550; }
+#sections span, #sections em { color: #8a8a93; font-style: normal; font-variant-numeric: tabular-nums; }
+.row { display: grid; grid-template-columns: 1fr auto; gap: 2px 8px; padding: 4px 0; color: #c4c4cb; }
+.row output { color: #8a8a93; font-variant-numeric: tabular-nums; }
+.row input[type="range"] { grid-column: 1 / -1; width: 100%; accent-color: #c0364f; }
+.row.tog { align-items: center; }
+.row select { background: #26262b; color: inherit; border: 1px solid #36363c; border-radius: 6px; padding: 3px 6px; font: inherit; }
+.row input[type="color"] { width: 34px; height: 22px; padding: 0; border: 1px solid #36363c; border-radius: 5px; background: none; }
+#reset { margin-top: 16px; width: 100%; }
+
+/* ---- The picture: 1080 x 1920. Sizes are the reference's, measured at 720 wide and x1.5. ---- */
+#stage { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; transform-origin: 0 0; overflow: hidden; font-family: "Inter", sans-serif; --accent: #A8102E; --line: #D0142C; --bg: #050505; --fg: #fff; background: var(--bg); color: var(--fg); }
+#stage.light { --bg: #E1E1E1; --fg: #0b0b0b; }
+.bg { position: absolute; inset: 0; background:
+  radial-gradient(ellipse 75% 50% at 50% 42%, transparent 35%, rgba(0,0,0,0.6) 100%),
+  linear-gradient(rgba(255,255,255,0.05) 1px, transparent 1px) 0 0 / 20px 20px,
+  linear-gradient(90deg, rgba(255,255,255,0.05) 1px, transparent 1px) 0 0 / 20px 20px; }
+.light .bg { background: radial-gradient(rgba(0,0,0,0.075) 1px, transparent 1.6px) 0 0 / 9px 9px; }
+#stage[data-layout="full"] .bg { display: none !important; }
+/* Layers: graphics under the speaker in a split section, over the footage in a full-face one. */
+#gfx, #titles { position: absolute; inset: 0; z-index: 1; pointer-events: none; }
+#cardWrap { z-index: 2; } #popWrap { z-index: 3; } #cap { z-index: 6; }
+#stage[data-layout="full"] :is(#gfx, #titles) { z-index: 4; }
+#stage[data-layout="full"] #popWrap { z-index: 5; }
+#front { position: absolute; inset: 0; z-index: 7; pointer-events: none; }
+#cardWrap, #popWrap { position: absolute; overflow: hidden; }
+#cardWrap video, #popWrap video { position: absolute; max-width: none; object-fit: fill; }
+#popWrap { pointer-events: none; }
+#cap { position: absolute; left: 0; width: 1080px; transform: translateY(-50%); text-align: center; font-weight: 800; letter-spacing: -0.05em; line-height: 1; white-space: nowrap; }
+.dark #cap, #stage[data-layout="full"] #cap { color: #fff; text-shadow: 0 2px 22px rgba(0,0,0,0.6), 0 0 3px rgba(0,0,0,0.35); }
+#cap[data-style="none"] { display: none; }
+/* The caption in a rounded box (used by the "three" video). */
+#cap[data-style="pill"] span { display: inline-block; padding: 0.16em 0.42em 0.2em; border-radius: 0.22em; background: #b9b9b9; color: #fff; text-shadow: none; font-size: 0.72em; letter-spacing: -0.04em; }
+#cap.serif { font: italic 400 1em/1 "Instrument Serif", "Baskerville", "Georgia", serif; letter-spacing: -0.02em; }
+
+/* Titles */
+.title { position: absolute; left: 0; width: 1080px; text-align: center; font-weight: 800; letter-spacing: -0.05em; isolation: isolate; }
+.title .w { display: inline-block; }
+.t-bar { top: 165px; }
+.t-bar .t-l1 { position: relative; display: inline-block; font-size: 93px; line-height: 108px; padding: 0 12px; color: #fff; }
+.t-bg { position: absolute; inset: 0; background: var(--accent); z-index: -1; }
+.t-bar .t-l2 { font-size: 74px; line-height: 88px; letter-spacing: -0.055em; }
+.t-label { top: 192px; }
+.t-box { position: relative; display: inline-block; padding: 18px 26px 20px; }
+.t-box > i { position: absolute; width: 22px; height: 22px; border: 0 solid var(--line); }
+.t-box > i:nth-child(1) { left: 0; top: 0; border-width: 2.5px 0 0 2.5px; } .t-box > i:nth-child(2) { right: 0; top: 0; border-width: 2.5px 2.5px 0 0; }
+.t-box > i:nth-child(3) { left: 0; bottom: 0; border-width: 0 0 2.5px 2.5px; } .t-box > i:nth-child(4) { right: 0; bottom: 0; border-width: 0 2.5px 2.5px 0; }
+.t-label .t-l1 { font-size: 27px; font-weight: 500; letter-spacing: -0.035em; line-height: 30px; }
+.t-label .t-l2 { font-size: 36px; line-height: 40px; }
+
+/* Middle graphics: each sits on a zero-size anchor at the centre of the free area */
+.g { position: absolute; left: 540px; top: 792px; width: 0; height: 0; }
+.g > * { position: absolute; left: 0; top: 0; }
+
+.pulse { border-radius: 50%; border: 3px solid color-mix(in srgb, var(--line) calc(var(--rim, 1) * 100%), transparent); }
+.pulse i { position: absolute; inset: 0; border-radius: 50%; background: radial-gradient(circle, color-mix(in srgb, var(--accent) 34%, transparent) 0%, color-mix(in srgb, var(--accent) 46%, transparent) 62%, color-mix(in srgb, var(--line) 50%, transparent) 100%); box-shadow: 0 0 60px color-mix(in srgb, var(--line) 35%, transparent); }
+
+.o-card { width: 190px; height: 172px; border-radius: 17px; background: linear-gradient(180deg, #3d3d3f 0%, #2a2a2c 48%, #1b1b1d 100%); border: 1.5px solid rgba(255,255,255,0.16); border-top-color: rgba(255,255,255,0.42); box-shadow: 0 0 50px rgba(255,255,255,0.16), 0 0 5px rgba(255,255,255,0.18), inset 0 1px 0 rgba(255,255,255,0.12), inset 0 -10px 20px rgba(0,0,0,0.25); display: flex; flex-direction: column; align-items: center; padding-top: 15px; color: #fff; }
+.o-ic { width: 52px; height: 52px; }
+.ic svg, .o-ic svg { display: block; width: 100%; height: auto; }
+.o-rule { width: 168px; height: 1.5px; background: rgba(255,255,255,0.16); margin-top: 9px; }
+.o-num { font-size: 23px; font-weight: 400; letter-spacing: -0.02em; margin-top: 7px; line-height: 1; }
+.o-label { font-size: 21px; font-weight: 800; letter-spacing: -0.05em; line-height: 1.02; margin-top: 4px; text-align: center; white-space: nowrap; }
+.o-label .w { display: inline-block; }
+.o-badge { width: 216px; height: 216px; border-radius: 50%; background: radial-gradient(circle at 38% 26%, #c5324c 0%, var(--accent) 48%, #7c0a20 100%); box-shadow: inset 0 2px 3px rgba(255,255,255,0.35), inset 0 -6px 14px rgba(0,0,0,0.3), 0 12px 40px rgba(0,0,0,0.6); display: grid; place-items: center; text-align: center; color: #fff; font: italic 400 53px/0.92 "Instrument Serif", "Baskerville", "Georgia", serif; z-index: 2; }
+
+.i-label { font-size: 30px; font-weight: 500; letter-spacing: -0.035em; white-space: nowrap; }
+.i-note { transform: translate(-50%, -50%) translate(0, -268px); font-size: 52px; font-weight: 750; letter-spacing: -0.05em; white-space: nowrap; }
+.i-note .w { display: inline-block; }
+.i-arc { width: 800px; height: 800px; overflow: visible; }
+.i-arc path { fill: none; stroke: var(--line); stroke-width: 3; stroke-linecap: round; stroke-dasharray: 1; }
+
+.t-plain { top: 150px; }
+.t-plain .t-l1 { position: relative; display: inline-block; font-size: 57px; line-height: 74px; text-shadow: 0 0 30px rgba(255,255,255,0.25); }
+.t-rule { position: absolute; left: 0; right: 0; bottom: 2px; height: 3px; background: var(--line); transform-origin: 0 50%; }
+
+/* Thin red lines drawn by several scenes */
+.w-arcs, .p-arcs, .f-wire { width: 1080px; height: 1000px; transform: translate(-50%, -50%); overflow: visible; }
+.p-arcs { width: 800px; height: 800px; }
+:is(.w-arcs, .p-arcs, .f-wire) path { fill: none; stroke: var(--line); stroke-width: 3; stroke-linecap: round; stroke-dasharray: 1; }
+.f-wire path.dash { stroke: rgba(255,255,255,0.55); stroke-width: 2.5; stroke-dasharray: 7 7; }
+
+/* ?shot= mode: nothing but the frame */
+body.shot { overflow: visible; background: #000; }
+body.shot main { display: block; } body.shot aside, body.shot .bar, body.shot #refBox, body.shot figcaption { display: none; }
+body.shot .view { padding: 0; display: block; } body.shot #fit { border-radius: 0; box-shadow: none; }
+
+/* An icon or logo swapped in by the editor fills the box the scene gave its own drawing. */
+.tk-swap { display: grid; place-items: center; width: 100%; height: 100%; color: inherit; }
+.tk-swap svg { width: 100%; height: 100%; display: block; }
+
+/* ---- 16:9 (an edit whose E.size is wider than tall; kit.js adds "wide"). The speaker card stands at the right
+   (style cardX, cardH); the graphics and titles share the column to its left, scaled down (--gs: a scene's own size).
+   With no card (full face, graphic) the anchor is the middle of the frame. ---- */
+#stage.wide[data-layout="split"] .g { left: 565px; top: 610px; transform: scale(var(--gs, 0.84)); }
+#stage.wide:not([data-layout="split"]) .g { left: 960px; top: 540px; transform: scale(var(--gs, 1)); }
+#stage.wide .title { left: 25px; transform-origin: 540px 0; transform: scale(0.72); }
+#stage.wide .t-bar { top: 52px; } #stage.wide .t-label { top: 52px; transform: scale(1.1); } #stage.wide .t-plain { top: 52px; }

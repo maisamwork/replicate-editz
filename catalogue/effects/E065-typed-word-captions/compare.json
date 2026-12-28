@@ -1,0 +1,163 @@
+{
+  "effect": "E065",
+  "ref": "references/r01.mp4",
+  "mine": "mine/m01.mp4",
+  "offset": 0.167,
+  "offsetCorrelation": 0.216,
+  "region": [
+    0.05,
+    0.52,
+    0.9,
+    0.075
+  ],
+  "fps": 30,
+  "checked": "2026-12-18",
+  "checks": [
+    {
+      "id": "length",
+      "label": "Length",
+      "pass": true,
+      "value": "-0 frames (5.00s vs 5.00s)",
+      "limit": "±1 frame"
+    },
+    {
+      "id": "timing",
+      "label": "Timing",
+      "pass": false,
+      "value": "2/8 hits within 1 frame (worst 7)",
+      "limit": "each hit within ±1 frame",
+      "misses": [
+        {
+          "refFrame": 6,
+          "refTime": 0.2,
+          "oursFrame": 6,
+          "gapFrames": -5
+        },
+        {
+          "refFrame": 33,
+          "refTime": 1.1,
+          "oursFrame": 42,
+          "gapFrames": 4
+        },
+        {
+          "refFrame": 44,
+          "refTime": 1.467,
+          "oursFrame": 42,
+          "gapFrames": -7
+        },
+        {
+          "refFrame": 89,
+          "refTime": 2.967,
+          "oursFrame": 96,
+          "gapFrames": 2
+        },
+        {
+          "refFrame": 93,
+          "refTime": 3.1,
+          "oursFrame": 96,
+          "gapFrames": -2
+        },
+        {
+          "refFrame": 121,
+          "refTime": 4.033,
+          "oursFrame": 124,
+          "gapFrames": -2
+        }
+      ],
+      "refHits": [
+        1,
+        6,
+        13,
+        33,
+        44,
+        89,
+        93,
+        121
+      ],
+      "oursHits": [
+        6,
+        17,
+        42,
+        73,
+        79,
+        91,
+        96,
+        103,
+        108,
+        118,
+        124,
+        134,
+        144
+      ]
+    },
+    {
+      "id": "position",
+      "label": "Position and size",
+      "pass": null,
+      "value": "the whole frame moves; compare positions on the stills",
+      "limit": "-",
+      "ref": [
+        0.0,
+        0.0,
+        0.9214876033057852,
+        1.0
+      ],
+      "ours": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "id": "colour",
+      "label": "Colour",
+      "pass": false,
+      "value": "worst ΔE 25.1",
+      "limit": "ΔE ≤ 5.0 (under 2 is invisible)",
+      "pairs": [
+        {
+          "ref": "#171416",
+          "ours": "#17181a",
+          "deltaE": 2.46,
+          "share": 0.09
+        },
+        {
+          "ref": "#655b56",
+          "ours": "#472818",
+          "deltaE": 25.1,
+          "share": 0.078
+        }
+      ],
+      "at": 4.967
+    },
+    {
+      "id": "text",
+      "label": "Text",
+      "pass": null,
+      "value": "our words by design (layout checked by position)",
+      "limit": "-",
+      "ref": "[reference text left out of the shared copy]",
+      "ours": [
+        "insanely good at i"
+      ]
+    },
+    {
+      "id": "sound",
+      "label": "Sound hits",
+      "pass": null,
+      "value": "one of the clips has no sound",
+      "limit": "-"
+    },
+    {
+      "id": "region",
+      "label": "Measured area",
+      "pass": null,
+      "value": "x,y,w,h = 0.05,0.52,0.9,0.075 of the frame",
+      "limit": "-"
+    }
+  ],
+  "sideBySide": "compare.mp4",
+  "watched": null,
+  "measuredOnly": "Claude measured these numbers; it did not watch or listen. The owner's watch decides Final."
+}

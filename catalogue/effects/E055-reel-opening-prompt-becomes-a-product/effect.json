@@ -1,0 +1,82 @@
+{
+  "id": "E055",
+  "slug": "reel-opening-prompt-becomes-a-product",
+  "created": "2026-12-12",
+  "references": [],
+  "mine": [
+    {
+      "range": true,
+      "video": "reel-ebook",
+      "from": 0,
+      "to": 3.62,
+      "at": "0.00-3.62",
+      "length": 3.62,
+      "poster": "mine/p01.jpg",
+      "label": "Opening: prompt to e-book",
+      "credit": "Vivek Mishra",
+      "muted": true
+    }
+  ],
+  "name": "Reel opening: prompt becomes a product",
+  "aliases": [
+    "prompt to e-book",
+    "one prompt hook"
+  ],
+  "category": "hook",
+  "summary": "A prompt box types out, turns into the e-book cover, which lands as a live product page.",
+  "useFor": "A reel about making something with AI.",
+  "themes": [
+    "reel-story"
+  ],
+  "tags": [
+    "9:16",
+    "proven"
+  ],
+  "status": "final",
+  "statusNote": "approved by Vivek in the published video",
+  "updated": "2026-12-12",
+  "owner": "Vivek Mishra",
+  "timing": {
+    "length": 3.62,
+    "fps": 30,
+    "beats": []
+  },
+  "look": {
+    "colours": {},
+    "fonts": [],
+    "placement": ""
+  },
+  "sound": [],
+  "params": [
+    {
+      "id": "prompt",
+      "type": "string",
+      "label": "prompt",
+      "default": "Topic: increasing height · Audience: short & average height · Price: ₹99"
+    },
+    {
+      "id": "shop",
+      "type": "string",
+      "label": "shop",
+      "default": "Live on Super Profile"
+    },
+    {
+      "id": "shopSub",
+      "type": "string",
+      "label": "shopSub",
+      "default": "The Real Height Playbook"
+    }
+  ],
+  "template": {
+    "kind": "external",
+    "path": "kits/talk-scenes/beats/r0.js",
+    "variables": {},
+    "overlay": false,
+    "notes": "Scene `TK.beats.rbook` in kits/talk-scenes/beats/r0.js."
+  },
+  "steps": [
+    "Real prompt words, real cover, real shop logo.",
+    "Times come from his words: transcribe the cut voice (word times), then key each scene's moments (seconds into the section) to the word that names them."
+  ],
+  "textIsOurs": true
+}

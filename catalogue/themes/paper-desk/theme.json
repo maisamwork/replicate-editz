@@ -1,0 +1,16 @@
+{
+  "id": "paper-desk",
+  "name": "Paper desk",
+  "summary": "Ink on real paper, marker yellow or red accent. Press, filings, reports.",
+  "colours": {
+    "paper": "#f2ede1",
+    "ink": "#101014",
+    "marker": "#ffd400"
+  },
+  "fonts": [],
+  "captions": "",
+  "sound": [],
+  "rules": [],
+  "effects": [],
+  "created": "2026-11-28"
+}

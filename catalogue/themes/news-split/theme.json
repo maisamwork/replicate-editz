@@ -1,0 +1,17 @@
+{
+  "id": "news-split",
+  "name": "News split reel",
+  "summary": "9:16 reel: graphics on the top two thirds, his face on the bottom panel, English captions one chunk at a time, full-face punch-ins between. Red/black news look.",
+  "colours": {
+    "background": "#0a0a0a",
+    "accent": "#e5322d",
+    "text": "#ffffff",
+    "good": "#2fd26b"
+  },
+  "fonts": [],
+  "captions": "",
+  "sound": [],
+  "rules": [],
+  "effects": [],
+  "created": "2026-11-28"
+}

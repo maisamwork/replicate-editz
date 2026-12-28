@@ -1,0 +1,100 @@
+{
+  "id": "E068",
+  "slug": "typed-keyword-chips",
+  "name": "Typed keyword chips",
+  "aliases": [
+    "keyword pills",
+    "tag chips",
+    "named tools",
+    "white label chips"
+  ],
+  "category": "caption",
+  "summary": "Small white chips with a black word type on letter by letter under the card as each tool or platform is named.",
+  "useFor": "Naming tools or platforms while a card is up.",
+  "themes": [],
+  "tags": [
+    "9:16"
+  ],
+  "status": "draft",
+  "statusNote": "Built 2026-12-12 from Video-71022; waiting for the owner's watch.",
+  "created": "2026-12-12",
+  "updated": "2026-12-18",
+  "timing": {
+    "length": 0.32,
+    "fps": 30,
+    "beats": [
+      {
+        "at": 0,
+        "what": "chip types on letter by letter in 0.32 s (stepped wipe)"
+      }
+    ]
+  },
+  "look": {
+    "colours": {
+      "chip": "#ffffff",
+      "text": "#0f0f0f",
+      "border": "#111111"
+    },
+    "fonts": [
+      "Roboto 700 34 px"
+    ],
+    "placement": "row centred under the card, top 1854"
+  },
+  "sound": [],
+  "params": [
+    {
+      "id": "pillBg",
+      "type": "color",
+      "label": "chip colour",
+      "default": "#ffffff"
+    },
+    {
+      "id": "pillText",
+      "type": "color",
+      "label": "chip text",
+      "default": "#0f0f0f"
+    }
+  ],
+  "template": {
+    "kind": "external",
+    "path": "apps/video-editor/templates/reel-yt-cards",
+    "variables": {},
+    "overlay": false,
+    "notes": "Template `reel-yt-cards` in the Arizal editor (apps/video-editor/templates/reel-yt-cards); its builder is ~/VideoReplicate/01_Projects/yt-cards-reel/04_Edit/build_template.py. Every part is a composition variable."
+  },
+  "references": [
+    {
+      "file": "references/r01.mp4",
+      "poster": "references/r01.jpg",
+      "from": "Video-71022 0:22.6",
+      "at": "0:22.60-0:25.40",
+      "length": 2.8,
+      "note": "",
+      "notIncluded": "left out when shared: someone else's video"
+    }
+  ],
+  "mine": [
+    {
+      "file": "mine/m01.mp4",
+      "poster": "mine/m01.jpg",
+      "from": "reel-yt-cards template render (placeholder pictures)",
+      "at": "0:22.60-0:25.40",
+      "length": 2.8,
+      "note": "",
+      "credit": "Vivek Mishra",
+      "muted": true
+    }
+  ],
+  "steps": [
+    "Lay the row out for the final set so each chip appears in its place.",
+    "White chip, 2 px dark outline, 40 px tall; wipe in with steps(letters)."
+  ],
+  "check": {
+    "region": [
+      0.25,
+      0.958,
+      0.5,
+      0.035
+    ]
+  }
+}

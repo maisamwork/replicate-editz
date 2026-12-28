@@ -1,0 +1,616 @@
+{
+  "id": "jensen-reel",
+  "title": "Reel: Jensen Huang, CEO back in 11 days",
+  "kind": "mine",
+  "group": "reel",
+  "theme": "news-split",
+  "format": "9:16",
+  "owner": "Vivek Mishra",
+  "source": {
+    "url": null,
+    "file": null
+  },
+  "length": 115.333,
+  "fullLength": null,
+  "preview": "preview.mp4",
+  "sections": [
+    {
+      "from": 0,
+      "to": 3.22,
+      "name": "Hook: aura",
+      "layout": "full",
+      "scenes": [
+        "jaura"
+      ]
+    },
+    {
+      "from": 3.22,
+      "to": 8.28,
+      "name": "Resigns",
+      "layout": "split",
+      "scenes": [
+        "jclip"
+      ]
+    },
+    {
+      "from": 8.28,
+      "to": 13.37,
+      "name": "Affairs",
+      "layout": "split",
+      "scenes": [
+        "jpress"
+      ]
+    },
+    {
+      "from": 13.37,
+      "to": 16.2,
+      "name": "3–4 affairs",
+      "layout": "split",
+      "scenes": [
+        "jclip"
+      ]
+    },
+    {
+      "from": 16.2,
+      "to": 19.4,
+      "name": "Chinese spy",
+      "layout": "split",
+      "scenes": [
+        "jpic"
+      ]
+    },
+    {
+      "from": 19.4,
+      "to": 22.26,
+      "name": "Pressure",
+      "layout": "full",
+      "scenes": []
+    },
+    {
+      "from": 22.26,
+      "to": 26.06,
+      "name": "Stock falls",
+      "layout": "split",
+      "scenes": [
+        "jchart"
+      ]
+    },
+    {
+      "from": 26.06,
+      "to": 30.14,
+      "name": "−$601B",
+      "layout": "split",
+      "scenes": [
+        "jcount"
+      ]
+    },
+    {
+      "from": 30.14,
+      "to": 33.16,
+      "name": "−$1.16T",
+      "layout": "split",
+      "scenes": [
+        "jcount"
+      ]
+    },
+    {
+      "from": 33.16,
+      "to": 38.08,
+      "name": "Board says no",
+      "layout": "split",
+      "scenes": [
+        "jquote"
+      ]
+    },
+    {
+      "from": 38.08,
+      "to": 40.9,
+      "name": "Employees",
+      "layout": "split",
+      "scenes": [
+        "jclip"
+      ]
+    },
+    {
+      "from": 40.9,
+      "to": 43.88,
+      "name": "Online",
+      "layout": "split",
+      "scenes": [
+        "jpress"
+      ]
+    },
+    {
+      "from": 43.88,
+      "to": 47,
+      "name": "Not coming back",
+      "layout": "full",
+      "scenes": []
+    },
+    {
+      "from": 47,
+      "to": 52.4,
+      "name": "Colette Kress",
+      "layout": "split",
+      "scenes": [
+        "jphoto"
+      ]
+    },
+    {
+      "from": 52.4,
+      "to": 54.8,
+      "name": "The twist",
+      "layout": "graphic",
+      "scenes": [
+        "jtwist"
+      ]
+    },
+    {
+      "from": 54.8,
+      "to": 58.5,
+      "name": "Musk",
+      "layout": "split",
+      "scenes": [
+        "jtweet"
+      ]
+    },
+    {
+      "from": 58.5,
+      "to": 62.86,
+      "name": "190,000+",
+      "layout": "split",
+      "scenes": [
+        "jcount"
+      ]
+    },
+    {
+      "from": 62.86,
+      "to": 66.06,
+      "name": "Musk and Bezos",
+      "layout": "split",
+      "scenes": [
+        "jphoto"
+      ]
+    },
+    {
+      "from": 66.06,
+      "to": 67.04,
+      "name": "Bezos headline",
+      "layout": "split",
+      "scenes": [
+        "jpress"
+      ]
+    },
+    {
+      "from": 67.04,
+      "to": 74.58,
+      "name": "China",
+      "layout": "split",
+      "scenes": [
+        "jpress"
+      ]
+    },
+    {
+      "from": 74.58,
+      "to": 77.1,
+      "name": "Still falling",
+      "layout": "split",
+      "scenes": [
+        "jchart"
+      ]
+    },
+    {
+      "from": 77.1,
+      "to": 80.56,
+      "name": "He's back",
+      "layout": "split",
+      "scenes": [
+        "jclip"
+      ]
+    },
+    {
+      "from": 80.56,
+      "to": 82.62,
+      "name": "Press release",
+      "layout": "split",
+      "scenes": [
+        "jpress"
+      ]
+    },
+    {
+      "from": 82.62,
+      "to": 84.72,
+      "name": "Comeback",
+      "layout": "full",
+      "scenes": []
+    },
+    {
+      "from": 84.72,
+      "to": 86.7,
+      "name": "Aura again",
+      "layout": "full",
+      "scenes": [
+        "jaura"
+      ]
+    },
+    {
+      "from": 86.7,
+      "to": 88.9,
+      "name": "US President",
+      "layout": "split",
+      "scenes": [
+        "jphoto"
+      ]
+    },
+    {
+      "from": 88.9,
+      "to": 90.66,
+      "name": "Business leaders",
+      "layout": "split",
+      "scenes": [
+        "jphoto"
+      ]
+    },
+    {
+      "from": 90.66,
+      "to": 94.9,
+      "name": "Employees push",
+      "layout": "split",
+      "scenes": [
+        "jclip"
+      ]
+    },
+    {
+      "from": 94.9,
+      "to": 97.26,
+      "name": "11 days",
+      "layout": "split",
+      "scenes": [
+        "jclip"
+      ]
+    },
+    {
+      "from": 97.26,
+      "to": 101.4,
+      "name": "+30.97%",
+      "layout": "split",
+      "scenes": [
+        "jpress"
+      ]
+    },
+    {
+      "from": 101.4,
+      "to": 106.62,
+      "name": "The message",
+      "layout": "full",
+      "scenes": []
+    },
+    {
+      "from": 106.62,
+      "to": 115.32,
+      "name": "Jensen's message",
+      "layout": "graphic",
+      "scenes": [
+        "jend"
+      ]
+    }
+  ],
+  "placements": [
+    {
+      "effect": "E019",
+      "from": 0,
+      "to": 3.22,
+      "label": "Hook: aura"
+    },
+    {
+      "effect": "E059",
+      "from": 3.22,
+      "to": 8.28,
+      "label": "Resigns"
+    },
+    {
+      "effect": "E062",
+      "from": 3.22,
+      "to": 8.28,
+      "label": "Resigns"
+    },
+    {
+      "effect": "E021",
+      "from": 8.28,
+      "to": 13.37,
+      "label": "Affairs"
+    },
+    {
+      "effect": "E062",
+      "from": 8.28,
+      "to": 13.37,
+      "label": "Affairs"
+    },
+    {
+      "effect": "E059",
+      "from": 13.37,
+      "to": 16.2,
+      "label": "3–4 affairs"
+    },
+    {
+      "effect": "E062",
+      "from": 13.37,
+      "to": 16.2,
+      "label": "3–4 affairs"
+    },
+    {
+      "effect": "E060",
+      "from": 16.2,
+      "to": 19.4,
+      "label": "Chinese spy"
+    },
+    {
+      "effect": "E062",
+      "from": 16.2,
+      "to": 19.4,
+      "label": "Chinese spy"
+    },
+    {
+      "effect": "E023",
+      "from": 22.26,
+      "to": 26.06,
+      "label": "Stock falls"
+    },
+    {
+      "effect": "E062",
+      "from": 22.26,
+      "to": 26.06,
+      "label": "Stock falls"
+    },
+    {
+      "effect": "E027",
+      "from": 26.06,
+      "to": 30.14,
+      "label": "−$601B"
+    },
+    {
+      "effect": "E062",
+      "from": 26.06,
+      "to": 30.14,
+      "label": "−$601B"
+    },
+    {
+      "effect": "E027",
+      "from": 30.14,
+      "to": 33.16,
+      "label": "−$1.16T"
+    },
+    {
+      "effect": "E062",
+      "from": 30.14,
+      "to": 33.16,
+      "label": "−$1.16T"
+    },
+    {
+      "effect": "E025",
+      "from": 33.16,
+      "to": 38.08,
+      "label": "Board says no"
+    },
+    {
+      "effect": "E062",
+      "from": 33.16,
+      "to": 38.08,
+      "label": "Board says no"
+    },
+    {
+      "effect": "E059",
+      "from": 38.08,
+      "to": 40.9,
+      "label": "Employees"
+    },
+    {
+      "effect": "E062",
+      "from": 38.08,
+      "to": 40.9,
+      "label": "Employees"
+    },
+    {
+      "effect": "E021",
+      "from": 40.9,
+      "to": 43.88,
+      "label": "Online"
+    },
+    {
+      "effect": "E062",
+      "from": 40.9,
+      "to": 43.88,
+      "label": "Online"
+    },
+    {
+      "effect": "E020",
+      "from": 47,
+      "to": 52.4,
+      "label": "Colette Kress"
+    },
+    {
+      "effect": "E062",
+      "from": 47,
+      "to": 52.4,
+      "label": "Colette Kress"
+    },
+    {
+      "effect": "E026",
+      "from": 52.4,
+      "to": 54.8,
+      "label": "The twist"
+    },
+    {
+      "effect": "E024",
+      "from": 54.8,
+      "to": 58.5,
+      "label": "Musk"
+    },
+    {
+      "effect": "E062",
+      "from": 54.8,
+      "to": 58.5,
+      "label": "Musk"
+    },
+    {
+      "effect": "E027",
+      "from": 58.5,
+      "to": 62.86,
+      "label": "190,000+"
+    },
+    {
+      "effect": "E062",
+      "from": 58.5,
+      "to": 62.86,
+      "label": "190,000+"
+    },
+    {
+      "effect": "E020",
+      "from": 62.86,
+      "to": 66.06,
+      "label": "Musk and Bezos"
+    },
+    {
+      "effect": "E062",
+      "from": 62.86,
+      "to": 66.06,
+      "label": "Musk and Bezos"
+    },
+    {
+      "effect": "E021",
+      "from": 66.06,
+      "to": 67.04,
+      "label": "Bezos headline"
+    },
+    {
+      "effect": "E062",
+      "from": 66.06,
+      "to": 67.04,
+      "label": "Bezos headline"
+    },
+    {
+      "effect": "E021",
+      "from": 67.04,
+      "to": 74.58,
+      "label": "China"
+    },
+    {
+      "effect": "E062",
+      "from": 67.04,
+      "to": 74.58,
+      "label": "China"
+    },
+    {
+      "effect": "E023",
+      "from": 74.58,
+      "to": 77.1,
+      "label": "Still falling"
+    },
+    {
+      "effect": "E062",
+      "from": 74.58,
+      "to": 77.1,
+      "label": "Still falling"
+    },
+    {
+      "effect": "E059",
+      "from": 77.1,
+      "to": 80.56,
+      "label": "He's back"
+    },
+    {
+      "effect": "E062",
+      "from": 77.1,
+      "to": 80.56,
+      "label": "He's back"
+    },
+    {
+      "effect": "E021",
+      "from": 80.56,
+      "to": 82.62,
+      "label": "Press release"
+    },
+    {
+      "effect": "E062",
+      "from": 80.56,
+      "to": 82.62,
+      "label": "Press release"
+    },
+    {
+      "effect": "E019",
+      "from": 84.72,
+      "to": 86.7,
+      "label": "Aura again"
+    },
+    {
+      "effect": "E020",
+      "from": 86.7,
+      "to": 88.9,
+      "label": "US President"
+    },
+    {
+      "effect": "E062",
+      "from": 86.7,
+      "to": 88.9,
+      "label": "US President"
+    },
+    {
+      "effect": "E020",
+      "from": 88.9,
+      "to": 90.66,
+      "label": "Business leaders"
+    },
+    {
+      "effect": "E062",
+      "from": 88.9,
+      "to": 90.66,
+      "label": "Business leaders"
+    },
+    {
+      "effect": "E059",
+      "from": 90.66,
+      "to": 94.9,
+      "label": "Employees push"
+    },
+    {
+      "effect": "E062",
+      "from": 90.66,
+      "to": 94.9,
+      "label": "Employees push"
+    },
+    {
+      "effect": "E059",
+      "from": 94.9,
+      "to": 97.26,
+      "label": "11 days"
+    },
+    {
+      "effect": "E062",
+      "from": 94.9,
+      "to": 97.26,
+      "label": "11 days"
+    },
+    {
+      "effect": "E021",
+      "from": 97.26,
+      "to": 101.4,
+      "label": "+30.97%"
+    },
+    {
+      "effect": "E062",
+      "from": 97.26,
+      "to": 101.4,
+      "label": "+30.97%"
+    },
+    {
+      "effect": "E022",
+      "from": 106.62,
+      "to": 115.32,
+      "label": "Jensen's message"
+    }
+  ],
+  "sounds": [],
+  "notes": "Approved final. Private text blurred; no sound; 540p, for reference only.",
+  "created": "2026-12-12",
+  "credit": "Vivek Mishra"
+}

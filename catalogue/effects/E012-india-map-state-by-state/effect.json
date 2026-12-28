@@ -1,0 +1,435 @@
+{
+  "id": "E012",
+  "slug": "india-map-state-by-state",
+  "name": "India map, state by state",
+  "aliases": [
+    "india map",
+    "state by state",
+    "map tour"
+  ],
+  "category": "data",
+  "summary": "Clouds part on a dark relief map. India is lit green and a glowing white outline draws itself around it, under a red badge and a glowing title. Then, for each state: the camera pulls back to the whole country, the state flickers on in its own colour, the camera pushes in with a slight tilt, and an icon badge rises out of the state. Every state stays lit, and it ends on the whole country with a closing line. Write the stops as State:Word:Icon:Colour, separated by |.",
+  "useFor": "A ranking or a tour across Indian states: top ten, who makes what, where something happened.",
+  "themes": [
+    "map"
+  ],
+  "tags": [
+    "documentary",
+    "data",
+    "map",
+    "16:9"
+  ],
+  "status": "draft",
+  "statusNote": "matched by eye in apps/doc-edit/review; not yet measured with vr.py check",
+  "created": "2026-11-28",
+  "updated": "2026-11-28",
+  "timing": {
+    "length": 34.0,
+    "fps": 30,
+    "fixedLength": true,
+    "beats": [
+      {
+        "at": null,
+        "what": "0 to 2.2 s: real clouds part over a dark relief map"
+      },
+      {
+        "at": 1.2,
+        "what": "a red badge flies up from below, then the title appears word by word and a light sweeps the badge"
+      },
+      {
+        "at": null,
+        "what": "2.1 to 4.2 s: a glowing white outline draws itself around India"
+      },
+      {
+        "at": null,
+        "what": "then for each state (about 2.6 s): pull back to the whole country, the state flickers on, the camera pushes in with a tilt, the name shows and an icon badge rises out of the state"
+      },
+      {
+        "at": null,
+        "what": "last 3.4 s: pull back, every state lit, the closing line wipes in"
+      }
+    ]
+  },
+  "look": {
+    "colours": {
+      "glow": "#ffd21f",
+      "edge": "#ffffff",
+      "pale": "#ffffff"
+    },
+    "fonts": [],
+    "placement": "full screen"
+  },
+  "sound": [
+    {
+      "at": 0.3,
+      "kind": "whoosh",
+      "gain": -10.5
+    },
+    {
+      "at": 0.9,
+      "kind": "swipe",
+      "gain": -14.0
+    },
+    {
+      "at": 1.25,
+      "kind": "boom",
+      "gain": -10.5
+    },
+    {
+      "at": 1.72,
+      "kind": "impact",
+      "gain": -10.5
+    },
+    {
+      "at": 2.2,
+      "kind": "roll",
+      "gain": -17.1
+    },
+    {
+      "at": 4.22,
+      "kind": "swipe",
+      "gain": -13.2
+    },
+    {
+      "at": 4.52,
+      "kind": "static",
+      "gain": -14.0
+    },
+    {
+      "at": 5.1,
+      "kind": "whoosh",
+      "gain": -10.5
+    },
+    {
+      "at": 5.78,
+      "kind": "click",
+      "gain": -7.5
+    },
+    {
+      "at": 5.79,
+      "kind": "tick",
+      "gain": -10.5
+    },
+    {
+      "at": 6.86,
+      "kind": "swipe",
+      "gain": -13.2
+    },
+    {
+      "at": 7.16,
+      "kind": "static",
+      "gain": -14.0
+    },
+    {
+      "at": 7.74,
+      "kind": "whoosh",
+      "gain": -12.4
+    },
+    {
+      "at": 8.42,
+      "kind": "click",
+      "gain": -7.5
+    },
+    {
+      "at": 8.43,
+      "kind": "tick",
+      "gain": -10.5
+    },
+    {
+      "at": 9.5,
+      "kind": "swipe",
+      "gain": -13.2
+    },
+    {
+      "at": 9.8,
+      "kind": "static",
+      "gain": -14.0
+    },
+    {
+      "at": 10.38,
+      "kind": "whoosh",
+      "gain": -10.5
+    },
+    {
+      "at": 11.06,
+      "kind": "click",
+      "gain": -7.5
+    },
+    {
+      "at": 11.07,
+      "kind": "tick",
+      "gain": -10.5
+    },
+    {
+      "at": 12.14,
+      "kind": "swipe",
+      "gain": -13.2
+    },
+    {
+      "at": 12.44,
+      "kind": "static",
+      "gain": -14.0
+    },
+    {
+      "at": 13.02,
+      "kind": "whoosh",
+      "gain": -12.4
+    },
+    {
+      "at": 13.7,
+      "kind": "click",
+      "gain": -7.5
+    },
+    {
+      "at": 13.71,
+      "kind": "tick",
+      "gain": -10.5
+    },
+    {
+      "at": 14.78,
+      "kind": "swipe",
+      "gain": -13.2
+    },
+    {
+      "at": 15.08,
+      "kind": "static",
+      "gain": -14.0
+    },
+    {
+      "at": 15.66,
+      "kind": "whoosh",
+      "gain": -10.5
+    },
+    {
+      "at": 16.34,
+      "kind": "click",
+      "gain": -7.5
+    },
+    {
+      "at": 16.35,
+      "kind": "tick",
+      "gain": -10.5
+    },
+    {
+      "at": 17.42,
+      "kind": "swipe",
+      "gain": -13.2
+    },
+    {
+      "at": 17.72,
+      "kind": "static",
+      "gain": -14.0
+    },
+    {
+      "at": 18.3,
+      "kind": "whoosh",
+      "gain": -12.4
+    },
+    {
+      "at": 18.98,
+      "kind": "click",
+      "gain": -7.5
+    },
+    {
+      "at": 18.99,
+      "kind": "tick",
+      "gain": -10.5
+    },
+    {
+      "at": 20.06,
+      "kind": "swipe",
+      "gain": -13.2
+    },
+    {
+      "at": 20.36,
+      "kind": "static",
+      "gain": -14.0
+    },
+    {
+      "at": 20.94,
+      "kind": "whoosh",
+      "gain": -10.5
+    },
+    {
+      "at": 21.62,
+      "kind": "click",
+      "gain": -7.5
+    },
+    {
+      "at": 21.63,
+      "kind": "tick",
+      "gain": -10.5
+    },
+    {
+      "at": 22.7,
+      "kind": "swipe",
+      "gain": -13.2
+    },
+    {
+      "at": 23.0,
+      "kind": "static",
+      "gain": -14.0
+    },
+    {
+      "at": 23.58,
+      "kind": "whoosh",
+      "gain": -12.4
+    },
+    {
+      "at": 24.26,
+      "kind": "click",
+      "gain": -7.5
+    },
+    {
+      "at": 24.27,
+      "kind": "tick",
+      "gain": -10.5
+    },
+    {
+      "at": 25.34,
+      "kind": "swipe",
+      "gain": -13.2
+    },
+    {
+      "at": 25.64,
+      "kind": "static",
+      "gain": -14.0
+    },
+    {
+      "at": 26.22,
+      "kind": "whoosh",
+      "gain": -10.5
+    },
+    {
+      "at": 26.9,
+      "kind": "click",
+      "gain": -7.5
+    },
+    {
+      "at": 26.91,
+      "kind": "tick",
+      "gain": -10.5
+    },
+    {
+      "at": 27.98,
+      "kind": "swipe",
+      "gain": -13.2
+    },
+    {
+      "at": 28.28,
+      "kind": "static",
+      "gain": -14.0
+    },
+    {
+      "at": 28.86,
+      "kind": "whoosh",
+      "gain": -12.4
+    },
+    {
+      "at": 29.54,
+      "kind": "click",
+      "gain": -7.5
+    },
+    {
+      "at": 29.55,
+      "kind": "tick",
+      "gain": -10.5
+    },
+    {
+      "at": 30.6,
+      "kind": "whoosh",
+      "gain": -9.9
+    },
+    {
+      "at": 31.8,
+      "kind": "impact",
+      "gain": -9.4
+    },
+    {
+      "at": 31.8,
+      "kind": "boom",
+      "gain": -11.7
+    }
+  ],
+  "params": [
+    {
+      "id": "glow",
+      "type": "color",
+      "label": "Glow colour",
+      "default": "#ffd21f"
+    },
+    {
+      "id": "edge",
+      "type": "color",
+      "label": "Edge colour",
+      "default": "#ffffff"
+    },
+    {
+      "id": "pale",
+      "type": "color",
+      "label": "Pale colour",
+      "default": "#ffffff"
+    },
+    {
+      "id": "mapTitle",
+      "type": "string",
+      "label": "Title at the start",
+      "default": "KNOWN FOR",
+      "maxLength": 28
+    },
+    {
+      "id": "mapIcon",
+      "type": "string",
+      "label": "Icon above the title (icon name)",
+      "default": "Wheat",
+      "maxLength": 24
+    },
+    {
+      "id": "mapStops",
+      "type": "string",
+      "label": "Stops: State:Word:Icon:Colour, separated by |",
+      "default": "Madhya Pradesh:Soybean:Bean:#ffc21a|Jharkhand:Coal:Pickaxe:#ff7a1a|Kerala:Spices:Flame:#9cff3a|Punjab:Wheat:Wheat:#ff6ad5|Karnataka:Coffee:Coffee:#5fd4ff|Gujarat:Cotton:Shirt:#7dffc0|Assam:Tea:Leaf:#ff5fa2|Uttar Pradesh:Sugarcane:Candy:#b98cff|West Bengal:Rice:Sprout:#f4ff3a|Rajasthan:Solar power:Sun:#7f8cff",
+      "maxLength": 700
+    },
+    {
+      "id": "mapEnd",
+      "type": "string",
+      "label": "Line at the end",
+      "default": "WHICH ONE IS YOURS ?",
+      "maxLength": 40
+    }
+  ],
+  "template": {
+    "kind": "hyperframes",
+    "path": "doc-map-states",
+    "variables": {},
+    "overlay": false,
+    "notes": "Arizal editor template doc-map-states (made by apps/doc-edit/make_templates.py). Its knowledge.md has every setting."
+  },
+  "references": [
+    {
+      "file": "references/r01.mp4",
+      "poster": "references/r01.jpg",
+      "from": "Vivek's map recording (Videotrix)",
+      "at": "0:00.00-0:27.27",
+      "length": 27.266,
+      "note": "",
+      "notIncluded": "left out when shared: someone else's video"
+    }
+  ],
+  "mine": [
+    {
+      "file": "mine/m01.mp4",
+      "poster": "mine/m01.jpg",
+      "from": "template doc-map-states preview",
+      "at": "0:00.00-0:34.00",
+      "length": 34.0,
+      "note": "",
+      "label": "template defaults",
+      "credit": "Vivek Mishra",
+      "muted": true
+    }
+  ],
+  "steps": [],
+  "textIsOurs": true
+}

@@ -1,0 +1,135 @@
+{
+  "id": "E016",
+  "slug": "one-phrase-many-articles",
+  "name": "One phrase, many articles",
+  "aliases": [
+    "phrase lock",
+    "same phrase many articles"
+  ],
+  "category": "proof",
+  "summary": "One phrase sits in a highlight and never moves, while the article around it is swapped about nine times a second, each time in another typeface, on crumpled paper with soft edges. It says: everybody wrote this. The last article holds for a moment.",
+  "useFor": "A phrase the whole press repeated, a label that stuck to a person, company or country.",
+  "themes": [
+    "paper-desk"
+  ],
+  "tags": [
+    "documentary",
+    "proof",
+    "paper",
+    "paper desk",
+    "16:9"
+  ],
+  "status": "draft",
+  "statusNote": "matched by eye in apps/doc-edit/review; not yet measured with vr.py check",
+  "created": "2026-11-28",
+  "updated": "2026-11-28",
+  "timing": {
+    "length": 6.5,
+    "fps": 30,
+    "fixedLength": true,
+    "beats": [
+      {
+        "at": null,
+        "what": "every 2 to 4 frames (about 9 a second): a new article in a new typeface; the phrase and its highlight never move"
+      },
+      {
+        "at": null,
+        "what": "lines blur more the further they are from the phrase; letters have a red and blue fringe"
+      },
+      {
+        "at": null,
+        "what": "last 0.9 s: the last article holds and the camera eases in"
+      }
+    ]
+  },
+  "look": {
+    "colours": {
+      "glow": "#e4da7c",
+      "edge": "#151412",
+      "pale": "#ffffff"
+    },
+    "fonts": [],
+    "placement": "full screen"
+  },
+  "sound": [
+    {
+      "at": 0.0,
+      "kind": "run",
+      "gain": -6.0
+    }
+  ],
+  "params": [
+    {
+      "id": "glow",
+      "type": "color",
+      "label": "Glow colour",
+      "default": "#e4da7c"
+    },
+    {
+      "id": "edge",
+      "type": "color",
+      "label": "Edge colour",
+      "default": "#151412"
+    },
+    {
+      "id": "pale",
+      "type": "color",
+      "label": "Pale colour",
+      "default": "#ffffff"
+    },
+    {
+      "id": "lockPhrase",
+      "type": "string",
+      "label": "The phrase that stays",
+      "default": "happy nation",
+      "maxLength": 28
+    },
+    {
+      "id": "lockLines",
+      "type": "string",
+      "label": "Words around it, one article per | (put [] where the phrase goes)",
+      "default": "declared itself a [] After years|the idea of a [] in the modern|concept of a [] has puzzled|Headline: A [] at last|the pursuit of a [] is often|the promise of [], fostering|a truly [] is one with|the search for [] may yet|the image of a [] is explored|they call it the [] today",
+      "maxLength": 520
+    },
+    {
+      "id": "lockFill",
+      "type": "string",
+      "label": "Filler text for the other lines",
+      "default": "has declared itself after years of internal debate and philosophers for centuries with factors such as social trust well-being strong institutions and economic stability. Despite facing criticism it has drawn international attention, building on efforts of peace and shared lenses, examining their impact on collective life. It extends beyond circles encompassing elements of discussions centered on national relations and society",
+      "maxLength": 700
+    }
+  ],
+  "template": {
+    "kind": "hyperframes",
+    "path": "doc-phrase-lock",
+    "variables": {},
+    "overlay": false,
+    "notes": "Arizal editor template doc-phrase-lock (made by apps/doc-edit/make_templates.py). Its knowledge.md has every setting."
+  },
+  "references": [
+    {
+      "file": "references/r01.mp4",
+      "poster": "references/r01.jpg",
+      "from": "Vivek's screen recording 2026-10-10",
+      "at": "0:00.00-0:02.56",
+      "length": 2.558,
+      "note": "",
+      "notIncluded": "left out when shared: someone else's video"
+    }
+  ],
+  "mine": [
+    {
+      "file": "mine/m01.mp4",
+      "poster": "mine/m01.jpg",
+      "from": "template doc-phrase-lock preview",
+      "at": "0:00.00-0:06.50",
+      "length": 6.5,
+      "note": "",
+      "label": "template defaults",
+      "credit": "Vivek Mishra",
+      "muted": true
+    }
+  ],
+  "steps": [],
+  "textIsOurs": true
+}

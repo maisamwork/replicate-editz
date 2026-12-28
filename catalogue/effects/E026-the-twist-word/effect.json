@@ -1,0 +1,95 @@
+{
+  "id": "E026",
+  "slug": "the-twist-word",
+  "name": "The twist word",
+  "aliases": [
+    "twist",
+    "turn word",
+    "plot twist"
+  ],
+  "category": "title",
+  "summary": "One word card for the turn of the story, accent on the key word.",
+  "useFor": "",
+  "themes": [
+    "news-split",
+    "reel-story",
+    "talk-screen"
+  ],
+  "tags": [
+    "9:16",
+    "proven"
+  ],
+  "status": "final",
+  "statusNote": "approved by Vivek in the published reels",
+  "created": "2026-11-28",
+  "updated": "2026-12-12",
+  "timing": {
+    "length": 2.4,
+    "fps": 30,
+    "beats": []
+  },
+  "look": {
+    "colours": {},
+    "fonts": [],
+    "placement": ""
+  },
+  "sound": [],
+  "params": [
+    {
+      "id": "tw",
+      "type": "string",
+      "label": "Words (*accent*)",
+      "default": "The *twist*",
+      "maxLength": 30
+    }
+  ],
+  "template": {
+    "kind": "external",
+    "path": "apps/video-editor/templates/talk-jensen",
+    "variables": {},
+    "overlay": false,
+    "notes": "A shot block of the Jensen reel (apps/doc-edit/jensen-reel/build.py, list SH). Make it by adding a row to SH, or in the editor's talk-jensen template. Also scene `TK.beats.jtwist` in kits/talk-scenes/beats/j0.js. Also scene `TK.beats.jtwist` in kits/talk-scenes/beats/j0.js."
+  },
+  "references": [],
+  "mine": [
+    {
+      "range": true,
+      "video": "side-hustles",
+      "from": 21.55,
+      "to": 24.33,
+      "at": "21.55-24.33",
+      "length": 2.78,
+      "poster": "mine/p01.jpg",
+      "label": "Yes",
+      "credit": "Vivek Mishra",
+      "muted": true
+    },
+    {
+      "range": true,
+      "video": "reel-73k",
+      "from": 26.58,
+      "to": 28.52,
+      "at": "26.58-28.52",
+      "length": 1.94,
+      "poster": "mine/p02.jpg",
+      "label": "Be consistent",
+      "credit": "Vivek Mishra",
+      "muted": true
+    },
+    {
+      "range": true,
+      "video": "jensen-reel",
+      "from": 52.4,
+      "to": 54.8,
+      "at": "52.40-54.80",
+      "length": 2.4,
+      "poster": "mine/p03.jpg",
+      "label": "The twist",
+      "credit": "Vivek Mishra",
+      "muted": true
+    }
+  ],
+  "steps": [],
+  "textIsOurs": true,
+  "owner": "Vivek Mishra"
+}

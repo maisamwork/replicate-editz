@@ -1,0 +1,64 @@
+{
+  "id": "E053",
+  "slug": "coupon-card-and-fade-to-black",
+  "created": "2026-12-12",
+  "references": [],
+  "mine": [
+    {
+      "range": true,
+      "video": "side-hustles",
+      "from": 63.53,
+      "to": 68.53,
+      "at": "63.53-68.53",
+      "length": 5.0,
+      "poster": "mine/p01.jpg",
+      "label": "Coupon card",
+      "credit": "Vivek Mishra",
+      "muted": true
+    }
+  ],
+  "name": "Coupon card and fade to black",
+  "aliases": [
+    "coupon",
+    "offer card",
+    "fade out"
+  ],
+  "category": "end",
+  "summary": "A coupon card rises at the bottom when he says it, the code pulses when he says it; the picture fades to black once his hand covers the lens.",
+  "useFor": "Last minute of a video with an offer.",
+  "themes": [
+    "talk-screen"
+  ],
+  "tags": [
+    "16:9",
+    "proven"
+  ],
+  "status": "final",
+  "statusNote": "approved by Vivek in the published video",
+  "updated": "2026-12-12",
+  "owner": "Vivek Mishra",
+  "timing": {
+    "length": 19.0,
+    "fps": 30,
+    "beats": []
+  },
+  "look": {
+    "colours": {},
+    "fonts": [],
+    "placement": ""
+  },
+  "sound": [],
+  "params": [],
+  "template": {
+    "kind": "external",
+    "path": null,
+    "variables": {},
+    "overlay": false,
+    "notes": "Made in the build scripts of the side-hustles edit (see steps)."
+  },
+  "steps": [
+    "Card in / pulse / out times are his words; fade starts when the hand covers the lens.",
+    "iPhone HDR footage: convert with Apple's own tone mapping (no hand-made grade)."
+  ],
+  "textIsOurs": true
+}

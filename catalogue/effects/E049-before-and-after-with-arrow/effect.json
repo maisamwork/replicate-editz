@@ -1,0 +1,62 @@
+{
+  "id": "E049",
+  "slug": "before-and-after-with-arrow",
+  "created": "2026-12-12",
+  "references": [],
+  "mine": [
+    {
+      "range": true,
+      "video": "side-hustles",
+      "from": 56.33,
+      "to": 60.33,
+      "at": "56.33-60.33",
+      "length": 4.0,
+      "poster": "mine/p01.jpg",
+      "label": "Buy button",
+      "credit": "Vivek Mishra",
+      "muted": true
+    }
+  ],
+  "name": "Before and after with arrow",
+  "aliases": [
+    "before after",
+    "compare two states"
+  ],
+  "category": "proof",
+  "summary": "Two states side by side (e.g. Buy button before vs after), each ringed, a curved arrow drawing between them.",
+  "useFor": "When he compares two states of the same screen.",
+  "themes": [
+    "talk-screen"
+  ],
+  "tags": [
+    "16:9",
+    "proven"
+  ],
+  "status": "final",
+  "statusNote": "approved by Vivek in the published video",
+  "updated": "2026-12-12",
+  "owner": "Vivek Mishra",
+  "timing": {
+    "length": 16.0,
+    "fps": 30,
+    "beats": []
+  },
+  "look": {
+    "colours": {},
+    "fonts": [],
+    "placement": ""
+  },
+  "sound": [],
+  "params": [],
+  "template": {
+    "kind": "external",
+    "path": "kits/talk-scenes/beats/h0.js",
+    "variables": {},
+    "overlay": false,
+    "notes": "Scene `TK.beats.hscreen` in kits/talk-scenes/beats/h0.js."
+  },
+  "steps": [
+    "Two stills from the recording, private data blurred; arrow drawn fully (dash length in screen px)."
+  ],
+  "textIsOurs": true
+}

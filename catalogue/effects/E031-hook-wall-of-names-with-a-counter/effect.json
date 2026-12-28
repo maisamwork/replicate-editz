@@ -1,0 +1,85 @@
+{
+  "id": "E031",
+  "slug": "hook-wall-of-names-with-a-counter",
+  "created": "2026-12-12",
+  "references": [],
+  "mine": [
+    {
+      "range": true,
+      "video": "side-hustles",
+      "from": 0.0,
+      "to": 2.8,
+      "at": "0.00-2.80",
+      "length": 2.8,
+      "poster": "mine/p01.jpg",
+      "label": "Hook: 100s of side hustles",
+      "credit": "Vivek Mishra",
+      "muted": true
+    }
+  ],
+  "name": "Hook: wall of names with a counter",
+  "aliases": [
+    "name wall",
+    "counter hook",
+    "100s of side hustles"
+  ],
+  "category": "hook",
+  "summary": "An endless wall of idea tiles scrolls on a tilted plane behind him while a counter climbs over his head; then the wall blurs back and three numbered cards (names hidden) fly to the front.",
+  "useFor": "The first 3-6 s of a list video: shows the size of the field, then the three you will cover.",
+  "themes": [
+    "talk-screen"
+  ],
+  "tags": [
+    "16:9",
+    "proven"
+  ],
+  "status": "final",
+  "statusNote": "approved by Vivek in the published video",
+  "updated": "2026-12-12",
+  "owner": "Vivek Mishra",
+  "timing": {
+    "length": 3.0,
+    "fps": 30,
+    "beats": []
+  },
+  "look": {
+    "colours": {},
+    "fonts": [],
+    "placement": ""
+  },
+  "sound": [],
+  "params": [
+    {
+      "id": "gather",
+      "type": "number",
+      "label": "gather",
+      "default": 2.8
+    },
+    {
+      "id": "countY",
+      "type": "number",
+      "label": "countY",
+      "default": -360
+    },
+    {
+      "id": "threeY",
+      "type": "number",
+      "label": "threeY",
+      "default": 360
+    }
+  ],
+  "template": {
+    "kind": "external",
+    "path": "kits/talk-scenes/beats/h1.js",
+    "variables": {},
+    "overlay": false,
+    "notes": "Scene `TK.beats.hfeed` in kits/talk-scenes/beats/h1.js."
+  },
+  "steps": [
+    "Section 1 (0-2.8 s): his low framing, the tile wall behind him, counter over his head.",
+    "At `gather` the wall blurs back and three cards land in front; cut to his normal shot for the cards.",
+    "Cards stay hidden-name until he names each one.",
+    "Times come from his words: transcribe the cut voice (word times), then key each scene's moments (seconds into the section) to the word that names them."
+  ],
+  "textIsOurs": true
+}
